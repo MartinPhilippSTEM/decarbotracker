@@ -2,8 +2,8 @@
   "week": "2026-W48",
   "meta": {
     "first_collection": "2026-11-23T03:50:20.182871+00:00",
-    "last_collection": "2026-11-30T08:17:21.161419+00:00",
-    "collections": 22
+    "last_collection": "2026-11-30T15:52:04.280670+00:00",
+    "collections": 23
   },
   "items": [
     {
@@ -78720,6 +78720,24 @@
       "date_is_first_seen": false
     },
     {
+      "id": "e0a64448507a",
+      "title": "Řidiči měli dostat alternativu k dražší naftě. Dopravci ale upozorňují na zásadní problém",
+      "url": "https://www.e15.cz/byznys/ridici-meli-dostat-alternativu-k-drazsi-nafte-dopravci-ale-upozornuji-na-zasadni-problem-1437629",
+      "source_id": "e15",
+      "source_name": "E15",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-11-29T04:00:00Z",
+      "first_seen": "2026-11-30T15:52:04.280670Z",
+      "summary_raw": "Alternativnín palivo HVO mělo být nadějí pro dieselové motory. Dopravci ale v jeho budoucnost příliš nevěří. Nafta z odpadních olejů slibuje výrazné snížení emisí. Její cena však může zamířit opačným směrem. Prodražit ji může zájem letecké dopravy. Na trhu navíc není dostatek surovin.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
       "id": "f4d4924c795f",
       "title": "Pekárna v New Yorku šokovala Čechy! Obyčejný bochník chleba za 1300 korun",
       "url": "https://www.blesk.cz/clanek/zpravy-pribehy/853675/pekarna-v-new-yorku-sokovala-cechy-obycejny-bochnik-chleba-za-1300-korun.html",
@@ -88342,6 +88360,24 @@
       "date_is_first_seen": false
     },
     {
+      "id": "6cc45a23dd70",
+      "title": "Platba za tři sekundy: jak se v Česku mění pohyb peněz online",
+      "url": "https://www.e15.cz/prezentace-klienta/platba-za-tri-sekundy-jak-se-v-cesku-meni-pohyb-penez-online-1437539",
+      "source_id": "e15",
+      "source_name": "E15",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-11-29T23:00:00Z",
+      "first_seen": "2026-11-30T15:52:04.280670Z",
+      "summary_raw": "Ještě nedávno dávalo smysl kontrolovat, zda platba odešla ráno, nebo večer. Dnes se peníze mezi českými účty mohou přesunout během několika sekund. Změnila se tím obyčejná situace u pokladny, placení faktury i nákup na internetu.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
       "id": "6f87ff8f1c5d",
       "title": "Filipínci se osvědčili. Firmy chtějí více pracovníků z ciziny, žádají navýšit kvóty",
       "url": "https://www.idnes.cz/zpravy/domaci/zamestnanci-z-ciziny-filipinci-navyseni-kvot-karel-havlicek.A261129_190055_domaci_jans#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
@@ -88357,6 +88393,24 @@
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "7ae80d29cdc1",
+      "title": "Klubový fotbal vs. reprezentace. Co je víc?",
+      "url": "https://www.reflex.cz/clanek/prezentace-klienta/139522/klubovy-fotbal-vs-reprezentace-co-je-vic.html",
+      "source_id": "reflex",
+      "source_name": "Reflex",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-11-29T23:00:00Z",
+      "first_seen": "2026-11-30T15:52:04.280670Z",
+      "summary_raw": "Když Slavia hraje v Edenu ligový zápas, přijde jí klidně přes osmnáct tisíc lidí. Když do téhož stadionu přijela Anglie s Harry Kanem, dorazilo 18 930 diváků. Rozdíl je skoro nulový. Jeden zápas by outsider mohl nazvat obyčejným kolem klubové rutiny, druhý by mohl být fotbalovým svátkem. A přesto byste to v hledišti nijak nepoznali.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.7,
       "date_is_first_seen": false
     },
     {
