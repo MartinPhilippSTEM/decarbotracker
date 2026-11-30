@@ -2,8 +2,8 @@
   "week": "2026-W48",
   "meta": {
     "first_collection": "2026-11-23T03:50:20.182871+00:00",
-    "last_collection": "2026-11-30T03:35:25.181466+00:00",
-    "collections": 21
+    "last_collection": "2026-11-30T08:17:21.161419+00:00",
+    "collections": 22
   },
   "items": [
     {
@@ -86819,6 +86819,24 @@
       "published_at": "2026-11-29T18:15:00Z",
       "first_seen": "2026-11-29T21:52:12.706019Z",
       "summary_raw": "Co takhle položit otázku: Vážený kandidáte, jak byste vysvětlil, proč zdražilo máslo? Na to by se dalo ptát uchazečů o vedení Úřadu pro ochranu hospodářské soutěže. Pěkně od výkupní ceny mléka až po cenovku v regálu. Petr Mlsna, který se po šesti letech hlásí o další mandát, může popsat, jak na to šli jeho lidé. Při šetření cen másla, mléka, vajec, kuřecího masa a mouky si vyžádali údaje od téměř dvou set firem a čtrnácti profesních organizací.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "5f3510ecaf57",
+      "title": "Autobus na Valašsku po nehodě skončil v příkopě. Cestující vyprostili hasiči",
+      "url": "https://www.denik.cz/nehody/hasici-nehoda-autobus-na-pusteny-uveznil-36-cestujicich-deti-nikdo-nebyl-zranen/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=nehody",
+      "source_id": "denik-cz",
+      "source_name": "Deník.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-11-29T18:16:46Z",
+      "first_seen": "2026-11-30T08:17:21.161419Z",
+      "summary_raw": "/FOTOGALERIE/ Na Pustevny nedojeli. Autobus s turisty sjel ze silnice a skončil ve sněhové závěji. Dramatické chvíle zažilo v neděli 36 cestujících autobusu směřujícího na horské sedlo v Moravskoslezských Beskydech. Vozidlo sjelo do příkopu a zůstalo nakloněné ve svahu.",
       "authors": [],
       "doi": null,
       "topic_filter": true,
