@@ -290,36 +290,7 @@
       ]
     }
   ],
-  "opportunities_cs": [
-    {
-      "item_id": "308e2ee1fa97",
-      "title_cs": "European City Facility (LIFE-2025-CET-EUCF)",
-      "funder": "Evropská komise (LIFE)",
-      "amount_min": "neuvedeno",
-      "amount_max": "neuvedeno",
-      "open_from": "26. 10. 2026",
-      "deadline": "21. 12. 2026",
-      "summary_cs": "Osmá výzva European City Facility podporuje místní samosprávy při přípravě investičních konceptů pro udržitelnou energetiku. Určena je městům a obcím.",
-      "stem_role_cs": "STEM by mohl být subdodavatelem nebo partnerem města, které žádá, a zajistil by průzkum postojů obyvatel a participativní workshopy s občany při přípravě investičního konceptu. Koordinátorem musí být samospráva, takže STEM potřebuje partnerské město.",
-      "title": "European City Facility (LIFE-2025-CET-EUCF)",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
-      "source_name": "EU Funding & Tenders Portal (výzvy)"
-    },
-    {
-      "item_id": "a306f0735223",
-      "title_cs": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains (HORIZON-CL5-2026-11-D3-05)",
-      "funder": "Evropská komise (Horizon Europe)",
-      "amount_min": "6 750 000 EUR",
-      "amount_max": "6 750 000 EUR",
-      "open_from": "4. 8. 2026",
-      "deadline": "1. 12. 2026",
-      "summary_cs": "Výzva podporuje demonstraci regionálních řetězců udržitelné pevné biomasy a její přeměny v kogeneraci s vysokou účinností. Je určena konsorciím včetně firem a výzkumných institucí a nese štítek SSH.",
-      "stem_role_cs": "STEM by byl partnerem technologického konsorcia a zajistil by společenskovědní část: šetření přijatelnosti v dotčených regionech, fokusní skupiny a zapojení místních stakeholderů. Uzávěrka je velmi blízko a je třeba rychle najít konsorcium.",
-      "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains (HORIZON-CL5-2026-11-D3-05)",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-05",
-      "source_name": "EU Funding & Tenders Portal (výzvy)"
-    }
-  ],
+  "opportunities_cs": [],
   "sentiment": {
     "index": 1,
     "label_cs": "přibližně vyrovnaná",

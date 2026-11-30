@@ -124,7 +124,7 @@ class OpportunitySettings(BaseModel):
     pool_max: int = 70
     lookback_days: int = 30
     max_deadline_months: int = 6   # nezobrazovat výzvy s uzávěrkou později než za 6 měsíců od konce týdne
-    reminder_days: int = 45        # už zobrazená výzva se může vrátit, když do uzávěrky zbývá nejvýš tolik dní
+    min_lead_days: int = 42        # nezobrazovat výzvy, do jejichž uzávěrky zbývá méně (není čas na přípravu)
     effort: str = "low"
     max_tokens: int = 12000
 

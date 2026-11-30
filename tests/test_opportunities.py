@@ -118,18 +118,27 @@ def _eu(n, deadline, prog="HORIZON"):
     return it
 
 
-def test_pool_drops_calls_outside_six_month_window():
-    """Uzávěrka později než 6 měsíců od konce týdne (nebo už prošlá) → výzva se nezobrazí."""
-    soon, far, past = _eu(1, "15. 1. 2027"), _eu(2, "23. 9. 2027"), _eu(3, "1. 9. 2026")
-    pool = build_pool([soon, far, past], {"eu-funding"}, SeenState(), NOW, 30, 50, "2026-W40", NOW)
-    assert [i.id for i in pool] == [soon.id]
+def test_pool_drops_calls_outside_window():
+    """Uzávěrka dřív než za 6 týdnů (není čas na přípravu), později než za 6 měsíců, nebo už prošlá → nezobrazí se."""
+    ok, far, past = _eu(1, "15. 1. 2027"), _eu(2, "23. 9. 2027"), _eu(3, "1. 9. 2026")
+    too_soon = _eu(4, (NOW + timedelta(days=20)).strftime("%d. %m. %Y"))
+    week_left = _eu(5, (NOW + timedelta(days=7)).strftime("%d. %m. %Y"))
+    pool = build_pool([ok, far, past, too_soon, week_left], {"eu-funding"}, SeenState(), NOW, 30, 50,
+                      "2026-W40", NOW)
+    assert [i.id for i in pool] == [ok.id]
 
 
-def test_shown_call_returns_as_reminder_only_near_deadline():
-    near, later = _eu(1, "20. 10. 2026"), _eu(2, "15. 2. 2027")
-    seen = SeenState(opportunities={near.id: "2026-W38", later.id: "2026-W38"})
-    pool = build_pool([near, later], {"eu-funding"}, seen, NOW, 30, 50, "2026-W40", NOW)
-    assert [i.id for i in pool] == [near.id]
+def test_window_starts_at_publication_not_week_end():
+    """Přehled za minulý týden vychází až v pondělí – výzva končící den po vydání se nesmí ukázat."""
+    week_end = NOW - timedelta(days=1)
+    nearly_closed = _eu(1, (NOW + timedelta(days=30)).strftime("%d. %m. %Y"))
+    assert build_pool([nearly_closed], {"eu-funding"}, SeenState(), NOW, 30, 50, "2026-W40", week_end) == []
+
+
+def test_shown_call_is_not_repeated():
+    it = _eu(1, "15. 2. 2027")
+    seen = SeenState(opportunities={it.id: "2026-W38"})
+    assert build_pool([it], {"eu-funding"}, seen, NOW, 30, 50, "2026-W40", NOW) == []
 
 
 def test_finalize_caps_programme_and_window(settings):

@@ -135,7 +135,7 @@ opportunities:
   max_items: 6        # max. počet výzev v jednom přehledu
   pool_max: 70        # max. počet kandidátů poslaných AI k posouzení
   max_deadline_months: 6  # nezobrazovat výzvy s uzávěrkou později než za 6 měsíců od konce týdne (ani prošlé)
-  reminder_days: 45   # už zobrazená výzva se vrátí jako připomínka, když do uzávěrky zbývá nejvýš tolik dní
+  min_lead_days: 42   # nezobrazovat výzvy, do jejichž uzávěrky zbývá méně než 6 týdnů (není čas na přípravu žádosti)
   lookback_days: 30   # jak staré zprávy o výzvách brát v úvahu
   effort: low
   max_tokens: 12000   # vč. přemýšlení modelu; při uříznutí se zkusí 2× tolik
