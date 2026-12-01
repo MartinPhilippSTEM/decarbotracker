@@ -2,8 +2,8 @@
   "week": "2026-W48",
   "meta": {
     "first_collection": "2026-11-23T03:50:20.182871+00:00",
-    "last_collection": "2026-11-30T15:52:04.280670+00:00",
-    "collections": 23
+    "last_collection": "2026-12-01T07:06:09.364348+00:00",
+    "collections": 24
   },
   "items": [
     {
@@ -88602,6 +88602,26 @@
       "first_seen": "2026-11-30T03:35:25.181466Z",
       "summary_raw": "V roce 2024 provedl IKEM mimořádně náročnou retransplantaci pěti orgánů dutiny břišní. Jednalo se o první retransplantaci všech těchto orgánů v České republice a zároveň o světově unikátní výkon. Téměř před 30 lety ale v nemocnici teprve začínali s transplantacemi jater. „Výkonů se dělalo circa 40 za rok, což na tehdejší dobu bylo velké číslo i evropsky,“ popisuje v Hovorech Jiří Froněk, přednosta Kliniky transplantační chirurgie IKEM.",
       "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "04c57ee05b01",
+      "title": "Portál občana pod útokem: Gotická panda napojená na Čínu u nás nejspíše neřádila, útok je přesto závažný",
+      "url": "https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny",
+      "source_id": "hn",
+      "source_name": "Hospodářské noviny",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-11-29T23:55:00Z",
+      "first_seen": "2026-12-01T07:06:09.364348Z",
+      "summary_raw": "Státní web Portál občana je nedostupný. Spolu s Portálem veřejné správy jej provozovatel vypnul poté, co neznámí útočníci změnili kód stránky tak, že titulek obsahoval zprávu „Hacked by Gothic Panda Enterprises“. O útoku v době psaní...",
+      "authors": [
+        "Michal Altair Valášek"
+      ],
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.8,
