@@ -1,0 +1,3718 @@
+{
+  "week": "2026-W49",
+  "period_from": "2026-11-30T00:00:00Z",
+  "period_to": "2026-12-06T23:59:59.999999Z",
+  "generated_at": "2026-12-07T08:17:32.611471Z",
+  "model": "claude-sonnet-5-5",
+  "items_considered": 415,
+  "items_selected": 41,
+  "status": "ok",
+  "notices_cs": [],
+  "cz_content_present": true,
+  "headline_cs": "České energetické ceny dominují týdnu: regulovaná složka mírně roste, spot i plyn tlačí účty vzhůru a Babiš s Tuskem žádají zásah do povolenek.",
+  "key_findings": [
+    {
+      "item_id": "32ba5caae1e4",
+      "title_cs": "Regulované ceny porostou zhruba o inflaci",
+      "text_cs": "ERÚ (Energetický regulační úřad) stanovil regulované ceny na rok 2027: u elektřiny pro domácnosti **přibližně o úroveň inflace**, u plynu do dvou procentních bodů nad ni. Velkoobchodní trh je ale nepříznivý a účty zvýší hlavně dodavatelé."
+    },
+    {
+      "item_id": "a3d85fef015b",
+      "title_cs": "Spotová elektřina nejdražší od roku 2022",
+      "text_cs": "Průměrná spotová cena v Česku byla v listopadu **nejvyšší od roku 2022** a meziročně se více než zdvojnásobila. Příčinou je mrazivé bezvětří a nízké zásoby drahého plynu."
+    },
+    {
+      "item_id": "5fb5ccfd4b82",
+      "title_cs": "Babiš a Tusk chtějí přehodnotit povolenky",
+      "text_cs": "Čeští a polští premiéři se 3. prosince ve Varšavě shodli, že EU musí **přehodnotit systém emisních povolenek** i propojení cen plynu a elektřiny. Jde o politické stanovisko, nikoli o rozhodnutí EU."
+    }
+  ],
+  "cz_items": [
+    {
+      "item_id": "32ba5caae1e4",
+      "title_cs": "ERÚ vydal regulované ceny na rok 2027",
+      "text_cs": "Regulované ceny elektřiny pro domácnosti vzrostou zhruba o inflaci, u plynu do dvou procentních bodů nad ni. Velkým odběratelům na velmi vysokém napětí regulovaná složka elektřiny klesá. ERÚ tvrdí, že se držíme **loňské predikce** navzdory trhům.",
+      "key_figure": ""
+    },
+    {
+      "item_id": "13f336b63be0",
+      "title_cs": "Domácnosti zaplatí víc, hlavně kvůli dodavatelům",
+      "text_cs": "Regulovaná elektřina zdraží v průměru o 2,8 % a plyn o 3,6 %. Růst táhnou investice do přenosových sítí, inflace a dražší technické ztráty, zmírňuje ho převzetí poplatků za obnovitelné zdroje státem. Hlavní **tlak přijde z obchodní složky** cen.",
+      "key_figure": "2,8 %"
+    },
+    {
+      "item_id": "d8cc95fcf9f1",
+      "title_cs": "Jistič od Nového roku zdraží",
+      "text_cs": "Měsíční platby za elektrický jistič vzrostou i domácnostem s fixovanou cenou elektřiny. Nejvíc zaplatí **domácnosti topící elektřinou**, i přes 900 korun ročně. U nejběžnější sazby jde o desítky až nižší stovky korun ročně.",
+      "key_figure": "900 korun ročně"
+    },
+    {
+      "item_id": "0d80d919bb30",
+      "title_cs": "Výpadek Temelína vyhnal cenu na 365 tisíc Kč/MWh",
+      "text_cs": "Při výpadku druhého bloku Temelína nedodával nejvýkonnější český zdroj několik hodin elektřinu a cena prudce vzrostla. Soustavu srovnaly přečerpávačky. Elektrárna zároveň po letech zavezla americké palivo, které má nahradit ruské. Podle komentáře energetika Hynka Berana šlo o běžný výpadek a ČEZ doplatil na obchodování na lipské burze.",
+      "key_figure": "365 tisíc korun za megawatthodinu"
+    },
+    {
+      "item_id": "7908a717cabb",
+      "title_cs": "Největší bateriové úložiště v Česku stojí ve Stonavě",
+      "text_cs": "Na místě bývalého uhelného dolu na Karvinsku začala fungovat největší baterie za více než 1,25 miliardy korun. Velká úložiště se postupně připojují k distribuční soustavě. Pomáhají vyrovnávat výkyvy, jaké ukázal i týdenní výpadek Temelína.",
+      "key_figure": "1,25 miliardy korun"
+    },
+    {
+      "item_id": "50e8aab5e474",
+      "title_cs": "Horkovod z Dukovan jako evropský vzor",
+      "text_cs": "Podle českých europoslanců má jaderné teplo v Evropě větší potenciál, než se využívá. Rozvoj brzdí zdlouhavé povolování, rozdílný přístup států k jádru a financování. Dukovany–Brno může být **vzor pro další města** hledající alternativu k plynu.",
+      "key_figure": ""
+    }
+  ],
+  "world_items": [
+    {
+      "item_id": "cc40d47931b5",
+      "title_cs": "EU ruší pravidla zimního plnění zásobníků plynu",
+      "text_cs": "Evropská komise tvrdí, že klesající poptávka po plynu a vyšší kapacita dovozu LNG činí domácí cíle zásobníků zastaralými. Pro ČR to znamená **změnu rámce energetické bezpečnosti**; v kontextu letošního slabého plnění zásobníků a vysokých cen je to téma k sledování.",
+      "key_figure": ""
+    },
+    {
+      "item_id": "f7204561879b",
+      "title_cs": "Spor o podobu povolenek ETS pokračuje",
+      "text_cs": "Zástupce polské asociace PKEE v komentáři žádá, aby revize EU ETS (systém obchodování s povolenkami) chránila domácnosti před rostoucími účty za vytápění a držela elektřinu dostupnou pro průmysl. Pro ČR je to **argumentačně blízké** postoji české vlády ze Varšavy.",
+      "key_figure": ""
+    },
+    {
+      "item_id": "268100da3ac4",
+      "title_cs": "Inovační fond otevřel výzvy za 5,2 miliardy eur",
+      "text_cs": "Komise otevřela pět výzev Inovačního fondu financovaného z příjmů z povolenek. Pro české firmy a projekty jde o **možný zdroj financování** čistých technologií.",
+      "key_figure": "5,2 miliardy eur"
+    },
+    {
+      "item_id": "12ef9e19d38a",
+      "title_cs": "Environmentální omnibus oslabuje ochranu",
+      "text_cs": "Evropský environmentální úřad (EEB, nevládní organizace) v komentáři kritizuje hlasování o environmentálním omnibu, který podle něj oslabuje ochranu před znečištěním a chemikáliemi. Pro ČR to znamená mírnější administrativu, ale i spory o **směr zjednodušování** evropské regulace.",
+      "key_figure": ""
+    },
+    {
+      "item_id": "b59c8fe44f9a",
+      "title_cs": "Evropa se vrací k jádru",
+      "text_cs": "Heatmap News popisuje, že Evropa se vrací k jaderné energetice, a vrací se k případu Německa a Španělska. Pro ČR je to **potvrzení jaderné strategie** a argument pro spolupráci v EU, například u jaderného tepla.",
+      "key_figure": ""
+    }
+  ],
+  "executive_summary_cs": "",
+  "swot": {
+    "strengths": [
+      {
+        "text_cs": "Vysoké čerpání OPŽP ukazuje, že Česko umí využít evropské peníze na environmentální projekty.",
+        "evidence_item_ids": [
+          "7b3e4a2cd7a4"
+        ],
+        "geo": "CZ"
+      },
+      {
+        "text_cs": "Rostoucí velká bateriová úložiště, například ve Stonavě na místě bývalého dolu, zvyšují flexibilitu soustavy.",
+        "evidence_item_ids": [
+          "7908a717cabb"
+        ],
+        "geo": "CZ"
+      },
+      {
+        "text_cs": "Regulátor drží regulované ceny blízko inflace, což tlumí šok pro domácnosti.",
+        "evidence_item_ids": [
+          "32ba5caae1e4"
+        ],
+        "geo": "CZ"
+      }
+    ],
+    "weaknesses": [
+      {
+        "text_cs": "Zranitelnost vůči tržním cenám je vysoká: účty zvyšují dodavatelé a spot, nikoli jen regulace.",
+        "evidence_item_ids": [
+          "13f336b63be0",
+          "a3d85fef015b"
+        ],
+        "geo": "CZ"
+      },
+      {
+        "text_cs": "Výpadek Temelína ukázal závislost soustavy na velkých zdrojích a nutnost rychlé zálohy.",
+        "evidence_item_ids": [
+          "0d80d919bb30"
+        ],
+        "geo": "CZ"
+      },
+      {
+        "text_cs": "Média rámují energetiku hlavně přes náklady a zátěž, což zhoršuje prostor pro komunikaci dekarbonizace.",
+        "evidence_item_ids": [
+          "13f336b63be0",
+          "d8cc95fcf9f1"
+        ],
+        "geo": "CZ"
+      }
+    ],
+    "opportunities": [
+      {
+        "text_cs": "Jaderné teplo a horkovod Dukovany–Brno mohou nahradit plyn ve vytápění, pokud EU zjednoduší povolování.",
+        "evidence_item_ids": [
+          "50e8aab5e474"
+        ],
+        "geo": "EU"
+      },
+      {
+        "text_cs": "Inovační fond nabízí miliardy eur z povolenek na čisté technologie.",
+        "evidence_item_ids": [
+          "268100da3ac4"
+        ],
+        "geo": "EU"
+      },
+      {
+        "text_cs": "Studie z Eurobarometru naznačuje, že skeptici k úsporám na účtech nemusí odmítat koordinaci EU, což otevírá prostor pro komunikaci.",
+        "evidence_item_ids": [
+          "19747cca58e2"
+        ],
+        "geo": "EU"
+      }
+    ],
+    "threats": [
+      {
+        "text_cs": "Tlak na přehodnocení povolenek může oslabit hlavní nástroj dekarbonizace a znejistit investory.",
+        "evidence_item_ids": [
+          "5fb5ccfd4b82"
+        ],
+        "geo": "EU"
+      },
+      {
+        "text_cs": "Zjednodušující omnibus a pravidla bezpečnosti zásob mohou změnit rámec evropské politiky tak, že se oslabí environmentální ochrana.",
+        "evidence_item_ids": [
+          "12ef9e19d38a",
+          "cc40d47931b5"
+        ],
+        "geo": "EU"
+      },
+      {
+        "text_cs": "Vysoké ceny plynu a elektřiny v Evropě zvyšují riziko inflace a stagflace.",
+        "evidence_item_ids": [
+          "2108441943d7",
+          "a3d85fef015b"
+        ],
+        "geo": "GLOBAL"
+      }
+    ]
+  },
+  "top_items": [],
+  "public_attitudes_cs": {
+    "summary_cs": "CVVM zveřejnilo data o postojích k energetickému využití odpadů a nové studie ukazují, jak lidé vnímají klimatickou politiku a energetickou koordinaci v EU. Jde hlavně o zahraniční studie, ne o nový český průzkum k dekarbonizaci.",
+    "surveys": [
+      {
+        "institution": "CVVM (Centrum pro výzkum veřejného mínění)",
+        "fieldwork": "červenec 2026",
+        "country": "Česko",
+        "sample_n": "neuvedeno",
+        "method": "pravděpodobnostní Panel Naše společnost",
+        "finding_cs": "Většina populace ČR (57 %) deklaruje určitou znalost problematiky energetického využití odpadů. Průzkum zkoumá i přijatelnost lokalit a kompenzace pro místní komunity.",
+        "evidence_item_ids": [
+          "af69683c3ab2"
+        ]
+      },
+      {
+        "institution": "Energies (studie A. Pawłowski, P. Rydzewski, data Eurobarometer 101.4)",
+        "fieldwork": "2024",
+        "country": "EU27",
+        "sample_n": "26 404 respondentů",
+        "method": "analýza dat Eurobarometru",
+        "finding_cs": "17,47 % respondentů podporuje environmentální přínosy a zároveň pochybuje o nižších účtech. Tato skupina měla o 22,87 procentního bodu nižší upravenou pravděpodobnost, že preferuje žádnou koordinaci EU.",
+        "evidence_item_ids": [
+          "19747cca58e2"
+        ]
+      },
+      {
+        "institution": "Regional Studies Regional Science (Kircher, Windegger)",
+        "fieldwork": "neuvedeno",
+        "country": "Itálie (Jižní Tyrolsko)",
+        "sample_n": "1028",
+        "method": "pravděpodobnostní vzorek obyvatel",
+        "finding_cs": "Pozastavení demokratických procedur kvůli klimatu odmítlo 36,8 % respondentů, v výjimečných případech ho podpořilo 39,7 % a bezpodmínečně 13,9 %.",
+        "evidence_item_ids": [
+          "36967de8819a"
+        ]
+      },
+      {
+        "institution": "Journal of Environmental Economics and Management (Fang, Innocenti)",
+        "fieldwork": "neuvedeno",
+        "country": "USA",
+        "sample_n": "neuvedeno",
+        "method": "předregistrovaný experiment",
+        "finding_cs": "Věcné vysvětlení a sociální normy samostatně zvyšují krátkodobou podporu uhlíkové daně. Jejich kombinace snižuje silný odpor a efekt trvá měsíce, hlavně u republikánů a nezávislých.",
+        "evidence_item_ids": [
+          "55f8cc6e8beb"
+        ]
+      }
+    ],
+    "communication_recommendations": []
+  },
+  "forecasts_cs": [],
+  "by_region": null,
+  "watchlist_cs": [
+    {
+      "when": "1. 1. 2027",
+      "text_cs": "Od Nového roku začnou platit nové regulované ceny a vyšší platby za jistič. Projeví se v účtech domácností a ve vnímání nákladů dekarbonizace.",
+      "evidence_item_ids": [
+        "32ba5caae1e4",
+        "d8cc95fcf9f1"
+      ]
+    },
+    {
+      "when": "",
+      "text_cs": "Sledovat, zda česká vláda spolu s Polskem prosadí v EU přehodnocení povolenek a vazby cen plynu a elektřiny. Rozhodne Komise, Rada a Parlament. Dopad na ceny i cíle ETS.",
+      "evidence_item_ids": [
+        "5fb5ccfd4b82",
+        "f7204561879b"
+      ]
+    },
+    {
+      "when": "",
+      "text_cs": "Sledovat vývoj spotových cen elektřiny a plynu v zimě: pokud zůstanou vysoké, promítnou se do obchodní složky cen. Zvyšuje to tlak na inflaci a podporu politik.",
+      "evidence_item_ids": [
+        "a3d85fef015b",
+        "e11738a8f30b"
+      ]
+    },
+    {
+      "when": "",
+      "text_cs": "Sledovat navazující kroky Komise po zrušení zimních pravidel plnění zásobníků plynu. Určí, jak bude EU řešit energetickou bezpečnost.",
+      "evidence_item_ids": [
+        "cc40d47931b5"
+      ]
+    },
+    {
+      "when": "",
+      "text_cs": "Sledovat zveřejnění zbývajících částí CVVM šetření z července 2026 o Zelené dohodě a jaderné energetice. Pro výzkumný tým půjde o hlavní česká data o postojích.",
+      "evidence_item_ids": [
+        "af69683c3ab2"
+      ]
+    },
+    {
+      "when": "",
+      "text_cs": "Sledovat přípravu největších bateriových úložišť, včetně projektu Babylon na Liberecku, o němž je veřejně málo informací. Úložiště ovlivní stabilitu sítě a ceny.",
+      "evidence_item_ids": [
+        "4aa79d60997c",
+        "7908a717cabb"
+      ]
+    },
+    {
+      "when": "",
+      "text_cs": "Sledovat, zda MŽP po prioritách pro další období OPŽP (Operační program Životní prostředí) připraví konkrétní výzvy. Rozhodne o dostupných penězích pro projekty.",
+      "evidence_item_ids": [
+        "7b3e4a2cd7a4"
+      ]
+    }
+  ],
+  "opportunities_cs": [
+    {
+      "item_id": "3f80ec02c2a7",
+      "title_cs": "European Energy Communities Facility (LIFE-2027-CET-ENERCOMFACILITY)",
+      "funder": "Evropská komise (LIFE – Clean Energy Transition)",
+      "amount_min": "neuvedeno",
+      "amount_max": "neuvedeno",
+      "open_from": "1. 12. 2026",
+      "deadline": "2. 3. 2027",
+      "summary_cs": "Výzva podporuje rozvoj projektů komunitní energetiky, národní sítě expertů a poraden a výměnu osvědčených postupů mezi komunitami. Rozpočet tématu je 15 000 000 EUR.",
+      "stem_role_cs": "Partner nebo subdodavatel konsorcia (nejlépe s národní energetickou agenturou nebo asociací komunitní energetiky): průzkum postojů a zájmu o komunitní energetiku v ČR, participativní workshopy s obcemi a domácnostmi a hodnocení dopadů podpory.",
+      "title": "European Energy Communities Facility (LIFE-2027-CET-ENERCOMFACILITY)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY",
+      "source_name": "EU Funding & Tenders Portal (výzvy)"
+    },
+    {
+      "item_id": "3e58153d802a",
+      "title_cs": "Agroforestry for soil health at landscape level (HORIZON-MISS-2027-05-SOIL-03-two-stage)",
+      "funder": "Evropská komise (Horizon Europe – Soil Deal for Europe Mission)",
+      "amount_min": "min. 8 000 000 EUR",
+      "amount_max": "max. 8 000 000 EUR",
+      "open_from": "4. 2. 2027",
+      "deadline": "8. 4. 2027",
+      "summary_cs": "Výzva se štítkem SSH podporuje rozšíření agrolesnictví na úrovni krajiny ve prospěch zdraví půdy a klimatických cílů EU. Je určena konsorciím včetně výzkumných a zemědělských aktérů.",
+      "stem_role_cs": "Partner konsorcia (se zemědělským výzkumným ústavem nebo univerzitou) pro SSH část: šetření postojů zemědělců a veřejnosti k agrolesnictví, fokusní skupiny a participativní workshopy se zemědělci a stakeholdery.",
+      "title": "Agroforestry for soil health at landscape level (HORIZON-MISS-2027-05-SOIL-03-two-stage)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-03-two-stage",
+      "source_name": "EU Funding & Tenders Portal (výzvy)"
+    }
+  ],
+  "sentiment": {
+    "index": 2,
+    "label_cs": "přibližně vyrovnaná",
+    "n": 233,
+    "negative": 0.2,
+    "neutral": 0.566,
+    "positive": 0.233,
+    "by_region": [
+      {
+        "region": "CZ",
+        "n": 19,
+        "negative": 0.234,
+        "neutral": 0.458,
+        "positive": 0.308,
+        "index": 0
+      },
+      {
+        "region": "EU",
+        "n": 75,
+        "negative": 0.229,
+        "neutral": 0.524,
+        "positive": 0.247,
+        "index": 3
+      },
+      {
+        "region": "US",
+        "n": 27,
+        "negative": 0.108,
+        "neutral": 0.491,
+        "positive": 0.4,
+        "index": 13
+      },
+      {
+        "region": "GLOBAL",
+        "n": 112,
+        "negative": 0.178,
+        "neutral": 0.664,
+        "positive": 0.157,
+        "index": -2
+      }
+    ],
+    "most_positive_id": "268100da3ac4",
+    "most_negative_id": "a3d85fef015b"
+  },
+  "media": {
+    "n_collected": 4129,
+    "n_candidates": 541,
+    "n_relevant": 187,
+    "collection_since": "2026-11-30T03:35:25.181466Z",
+    "outlets": [
+      {
+        "outlet": "Parlamentní listy",
+        "collected": 271,
+        "relevant": 20
+      },
+      {
+        "outlet": "iDNES.cz – zpravodaj",
+        "collected": 323,
+        "relevant": 17
+      },
+      {
+        "outlet": "Novinky.cz",
+        "collected": 346,
+        "relevant": 14
+      },
+      {
+        "outlet": "iDNES.cz – ekonomika",
+        "collected": 50,
+        "relevant": 14
+      },
+      {
+        "outlet": "Deník.cz",
+        "collected": 408,
+        "relevant": 12
+      },
+      {
+        "outlet": "E15",
+        "collected": 136,
+        "relevant": 12
+      },
+      {
+        "outlet": "Aktuálně.cz",
+        "collected": 220,
+        "relevant": 11
+      },
+      {
+        "outlet": "Aktuálně.cz – ekonomika",
+        "collected": 38,
+        "relevant": 9
+      },
+      {
+        "outlet": "Blesk.cz",
+        "collected": 351,
+        "relevant": 8
+      },
+      {
+        "outlet": "FORUM 24",
+        "collected": 201,
+        "relevant": 8
+      },
+      {
+        "outlet": "Hospodářské noviny",
+        "collected": 167,
+        "relevant": 8
+      },
+      {
+        "outlet": "Seznam Zprávy",
+        "collected": 298,
+        "relevant": 7
+      },
+      {
+        "outlet": "ČT24 – všechny zprávy",
+        "collected": 173,
+        "relevant": 7
+      },
+      {
+        "outlet": "CNN Prima News",
+        "collected": 298,
+        "relevant": 6
+      },
+      {
+        "outlet": "iROZHLAS – všechny zprávy",
+        "collected": 228,
+        "relevant": 6
+      },
+      {
+        "outlet": "Hospodářské noviny – Byznys",
+        "collected": 73,
+        "relevant": 6
+      },
+      {
+        "outlet": "Deník N",
+        "collected": 141,
+        "relevant": 5
+      },
+      {
+        "outlet": "Respekt",
+        "collected": 103,
+        "relevant": 3
+      },
+      {
+        "outlet": "Info.cz",
+        "collected": 60,
+        "relevant": 3
+      },
+      {
+        "outlet": "iROZHLAS – Věda a technologie",
+        "collected": 31,
+        "relevant": 3
+      },
+      {
+        "outlet": "Lidovky.cz",
+        "collected": 83,
+        "relevant": 2
+      },
+      {
+        "outlet": "Reflex",
+        "collected": 77,
+        "relevant": 2
+      },
+      {
+        "outlet": "Deník Referendum",
+        "collected": 23,
+        "relevant": 2
+      },
+      {
+        "outlet": "ČT24 – Věda",
+        "collected": 13,
+        "relevant": 2
+      },
+      {
+        "outlet": "Ekonom",
+        "collected": 17,
+        "relevant": 0
+      }
+    ],
+    "topics": {
+      "ceny_energii": 43,
+      "energeticka_bezpecnost": 36,
+      "jadro": 25,
+      "doprava": 16,
+      "klimaticka_politika": 13,
+      "jine": 11,
+      "pocasi_a_adaptace": 10,
+      "teplo_a_budovy": 9,
+      "veda_o_klimatu": 8,
+      "obnovitelne_zdroje": 8,
+      "uhli": 6,
+      "ets2_a_povolenky": 2
+    },
+    "frames": {
+      "naklady_a_zatez": 51,
+      "neutralni_informovani": 38,
+      "energeticka_bezpecnost": 24,
+      "politicky_konflikt": 23,
+      "ekonomicka_prilezitost": 21,
+      "zdravi_a_zivotni_prostredi": 17,
+      "technologie_a_inovace": 9,
+      "spravedlnost_a_socialni_dopady": 2,
+      "odpovednost_a_moralka": 1,
+      "skepse_a_odmitani": 1
+    },
+    "genres": {
+      "zprava": 140,
+      "analyza": 18,
+      "rozhovor": 14,
+      "jine": 9,
+      "komentar": 6
+    },
+    "tone_index": 3,
+    "draft": {
+      "headline_cs": "Česká média v týdnu W49 nejvíc řešila ceny energií, plyn a bezpečnost, jádro hlavně kvůli incidentu v Rusku; klima ustoupilo do pozadí.",
+      "summary_cs": "Z 4129 zachycených článků se energetice a klimatu věnovalo 187. Nejčastější byly **ceny energií** (43 článků) a **energetická bezpečnost** (36). Jádro mělo 25 článků, hodně z nich se týkalo incidentu v ruském Sarově. Průměrné vyznění vůči dekarbonizaci bylo 3, tedy téměř neutrální.",
+      "themes": [
+        {
+          "title_cs": "Zdražování energií a regulované ceny",
+          "text_cs": "Média psala o **dražším plynu a elektřině** příští rok i o inflaci. Řešila regulované ceny, sektorové daně a Havlíčkův plán kompenzací.",
+          "evidence_item_ids": [
+            "9c93fdf8023d",
+            "e11738a8f30b",
+            "13f336b63be0",
+            "2fd9eead3a86",
+            "d1b513151ac2",
+            "d53cf47e7b86"
+          ]
+        },
+        {
+          "title_cs": "Plyn v zásobnících a zima",
+          "text_cs": "Zprávy upozorňovaly, že zásoby plynu v EU **klesají nejrychleji za deset let**. Objevila se i otázka, zda Evropě hrozí zdražení.",
+          "evidence_item_ids": [
+            "a588d515f8ac",
+            "9ee8bce5fc46",
+            "2103e0da9d82",
+            "420f2c831c7a",
+            "08bba7f81368"
+          ]
+        },
+        {
+          "title_cs": "Útoky na ukrajinskou energetiku",
+          "text_cs": "Zpravodajství o ruském útoku na tepelnou elektrárnu a Zelenského varování před **blackoutem** přinesla řada webů, většinou ve formě krátkých zpráv.",
+          "evidence_item_ids": [
+            "7bd249afc530",
+            "692d57d78fd8",
+            "958bdd3ad188",
+            "9a612a08d08e",
+            "83de9ec08058"
+          ]
+        },
+        {
+          "title_cs": "Incident v ruském Sarově",
+          "text_cs": "Jaderný incident v Sarově vyvolal zpravodajství, analýzy a rozhovory s odborníky. Zazníval hlavně **uklidňující tón**: únik radiace nikdo nepozoroval.",
+          "evidence_item_ids": [
+            "59622499f7ed",
+            "36e6876538a9",
+            "05884bdac5d0",
+            "027b7b97cf6c",
+            "fce8c0a0a6f1",
+            "2ed44d7a48a5"
+          ]
+        },
+        {
+          "title_cs": "Dukovany, Temelín a ČEZ",
+          "text_cs": "Psalo se o **dukovanské zakázce**, výpadku bloku v Temelíně a americkém palivu. Zároveň média sledovala rozdělení ČEZ.",
+          "evidence_item_ids": [
+            "799b437b6c17",
+            "a18b006b6e41",
+            "0d80d919bb30",
+            "e20c822db63e",
+            "41317aabd8db"
+          ]
+        }
+      ],
+      "framing_cs": "Převažoval rámec nákladů a zátěže (51 článků), následovalo neutrální informování (38). Energetická bezpečnost (24) a politický konflikt (23) byly zhruba vyrovnané. Náklady dominovaly u cen energií, bezpečnost u zpráv z Ukrajiny a o plynu.",
+      "outlets_cs": "Nejvíc relevantních textů měly v tomto týdnu Parlamentní listy (20), iDNES.cz – zpravodaj (17) a Novinky.cz (14). Parlamentní listy často přinášely výroky politiků. Ekonomická vydání iDNES.cz a Aktuálně.cz a E15 se věnovala spíše firmám, daním a ČEZ. Komentářů bylo jen 6 ze 187 textů.",
+      "notable": [
+        {
+          "title_cs": "Rozhovor s ministrem Červeným",
+          "text_cs": "Ministr tvrdí, že **Green Deal je mrtev**. Je to nejvýraznější politické prohlášení o klimatické politice v zachycených článcích.",
+          "evidence_item_ids": [
+            "171862a0ffb2"
+          ]
+        },
+        {
+          "title_cs": "Rahmstorf o fosilní lobby",
+          "text_cs": "Nobelista přirovnal fosilní lobby na klimatických jednáních k **drogovému dealerovi**. Je to příklad ostřejšího rámce v rozhovoru.",
+          "evidence_item_ids": [
+            "db3141155c1f"
+          ]
+        },
+        {
+          "title_cs": "Rekordně teplý listopad",
+          "text_cs": "Zpráva o listopadu s odchylkou dvou stupňů a komentář o překročení hranice dvou stupňů ukazují, jak se **věda o klimatu** objevila v týdnu.",
+          "evidence_item_ids": [
+            "7809b1ef024f",
+            "507f44a140d9"
+          ]
+        }
+      ]
+    },
+    "articles": [
+      {
+        "id": "b78435e8d7a2",
+        "title": "Pět pater pod Národním divadlem. Jak se za 302 milionů proměnilo jeho energetické srdce. Teplo bere z Vltavy i z jevištní techniky",
+        "url": "https://archiv.hn.cz/c1-67968960-pet-pater-pod-narodnim-divadlem-jak-se-za-302-milionu-promenilo-jeho-energeticke-srdce-teplo-bere-z-vltavy-i-z-jevistni-techniky",
+        "outlet": "Hospodářské noviny – Byznys",
+        "published_at": "2026-12-06T23:00:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "analyza",
+        "tone": 1
+      },
+      {
+        "id": "586bac290a6c",
+        "title": "Majitel bytovek na Bruntálsku odmítá opravit topení. Lidé v nich mrznou",
+        "url": "https://cnn.iprima.cz/majitel-bytovek-na-bruntalsku-odmita-opravit-topeni-lide-v-nich-mrznou-529113",
+        "outlet": "CNN Prima News",
+        "published_at": "2026-12-06T22:21:56Z",
+        "topic": "teplo_a_budovy",
+        "frame": "spravedlnost_a_socialni_dopady",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "357fcc0924c5",
+        "title": "Rusko chystá nové útoky, varuje Zelenskyj. Přicestoval do Británie",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-chysta-nove-utoky-chce-uplny-black-out-na-ukrajine-varoval-zelenskyj.A261206_163441_zahranicni_kurl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-06T19:51:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "6adc1c245dfa",
+        "title": "Rusko chce rozbít ukrajinskou logistiku a způsobit blackout, varoval Zelenskyj. Kyjev jedná se spojenci",
+        "url": "https://www.forum24.cz/rusko-chce-rozbit-ukrajinskou-logistiku-a-zpusobit-blackout-varoval-zelenskyj-kyjev-jedna-se-spojenci",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-06T19:12:21Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "7bd249afc530",
+        "title": "Rusko zaútočilo ukrajinskou tepelnou elektrárnu. Chystá další údery na energetiku, varoval Zelenskyj",
+        "url": "https://www.forum24.cz/rusko-zautocilo-ukrajinskou-tepelnou-elektrarnu-chysta-dalsi-udery-na-energetiku-varoval-zelenskyj",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-06T18:22:20Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "9a612a08d08e",
+        "title": "Rusko chce blackout na Ukrajině, řekl Zelenskyj. Rakety poničily elektrárnu",
+        "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-chce-blackout-na-ukrajine-rekl-zelenskyj-rakety-ponicily-elektrarnu-322316",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-12-06T17:35:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "692d57d78fd8",
+        "title": "Rusko zaútočilo na ukrajinskou tepelnou elektrárnu a vážně ji poškodilo",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-utok-elektrarna.A261206_173516_zahranicni_kurl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-06T17:11:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "958bdd3ad188",
+        "title": "Rusko stupňuje útoky na ukrajinskou energetiku. Zelenskyj varuje před totálním blackoutem",
+        "url": "https://www.e15.cz/zahranicni/rusko-stupnuje-utoky-na-ukrajinskou-energetiku-zelenskyj-varuje-pred-totalnim-blackoutem-1437848",
+        "outlet": "E15",
+        "published_at": "2026-12-06T17:07:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "91eb0998457e",
+        "title": "Rusko zaútočilo na ukrajinskou elektrárnu, vážně ji poškodilo. Úřady hlásí i zranění",
+        "url": "https://cnn.iprima.cz/ruske-utoky-na-ukrajinskou-energetiku-pokracuji-vazne-poskodily-tepelnou-elektrarnu-529099",
+        "outlet": "CNN Prima News",
+        "published_at": "2026-12-06T16:51:25Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "83de9ec08058",
+        "title": "Rusko udeřilo na ukrajinskou elektrárnu a vážně ji poškodilo, hlásí energetici",
+        "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-na-ukrajinskou-elektrarnu-a-vazne-ji-poskodilo-hlasi-energetici-380253",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-12-06T16:48:47Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "322a622457b2",
+        "title": "iDNES z kraje: Na sucho reagujeme, zasněžovat na Lipně chceme co nejefektivněji",
+        "url": "https://www.idnes.cz/ceske-budejovice/zpravy/podcast-idnes-z-kraje-matej-kratochvil-rodinny-areal-lipno-lyzovani.A261126_104434_budejovice-zpravy_mrl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-06T16:44:00Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "d6213ee63577",
+        "title": "Rusko zaútočilo na ukrajinskou tepelnou elektrárnu",
+        "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-zautocilo-na-ukrajinskou-tepelnou-elektrarnu-40612314",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-06T16:34:04Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "1bc9c1160d2c",
+        "title": "Jak používat WC bez vody při blackoutu nebo odstávce vodovodu",
+        "url": "https://www.denik.cz/bydleni/pouzivani-wc-bez-vody-blackout/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=bydleni",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-06T16:30:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "neutralni_informovani",
+        "genre": "jine",
+        "tone": 0
+      },
+      {
+        "id": "85254163ae15",
+        "title": "Moravské univerzity společně podpoří ukrajinské vysoké školy. Pořádají finanční sbírku",
+        "url": "https://www.irozhlas.cz/zpravy-domov/moravske-univerzity-spolecne-podpori-ukrajinske-vysoke-skoly-poradaji-financni_2612061720_bod",
+        "outlet": "iROZHLAS – všechny zprávy",
+        "published_at": "2026-12-06T16:20:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "02fdca3b7f1d",
+        "title": "Oteplení zrychlilo, možná jsme ho podcenili, říká slavný klimatolog",
+        "url": "https://www.seznamzpravy.cz/clanek/zahranicni-otepleni-zrychlilo-mozna-jsme-ho-podcenili-rika-slavny-klimatolog-321809",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-12-06T16:05:00Z",
+        "topic": "veda_o_klimatu",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "rozhovor",
+        "tone": 2
+      },
+      {
+        "id": "d8cc95fcf9f1",
+        "title": "Domácnosti si připlatí za jistič, někde i více než 900 korun ročně",
+        "url": "https://www.novinky.cz/clanek/ekonomika-domacnosti-si-priplati-za-jistic-nekde-i-vice-nez-900-korun-rocne-40611842",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-06T14:43:20Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "08bba7f81368",
+        "title": "Budeme v zimě mrznout? „Plynový blackout“ je reálné riziko",
+        "url": "https://www.parlamentnilisty.cz/arena/rozhovory/Budeme-v-zime-mrznout-Plynovy-blackout-je-realne-riziko-800507",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-06T12:21:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "rozhovor",
+        "tone": -1
+      },
+      {
+        "id": "4b02b94220e3",
+        "title": "Ceny baterií se v jednotlivých částech světa liší. V Evropě zlevnily o čtyři procenta",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/ceny-baterii-se-v-jednotlivych-castech-sveta-lisi-v-evrope-zlevnily-o-ctyri-procenta.A261202_152251_eko-zahranicni_jla#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-06T11:00:00Z",
+        "topic": "jine",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "1a63a62119e4",
+        "title": "Svět poprvé více chladí než topí",
+        "url": "https://denikn.cz/2280090/svet-poprve-vice-chladi-nez-topi/",
+        "outlet": "Deník N",
+        "published_at": "2026-12-06T09:25:56Z",
+        "topic": "klimaticka_politika",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "662b117e581f",
+        "title": "Rekordní teplo, mokro i sucho. Francie zažila rok plný extrémů",
+        "url": "https://www.novinky.cz/clanek/pocasi-rekordni-teplo-mokro-i-sucho-francie-zazila-rok-plny-extremu-40612021",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-06T08:46:00Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "50251e76f583",
+        "title": "Na stavbách chybí lidi. Robot nahradí pět zedníků, říká Kamil Jeřábek",
+        "url": "https://www.denik.cz/ekonomika/na-stavbach-chybi-lidi-robot-nahradi-pet-zedniku-rika-kamil-jerabek/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-06T05:20:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "6bf20354a3e4",
+        "title": "Přehled cen: O kolik zdraží vánoční kapři? Kilo i za 160 Kč, na sádkách méně",
+        "url": "https://www.blesk.cz/clanek/zpravy-domaci/854102/prehled-cen-o-kolik-zdrazi-vanocni-kapri-kilo-i-za-160-kc-na-sadkach-mene.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-12-06T04:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "513821afc78d",
+        "title": "Trvalá daň z nadměrných zisků šokovala poslance. Tři byli pro, pak ale přišel zvrat",
+        "url": "https://zpravy.aktualne.cz/ekonomika/ceska-ekonomika/trvala-dan-z-nadmernych-zisku-sokovala-poslance-tri-byli-pro-pak-ale-prisel-zvrat/r~aaa2931a67cf8be57d4095842b9990bf/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-05T17:19:00Z",
+        "topic": "ceny_energii",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "c1510bd955ae",
+        "title": "„Světové benzince“ dochází benzin. Ukrajinské útoky zasáhly Rusy na nečekaném místě",
+        "url": "https://zpravy.aktualne.cz/zahranici/svetove-benzince-dochazi-benzin-ukrajinske-utoky-zasahly-rusy-na-necekanem-miste/r~aaa290e68c1094be786b51d02db6165a/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-05T15:48:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "8d3655aa49e5",
+        "title": "Mráz klimatickou změnu nevyvrací. Podívejte se, jak z Česka ubývají mrazové dny",
+        "url": "https://www.novinky.cz/clanek/pocasi-mraz-klimatickou-zmenu-nevyvraci-podivejte-se-jak-z-ceska-ubyvaji-mrazove-dny-40599753",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-05T13:49:44Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "analyza",
+        "tone": 1
+      },
+      {
+        "id": "d1b513151ac2",
+        "title": "Sektorové daně projednají vládní špičky do Vánoc, variant je víc",
+        "url": "https://www.e15.cz/domaci/politika/sektorove-dane-projednaji-vladni-spicky-do-vanoc-variant-je-vic-1437839",
+        "outlet": "E15",
+        "published_at": "2026-12-05T13:06:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "2103e0da9d82",
+        "title": "Máme se bát? Kvůli brzkým mrazům mizí plyn z českých zásobníků mnohem rychleji",
+        "url": "https://www.denik.cz/ekonomika/cesko-kvuli-mrazum-mizi-plyn-z-ceskych-zasobniku-mnohem-rychleji/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-05T12:00:44Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "db752fcb72c2",
+        "title": "Expert varuje: Ceny plynu se mění. Kdo čeká na další zlevnění, může prodělat",
+        "url": "https://www.idnes.cz/spotrebitel/test/expert-varuje-ceny-plynu-se-meni-kdo-ceka-na-dalsi-zlevneni-muze-take-prodelat.A261012_083942_test_matt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-05T09:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "jine",
+        "tone": 0
+      },
+      {
+        "id": "29fc16c08921",
+        "title": "ČEZ: Nová teplárna v Trmicích vyjde na 12 miliard",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/CEZ-Nova-teplarna-v-Trmicich-vyjde-na-12-miliard-800413",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-05T08:11:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "ebf09247587b",
+        "title": "Průšvih jako dělo. Havlíček ukázal, jak EU ničí český průmysl",
+        "url": "https://www.parlamentnilisty.cz/arena/monitor/Prusvih-jako-delo-Havlicek-ukazal-jak-EU-nici-cesky-prumysl-800459",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-05T07:58:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "14184a666f03",
+        "title": "Evropský závod o umělou inteligenci může ohrozit klimatické cíle",
+        "url": "https://www.forum24.cz/evropsky-zavod-o-umelou-inteligenci-muze-ohrozit-klimaticke-cile",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-05T04:00:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "98bf73750fe3",
+        "title": "El Niño, mrazy, ale i teploty okolo čtyřiceti stupňů. Svět sužuje extrémní počasí",
+        "url": "https://cnn.iprima.cz/el-nino-mrazy-ale-i-teploty-okolo-ctyriceti-stupnu-svet-suzuje-extremni-pocasi-529004",
+        "outlet": "CNN Prima News",
+        "published_at": "2026-12-04T21:41:13Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "neutralni_informovani",
+        "genre": "jine",
+        "tone": 0
+      },
+      {
+        "id": "0e458706881a",
+        "title": "Pohonné hmoty podraží, stát zvyšuje cenové stropy",
+        "url": "https://www.parlamentnilisty.cz/arena/monitor/Pohonne-hmoty-podrazi-stat-zvysuje-cenove-stropy-800444",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-04T21:13:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "420f2c831c7a",
+        "title": "Evropa vyčerpává zásoby plynu rekordním tempem. Čechům hrozí další vlna zdražování",
+        "url": "https://www.forum24.cz/evropa-vycerpava-zasoby-plynu-rekordnim-tempem-cechum-hrozi-dalsi-vlna-zdrazovani",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-04T19:14:33Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "1edf5aba0c2b",
+        "title": "Výroba plastů v Číně nabírá gigantických rozměrů. Provozy jinde zavírají",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/vyroba-plastu-v-cine-nabira-gigantickych-rozmeru-provozy-jinde-zaviraji.A261204_134423_eko-zahranicni_jla#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-04T19:00:00Z",
+        "topic": "doprava",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "4082579990bf",
+        "title": "Přitvrdíme proti ruské stínové flotile, shodly se evropské země včetně Česka",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/evropa-stinova-flotila-rusko-valka-na-ukrajine-francie-britanie.A261204_193157_zahranicni_jhr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-04T18:47:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "fefe78aa0777",
+        "title": "EU chce zmírnit pravidla pro zásoby plynu před zimou",
+        "url": "https://www.parlamentnilisty.cz/arena/monitor/EU-chce-zmirnit-pravidla-pro-zasoby-plynu-pred-zimou-800403",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-04T18:31:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "11072f9e0888",
+        "title": "Spojenci Ukrajiny chtějí udeřit na celou ruskou stínovou flotilu",
+        "url": "https://www.forum24.cz/spojenci-ukrajiny-chteji-uderit-na-celou-ruskou-stinovou-flotilu",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-04T18:07:50Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "6d94a1db1efb",
+        "title": "ČEZ: Kontrola potvrdila kvalitu tlakové nádoby reaktoru v Temelíně",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/CEZ-Kontrola-potvrdila-kvalitu-tlakove-nadoby-reaktoru-v-Temeline-800415",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-04T16:40:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "b72e3279ae9b",
+        "title": "Baxa (ODS): Hlubinné úložiště prostě potřebujeme",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Baxa-ODS-Hlubinne-uloziste-proste-potrebujeme-800430",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-04T16:17:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "jine",
+        "tone": 0
+      },
+      {
+        "id": "9a1a7484a1d5",
+        "title": "Dvě hodiny proudu pro Brno i po výpadku. V Medlánkách vzniklo největší bateriové úložiště ve městě",
+        "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihocesky-kraj-dve-hodiny-proudu-pro-brno-i-po-vypadku-v-medlankach-vzniklo-nejvetsi-bateriove-uloziste-ve-meste-40612135",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-04T15:18:05Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "7f493516d646",
+        "title": "Ruské „Los Alamos“ vyrostlo ve svatém klášteře. Jádro zabíjelo vědce z tajného města již dříve",
+        "url": "https://cnn.iprima.cz/ruske-los-alamos-vzniklo-v-klastere-dnes-si-tam-putin-jezdi-pro-zpravy-o-jaderne-superzbrani-528946",
+        "outlet": "CNN Prima News",
+        "published_at": "2026-12-04T13:51:30Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "cf96899b6b0d",
+        "title": "Za auta zaplatili sto milionů, servis předem. Toyota prozradila, co bude se zákazníky zkrachovalého dealera",
+        "url": "https://zpravy.aktualne.cz/ekonomika/auto/pro-ridice/za-auta-zaplatili-sto-milionu-servis-predem-toyota-prozradila-co-bude-se-zakazniky-zkrachovaleho-dealera/r~aaa29d2cf15945a958793f2b600e0546/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-04T13:38:00Z",
+        "topic": "doprava",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "a139afdbeb52",
+        "title": "Trefa Vlastislava Břízy: Incident v ruském jaderném centru je důvodem k mimořádné obezřetnosti",
+        "url": "https://www.novinky.cz/clanek/komentare-trefy-trefa-vlastislava-brizy-incident-v-ruskem-jadernem-centru-je-duvodem-k-mimoradne-obezretnosti-40612115",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-04T13:31:30Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "komentar",
+        "tone": 0
+      },
+      {
+        "id": "2d0fdba20507",
+        "title": "Sarov už je otevřenější. O úniku bychom věděli, říká vědec, který v Rusku pracoval",
+        "url": "https://www.idnes.cz/zpravy/domaci/incident-rusko-atomova-bomba-jaderna-energie-petr-jancik-cesko-radiace.A261204_114134_domaci_svm#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-04T13:30:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "05884bdac5d0",
+        "title": "K ruským tvrzením musíme být obezřetní, jadernou havárii už bychom ale zachytili, říká šéf bezpečnostního úřadu",
+        "url": "https://denikn.cz/2279331/k-ruskym-tvrzenim-musime-byt-obezretni-jadernou-havarii-uz-bychom-ale-zachytili-rika-sef-bezpecnostniho-uradu/",
+        "outlet": "Deník N",
+        "published_at": "2026-12-04T13:23:40Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "e30191742e17",
+        "title": "Ceny pohonných hmot se opět zvednou. Týká se to benzinu i nafty",
+        "url": "https://cnn.iprima.cz/ceny-pohonnych-hmot-se-opet-zvednou-vyrazneji-zdrazi-benzin-528949",
+        "outlet": "CNN Prima News",
+        "published_at": "2026-12-04T13:23:04Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "36e6876538a9",
+        "title": "Co víme o havárii v Sarově, „ruském Los Alamos“, a proč o ní vůbec něco víme",
+        "url": "https://denikn.cz/2279006/co-vime-o-havarii-v-sarove-ruskem-los-alamos-a-proc-o-ni-vubec-neco-vime/",
+        "outlet": "Deník N",
+        "published_at": "2026-12-04T13:21:02Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "507f44a140d9",
+        "title": "Oteplení přesáhlo hranici dvou stupňů Celsia. Zatím na jeden měsíc",
+        "url": "https://denikreferendum.cz/clanek/239675-otepleni-presahlo-hranici-dvou-stupnu-celsia-zatim-na-jeden-mesic",
+        "outlet": "Deník Referendum",
+        "published_at": "2026-12-04T13:16:34Z",
+        "topic": "veda_o_klimatu",
+        "frame": "politicky_konflikt",
+        "genre": "komentar",
+        "tone": 2
+      },
+      {
+        "id": "021309bbfc42",
+        "title": "Benzin o víkendu výrazněji zdraží, nafta jen nepatrně",
+        "url": "https://www.novinky.cz/clanek/ekonomika-benzin-o-vikendu-zdrazi-40612133",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-04T13:10:18Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "d53cf47e7b86",
+        "title": "Inflace v roce 2027 zrychlí. Kromě energií zdraží například potraviny",
+        "url": "https://www.denik.cz/ekonomika/inflace-v-roce-2027-zrychli-bude-se-zdrazovat/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-04T13:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "59622499f7ed",
+        "title": "Ruské jaderné výzkumné středisko postihl vážný incident s oběťmi",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/v-ruskem-jadernem-vyzkumnem-stredisku-se-stal-zavazny-incident.A261204_084821_zahranicni_bro#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-04T12:59:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "9ffa4920c644",
+        "title": "Rusové shání dozimetry a jód po výbuchu jaderného střediska. Stěžují si na nedostatek informací",
+        "url": "https://www.forum24.cz/rusove-shani-dozimetry-a-jod-po-vybuchu-jaderneho-strediska-stezuji-si-na-nedostatek-informaci",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-04T12:56:26Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "6c59749cd1fa",
+        "title": "Pečlivě utajované místo, kde došlo k „vážnému incidentu“. Tohle o ruském jaderném ústavu víme",
+        "url": "https://zpravy.aktualne.cz/zahranici/zrodila-se-tu-sovetska-atomovka-i-car-bomba-pozar-v-ruskem-los-alamos-vyvolal-prizrak-cernobylu/r~aaa293a0cc509d367cf40aaf502b0df3/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-04T12:53:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "027b7b97cf6c",
+        "title": "Nic nenasvědčuje jaderné havárii. Únik radiace nepozorují ani státy okolo Ruska, říká Kochánek",
+        "url": "https://www.irozhlas.cz/zpravy-svet/nic-nenasvedcuje-jaderne-havarii-unik-radiace-nepozoruji-ani-staty-okolo-ruska_2612041336_adn",
+        "outlet": "iROZHLAS – všechny zprávy",
+        "published_at": "2026-12-04T12:36:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "87436d3b474e",
+        "title": "Vážná nehoda v ruském jaderném středisku: Hlásí první oběti! Český úřad situaci sleduje",
+        "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/854184/nehoda-v-ruskem-jadernem-stredisku-vazny-incident-500-km-od-moskvy-co-se-prihodilo.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-12-04T12:35:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "2ed44d7a48a5",
+        "title": "Incident v největším ruském jaderném středisku způsobil náhodný výbuch střelného prachu",
+        "url": "https://www.novinky.cz/clanek/zahranicni-incident-v-nejvetsim-ruskem-jadernem-stredisku-zpusobil-nahodny-vybuch-strelneho-prachu-40612112",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-04T12:17:15Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "f17d5aea361d",
+        "title": "Sarov je kolébkou sovětské atomové bomby. Pro Rusko má stále strategický význam",
+        "url": "https://ct24.ceskatelevize.cz/clanek/svet/sarov-je-kolebkou-sovetske-atomove-bomby-pro-rusko-ma-stale-strategicky-vyznam-380204",
+        "outlet": "ČT24 – Věda",
+        "published_at": "2026-12-04T12:10:04Z",
+        "topic": "jadro",
+        "frame": "energeticka_bezpecnost",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "7900f824f216",
+        "title": "Levná polena mizí v kamnech rychleji. Jaké dřevo se vyplatí kupovat",
+        "url": "https://www.denik.cz/dum-a-byt/drevo-vytapeni-vyhrevnost/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=dum-a-byt",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-04T12:00:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "723017d5c531",
+        "title": "Když už ruská autorita něco přizná, tak to musí být závažné, říká Bříza k incidentu v jaderném středisku",
+        "url": "https://www.irozhlas.cz/zpravy-svet/kdyz-uz-ruska-autorita-neco-prizna-tak-musi-byt-zavazne-rika-briza-k-incidentu-v_2612041210_adn",
+        "outlet": "iROZHLAS – všechny zprávy",
+        "published_at": "2026-12-04T11:10:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "16a80070acc3",
+        "title": "Zásahy do trhu s elektřinou? Vzduchem létají desítky miliardy",
+        "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-zasahy-do-trhu-s-elektrinou-vzduchem-letaji-desitky-miliardy-321187",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-12-04T11:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "055f68c78aaa",
+        "title": "S Ruskem je to těžké, ale druhý Černobyl nehrozí, říká šéf jaderného úřadu",
+        "url": "https://www.lidovky.cz/domov/nehoda-v-ruskem-jadernem-centru-lidem-v-cesku-nebezpeci-nehrozi-uvedl-urad.A261204_113140_ln_domov_lval#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+        "outlet": "Lidovky.cz",
+        "published_at": "2026-12-04T10:54:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "fce8c0a0a6f1",
+        "title": "S Ruskem je to těžké, ale druhý Černobyl nehrozí, říká šéf jaderného úřadu",
+        "url": "https://www.idnes.cz/zpravy/domaci/nehoda-v-ruskem-jadernem-centru-lidem-v-cesku-nebezpeci-nehrozi-uvedl-urad.A261204_101614_domaci_stvo#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-04T10:54:00Z",
+        "topic": "jadro",
+        "frame": "neutralni_informovani",
+        "genre": "rozhovor",
+        "tone": 0
+      },
+      {
+        "id": "a18b006b6e41",
+        "title": "„Úplně klidný bych nebyl.“ Šéf ČEZ zpochybnil harmonogram jaderné megazakázky",
+        "url": "https://zpravy.aktualne.cz/domaci/uplne-klidny-bych-nebyl-sef-cez-zpochybnil-harmonogram-jaderne-megazakazky/r~aaa2945635f580bcd2f402181934fec0/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-04T10:09:00Z",
+        "topic": "jadro",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "b3ebf8baf72d",
+        "title": "Tam za vodou v rákosí je ukryté energocentrum. Národní divadlo má teplo z Vltavy, další to mají v plánu",
+        "url": "https://www.e15.cz/byznys/prumysl-a-energetika/tam-za-vodou-v-rakosi-je-ukryte-energocentrum-narodni-divadlo-ma-teplo-z-vltavy-dalsi-to-maji-v-planu-1437803",
+        "outlet": "E15",
+        "published_at": "2026-12-04T10:00:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "07509d168f41",
+        "title": "Chystá se daňová revoluce namířená na elektromobily. Brzy by mohly platit více než spalováky",
+        "url": "https://zpravy.aktualne.cz/ekonomika/auto/pro-ridice/chysta-se-danova-revoluce-namirena-na-elektromobily-brzy-by-mohly-platit-vice-nez-spalovaky/r~aaa297e3eea2bb236d8c64c4fad79d30/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-04T09:57:00Z",
+        "topic": "doprava",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "1aa1fb4c564d",
+        "title": "Svět nezvládá recyklaci baterií. Polovina končí v komunálním odpadu, varuje OSN",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/svet-nezvlada-recyklaci-baterii-polovina-konci-v-komunalnim-odpadu-varuje-osn.A261203_161211_eko-zahranicni_hyk#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-04T09:51:00Z",
+        "topic": "jine",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "7809b1ef024f",
+        "title": "Listopad byl nejteplejší v dějinách měření. Odchylka dosáhla dvou stupňů",
+        "url": "https://ct24.ceskatelevize.cz/clanek/veda/listopad-byl-nejteplejsi-v-dejinach-mereni-odchylka-dosahla-dvou-stupnu-380192",
+        "outlet": "ČT24 – Věda",
+        "published_at": "2026-12-04T09:39:26Z",
+        "topic": "veda_o_klimatu",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "228bb72b9166",
+        "title": "Premiér Babiš: Konkurenceschopnost se rovná energie",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Premier-Babis-Konkurenceschopnost-se-rovna-energie-800408",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-04T09:21:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "dd4f78ff8f57",
+        "title": "Méně emisí, víc kamenné vlny. Závod na Rychnovsku nahrazuje koks plynem",
+        "url": "https://www.idnes.cz/hradec-kralove/zpravy/isover-nova-linka-plyn-koks-mineralni-vlna-emise-castolovice.A261203_161635_hradec-zpravy_the#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-04T09:11:00Z",
+        "topic": "jine",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "ed38146e90c8",
+        "title": "Letecké společnosti by mohly tajit část údajů o svých emisích. Díky jedné nenápadné poslankyni za ANO",
+        "url": "https://archiv.hn.cz/c1-67968220-letecke-spolecnosti-by-mohly-tajit-cast-udaju-o-svych-emisich-diky-jedne-nenapadne-poslankyni-za-ano",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-12-04T07:15:00Z",
+        "topic": "doprava",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "580243222de8",
+        "title": "Kapr ze štědrovečerního stolu nemizí, mění se ale jeho cesta do českých kuchyní",
+        "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kapr-ze-stedrovecerniho-stolu-nemizi-meni-se-ale-jeho-cesta-do-ceskych-kuchyni-380185",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-12-04T07:00:00Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "14ef8924665c",
+        "title": "Od ledna musí mít všechny domy dálkové odečty tepla. Hrozí pokuta až 200 tisíc",
+        "url": "https://www.novinky.cz/clanek/ekonomika-od-ledna-musi-mit-vsechny-domy-dalkove-odecty-tepla-hrozi-pokuta-az-200-tisic-40610711",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-04T04:20:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "ce4ce6cbaab7",
+        "title": "Energetická krize posiluje návrat jádra, nejvíce nových bloků se staví v Číně",
+        "url": "https://www.idnes.cz/ekonomika/domaci/energeticka-krize-posiluje-navrat-jadra-nejvice-novych-bloku-se-stavi-v-cine.A261203_145936_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-03T23:00:00Z",
+        "topic": "jadro",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "fbe0cde96da4",
+        "title": "Potěšil vás přeplatek? Neznamená to, že máte levný tarif, upozorňuje expert",
+        "url": "https://www.idnes.cz/magaziny/koktejl/potesil-vas-preplatek-neznamena-to-ze-mate-levny-tarif-upozornuje-expert.A261012_094304_test_matt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-03T23:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "e77c28e85698",
+        "title": "Trump podepsal zákon urychlující výstavbu energetických projektů",
+        "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-podepsal-zakon-urychlujici-vystavbu-energetickych-projektu-322175",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-12-03T22:03:22Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "a3fab20fe4eb",
+        "title": "Trump urychlí stavbu elektráren i datových center. Na úkor přírody, varují kritici",
+        "url": "https://zpravy.aktualne.cz/zahranici/trump-urychli-stavbu-elektraren-i-datovych-center-na-ukor-prirody-varuji-kritici/r~aaa29553c87979d0de7cd7f8c236d9cf/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-03T21:22:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "7b8d75ebd852",
+        "title": "Fialová (ANO): Kompenzace ve výši přesahující částku 25 procent výnosů",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Fialova-ANO-Kompenzace-ve-vysi-presahujici-castku-25-procent-vynosu-800394",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-03T19:05:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "naklady_a_zatez",
+        "genre": "jine",
+        "tone": -1
+      },
+      {
+        "id": "acb3111f2249",
+        "title": "Francie zažila nejteplejší rok v historii měření, oznámila Paříž",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/francie-vedra-pozary-historie-mereni-stupne-teploty-klima-meteorologove.A261203_180459_zahranicni_votr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-03T18:33:00Z",
+        "topic": "veda_o_klimatu",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "dccb7832b033",
+        "title": "Schillerová (ANO): CBAM. Jedná o čistou implementaci práva Evropské unie",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Schillerova-ANO-CBAM-Jedna-o-cistou-implementaci-prava-Evropske-unie-800392",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-03T18:02:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "jine",
+        "tone": -1
+      },
+      {
+        "id": "a3d85fef015b",
+        "title": "Elektřina na spotu prudce zdražuje: Evropa doplácí na bezvětří i chybnou sázku obchodníků s plynem",
+        "url": "https://www.info.cz/zpravodajstvi-a-komentare/elektrina-spot-zdrazuje-peterka",
+        "outlet": "Info.cz",
+        "published_at": "2026-12-03T18:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "9b5a8a225bb6",
+        "title": "Turek se chlubil milionovými odhaleními. Ministerstvo je nenašlo. Turek: Ne každá nehospodárnost je trestný čin",
+        "url": "https://www.blesk.cz/clanek/zpravy-politika/854085/turek-se-chlubil-milionovymi-odhalenimi-ministerstvo-nevi-o-cem-mluvil.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-12-03T15:58:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "0c5285a44bc0",
+        "title": "Písečné bouře, vysychající studny a stovky stromů. Jak se na Kolínsku pokoušejí vrátit život do krajiny",
+        "url": "https://www.reflex.cz/clanek/reportaze/139745/pisecne-boure-vysychajici-studny-a-stovky-stromu-jak-se-na-kolinsku-pokouseji-vratit-zivot-do-krajiny.html",
+        "outlet": "Reflex",
+        "published_at": "2026-12-03T14:00:00Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "jine",
+        "tone": 1
+      },
+      {
+        "id": "3ded3dc7db30",
+        "title": "Proč máme platit jen my? Orlen si stěžuje v Bruselu na novou českou daň",
+        "url": "https://www.e15.cz/byznys/proc-mame-platit-jen-my-orlen-si-stezuje-v-bruselu-na-novou-ceskou-dan-1437784",
+        "outlet": "E15",
+        "published_at": "2026-12-03T13:30:00Z",
+        "topic": "ceny_energii",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "e306ac5fe1a9",
+        "title": "Spalovací motory mohou letos ostrouhat. O Auto roku v Česku bojuje rekordní počet novinek, včetně Číňanů",
+        "url": "https://auto.hn.cz/c1-67968370-spalovaci-motory-mohou-letos-ostrouhat-o-auto-roku-v-cesku-bojuje-rekordni-pocet-novinek-vcetne-cinanu",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-12-03T13:30:00Z",
+        "topic": "doprava",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "588e02d07208",
+        "title": "Prozkoumali jsme první elektromobil Bentley. Torcal už přijel do Prahy",
+        "url": "https://www.denik.cz/autosalon/prozkoumali-jsme-prvni-elektromobil-bentley-torcal-uz-prijel-do-prahy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=autosalon",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-03T13:01:00Z",
+        "topic": "doprava",
+        "frame": "technologie_a_inovace",
+        "genre": "jine",
+        "tone": 1
+      },
+      {
+        "id": "fb5500617974",
+        "title": "Soud potvrdil pokutu téměř pět miliard korun pro Liberty Ostrava",
+        "url": "https://ct24.ceskatelevize.cz/clanek/regiony/soud-potvrdil-pokutu-temer-pet-miliard-korun-pro-liberty-ostrava-380177",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-12-03T12:47:12Z",
+        "topic": "ets2_a_povolenky",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "4e7dfc53af90",
+        "title": "Pětimiliardovou pokutu pro hutě Liberty Ostrava soud definitivně potvrdil",
+        "url": "https://www.e15.cz/byznys/prumysl-a-energetika/petimiliardovou-pokutu-pro-hute-liberty-ostrava-soud-definitivne-potvrdil-1437791",
+        "outlet": "E15",
+        "published_at": "2026-12-03T12:10:00Z",
+        "topic": "ets2_a_povolenky",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "92df18ba1067",
+        "title": "Chovatelé prasat hledají úspory. Vepřín na Jičínsku bude mít vlastní fotovoltaiku",
+        "url": "https://www.idnes.cz/ekonomika/domaci/chovatele-prasat-hledaji-uspory-veprin-na-jicinsku-bude-mit-vlastni-fotovoltaiku.A261202_150737_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-03T11:00:00Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "5191cf3a32e1",
+        "title": "Orlen Unipetrol napadl mimořádnou daň u Evropské komise. Týká se jen nás, říká",
+        "url": "https://www.idnes.cz/ekonomika/podniky/orlen-unipetrol-napadl-mimoradnou-dan-u-evropske-komise-tyka-se-jen-ji-rika.A261203_100630_ekoakcie_vebe#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-03T09:50:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "799b437b6c17",
+        "title": "„Je to vztyčený prst.“ Kolem Dukovan přituhuje, Havlíček jede do Koreje",
+        "url": "https://zpravy.aktualne.cz/ekonomika/havlicek-miri-do-soulu-pro-klicovou-odpoved-v-sazce-je-harmonogram-superzakazky/r~aaa29889437410bd8846c6f3ee1c269e/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-03T08:43:00Z",
+        "topic": "jadro",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "50e8aab5e474",
+        "title": "Horkovod z Dukovan může být vzorem pro Evropu. Europoslanci chtějí odstranit překážky pro jaderné teplo",
+        "url": "https://www.info.cz/zpravodajstvi-a-komentare/horkovod-dukovany-brno-jaderne-teplo-evropa-europoslanci",
+        "outlet": "Info.cz",
+        "published_at": "2026-12-03T07:40:00Z",
+        "topic": "jadro",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "2bbfff1cbfc9",
+        "title": "Beran: Veksláci se napakovali na běžném výpadku Temelína. Ukončeme to",
+        "url": "https://www.parlamentnilisty.cz/arena/rozhovory/Beran-Vekslaci-se-napakovali-na-beznem-vypadku-Temelina-Ukonceme-to-800367",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-03T07:20:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "komentar",
+        "tone": 0
+      },
+      {
+        "id": "7908a717cabb",
+        "title": "Největší bateriové úložiště v Česku. V bývalém dolu na Karvinsku se obchoduje s elektřinou",
+        "url": "https://www.irozhlas.cz/veda-technologie/technologie/nejvetsi-bateriove-uloziste-v-cesku-v-byvalem-dolu-na-karvinsku-se-obchoduje-s_2612030600_lbl",
+        "outlet": "iROZHLAS – Věda a technologie",
+        "published_at": "2026-12-03T05:00:00Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "f2aac80ab723",
+        "title": "Dukovany pomůže stavět plzeňská Škoda. Hlavní roli si podrží Korejci, říká viceprezident dodavatele reaktorů",
+        "url": "https://www.novinky.cz/clanek/ekonomika-dukovany-pomuze-stavet-plzenska-skoda-hlavni-roli-si-podrzi-korejci-rika-viceprezident-dodavatele-reaktoru-40611258",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-12-03T04:22:00Z",
+        "topic": "jadro",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "f81afe1ae05d",
+        "title": "Uhlí v Trmicích končí. Modernizovaná elektrárna na paroplyn a biomasu nabídne nová pracovní místa",
+        "url": "https://www.irozhlas.cz/zpravy-domov/uhli-v-trmicich-konci-modernizovana-elektrarna-na-paroplyn-a-biomasu-nabidne_2612022135_lbl",
+        "outlet": "iROZHLAS – všechny zprávy",
+        "published_at": "2026-12-02T20:42:00Z",
+        "topic": "uhli",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "fe3cb91db95b",
+        "title": "ExxonMobil je při chuti. Chce těžit nejvíc ropy a plynu za posledních 50 let",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/exxonmobil-je-pri-chuti-chce-tezit-nejvic-ropy-a-plynu-za-poslednich-50-let.A261202_114909_eko-zahranicni_jla#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-02T19:00:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "2108441943d7",
+        "title": "Cesta k měkkému přistání se zužuje. Světovou ekonomiku může více než recese ohrozit stagflace",
+        "url": "https://www.e15.cz/nazory-a-analyzy/cesta-k-mekkemu-pristani-se-zuzuje-svetovou-ekonomiku-muze-vice-nez-recese-ohrozit-stagflace-1437748",
+        "outlet": "E15",
+        "published_at": "2026-12-02T17:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "90fb43ca949b",
+        "title": "Elektromobily v EU poprvé překonaly prodeje benzinových aut",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/prodej-elektromobilu-eu.A261202_100648_eko-zahranicni_rie#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-02T17:00:00Z",
+        "topic": "doprava",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "0d80d919bb30",
+        "title": "Megawatthodina za 365 tisíc korun. V Temelíně vypadl druhý blok, soustavu musely srovnat přečerpávačky, co se přesně stalo?",
+        "url": "https://archiv.hn.cz/c1-67967840-megawatthodina-za-365-tisic-korun-v-temeline-vypadl-druhy-blok-soustavu-musely-srovnat-precerpavacky-co-se-presne-stalo",
+        "outlet": "Hospodářské noviny – Byznys",
+        "published_at": "2026-12-02T16:42:00Z",
+        "topic": "jadro",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "82ebcfbf21a4",
+        "title": "Čokoláda nad zlato? Za prudkým růstem ceny se skrývají nečekané souvislosti",
+        "url": "https://www.respekt.cz/zahranici/cokolada-nad-zlato-za-prudkym-rustem-ceny-se-skryvaji-necekane-souvislosti",
+        "outlet": "Respekt",
+        "published_at": "2026-12-02T16:00:07Z",
+        "topic": "jine",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "analyza",
+        "tone": -1
+      },
+      {
+        "id": "1d2b339f8c49",
+        "title": "Škoda zahájila v Kvasinách sériovou výrobu první plně hybridní Octavie",
+        "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-skoda-zahajila-v-kvasinach-seriovou-vyrobu-prvni-plne-hybridni-octavie-322064",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-12-02T15:51:06Z",
+        "topic": "doprava",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "5f7f6575c0c8",
+        "title": "Ruská nafta do USA nedoplula. Trumpova dohoda s Putinem ztroskotala na Bidenovi",
+        "url": "https://denikn.cz/2276368/ruska-nafta-do-usa-nedoplula-trumpova-dohoda-s-putinem-ztroskotala-na-bidenovi/",
+        "outlet": "Deník N",
+        "published_at": "2026-12-02T15:27:01Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "e20c822db63e",
+        "title": "Do Temelína zavezli první americké palivo, energetici ukázali video z klíčové kontroly",
+        "url": "https://www.idnes.cz/ceske-budejovice/zpravy/temelin-jaderna-elektrarna-westinghouse-usa-palivo-dodavka-kontrola-reaktor-tlakova-nadoba.A261202_990282_budejovice-zpravy_mrl#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-02T15:19:57Z",
+        "topic": "jadro",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "b5794cc5c6a0",
+        "title": "Škoda zahájila výrobu svého bestselleru s novým pohonem. Octavia dostává náhradu za diesel",
+        "url": "https://www.e15.cz/byznys/cesky-a-evropsky-autoprumysl/skoda-zahajila-vyrobu-sveho-bestselleru-s-novym-pohonem-octavia-dostava-nahradu-za-diesel-1437773",
+        "outlet": "E15",
+        "published_at": "2026-12-02T15:08:00Z",
+        "topic": "doprava",
+        "frame": "technologie_a_inovace",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "370a9dc7e278",
+        "title": "Klíčová bude příští rok inflace, říká ČSOB. Ekonomika mírně zrychlí",
+        "url": "https://www.idnes.cz/ekonomika/domaci/klicova-bude-pristi-rok-inflace-rika-csob-ekonomika-mirne-zrychli.A261202_113233_ekonomika_ven#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-02T15:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "171862a0ffb2",
+        "title": "Ministr Červený: Pohnul jsem Evropou, Green Deal je mrtev. A kdy budou zálohy na plechovky?",
+        "url": "https://www.blesk.cz/clanek/zpravy-epicentrum/854007/ministr-cerveny-pohnul-jsem-evropou-green-deal-je-mrtev-a-kdy-budou-zalohy-na-plechovky.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-12-02T14:00:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "rozhovor",
+        "tone": -1
+      },
+      {
+        "id": "a588d515f8ac",
+        "title": "Zásoby zemního plynu v EU klesají nejrychleji za deset let, varují odborníci",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/zasoby-zemniho-plynu-v-eu-klesaji-nejrychleji-za-deset-let-varuji-odbornici.A261202_142147_eko-zahranicni_hyk#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-02T13:53:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "40d455b4aef7",
+        "title": "Sokolovská uhelná zvažuje prodloužení těžby",
+        "url": "https://ct24.ceskatelevize.cz/clanek/regiony/sokolovska-uhelna-zvazuje-prodlouzeni-tezby-380152",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-12-02T13:21:14Z",
+        "topic": "uhli",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "9ee8bce5fc46",
+        "title": "Největší pokles zásob plynu za poslední dekádu: Hrozí Evropě prudké zdražení?",
+        "url": "https://www.blesk.cz/clanek/zpravy-svet/854035/nejvetsi-pokles-zasob-plynu-za-posledni-dekadu-hrozi-evrope-prudke-zdrazeni.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-12-02T13:17:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "29828b6a9df2",
+        "title": "Rypadla opět pojedou naplno. Sokolovská uhelná brzdí úvahy o rychlém konci uhlí",
+        "url": "https://zpravy.aktualne.cz/ekonomika/rypadla-opet-pojedou-naplno-sokolovska-uhelna-brzdi-uvahy-o-rychlem-konci-uhli/r~aaa29fd2fd255f63543a4e498f60df17/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-02T11:53:00Z",
+        "topic": "uhli",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": -1
+      },
+      {
+        "id": "037f6848b87a",
+        "title": "Elektřinu už v Česku sdílí přes 48 tisíc domácností, firem a obcí",
+        "url": "https://www.denik.cz/podnikani/elektrinu-uz-v-cesku-sdili-pres-48-tisic-domacnosti-firem-a-obci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=podnikani",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-02T11:28:19Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "7ac33c6a729d",
+        "title": "Povodí Moravy na Bečvě pochybilo. Jeho zásahy do řeky neměly patřičné posudky",
+        "url": "https://denikreferendum.cz/clanek/239664-povodi-moravy-na-becve-pochybilo-jeho-zasahy-do-reky-nemely-patricne-posudky",
+        "outlet": "Deník Referendum",
+        "published_at": "2026-12-02T11:21:45Z",
+        "topic": "jine",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "komentar",
+        "tone": 0
+      },
+      {
+        "id": "236b17fe174d",
+        "title": "Převod tří dceřiných firem do nové ČEZ Energy je dokončen, potvrdila společnost",
+        "url": "https://www.idnes.cz/ekonomika/domaci/cez-dokoncil-prevod-prvnich-tri-dcerinych-firem-do-nove-cez-energy.A261202_105226_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-02T10:11:00Z",
+        "topic": "jine",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "12d09182423e",
+        "title": "Ford to v Německu vzdává. Továrnu na elektromobily zavře, o práci přijdou tisíce lidí",
+        "url": "https://zpravy.aktualne.cz/ekonomika/auto/elektromobilita/ford-to-v-nemecku-vzdava-tovarnu-na-elektromobily-zavre-o-praci-prijdou-tisice-lidi/r~aaa29c57e26aea6c81c44aea59c0d7bf/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-02T08:26:00Z",
+        "topic": "doprava",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "7088e18a2626",
+        "title": "Gregorová (Piráti): Rusko využívá mráz jako krutou válečnou zbraň",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Gregorova-Pirati-Rusko-vyuziva-mraz-jako-krutou-valecnou-zbran-800322",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-02T08:03:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "08aa89dd072e",
+        "title": "Fosilní paliva zvyšují energetickou chudobu, klimatická politika ji snižuje",
+        "url": "https://archiv.hn.cz/c1-67966400-fosilni-paliva-zvysuji-energetickou-chudobu-klimaticka-politika-ji-snizuje",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-12-02T07:58:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": -1
+      },
+      {
+        "id": "66fdbc1d8674",
+        "title": "Dolar byl vůči koruně nejdražší za 18 měsíců. Českým spotřebitelům zdražují cesty do zahraničí i elektronika",
+        "url": "https://nazory.hn.cz/c1-67964730-dolar-byl-vuci-korune-nejdrazsi-za-18-mesicu-ceskym-spotrebitelum-zdrazuji-cesty-do-zahranici-i-elektronika",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-12-02T07:55:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "fdc699cb76c3",
+        "title": "ČEZ dokončil převod prvních tří firem do nové společnosti ČEZ Energy",
+        "url": "https://zpravy.aktualne.cz/ekonomika/cez-dokoncil-prevod-prvnich-tri-firem-do-nove-spolecnosti-cez-energy/r~aaa2925608df00537655eea1ed9c6dfb/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-02T07:45:00Z",
+        "topic": "jine",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "de54368ed36e",
+        "title": "Rychlejší stavba elektráren i datových center. V USA prošel zákon, který má omezit rostoucí náklady na energie",
+        "url": "https://zahranicni.hn.cz/c1-67967580-rychlejsi-stavba-elektraren-i-datovych-center-v-usa-prosel-zakon-ktery-ma-omezit-rostouci-naklady-na-energie",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-12-02T07:39:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "41317aabd8db",
+        "title": "Rozdělení ČEZ nabralo reálné obrysy. První tři firmy jsou v ČEZ Energy",
+        "url": "https://www.e15.cz/byznys/prumysl-a-energetika/rozdeleni-cez-nabralo-realne-obrysy-prvni-tri-firmy-jsou-v-cez-energy-1437745",
+        "outlet": "E15",
+        "published_at": "2026-12-02T07:14:00Z",
+        "topic": "jine",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "b3c73c69165a",
+        "title": "ERÚ: Regulované ceny elektřiny a plynu na rok 2027",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/ERU-Regulovane-ceny-elektriny-a-plynu-na-rok-2027-800282",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-02T06:23:00Z",
+        "topic": "ceny_energii",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "2fd9eead3a86",
+        "title": "„Pomoc musí být plošná.“ Havlíček má plán, jak lidem kompenzovat drahé energie",
+        "url": "https://zpravy.aktualne.cz/domaci/pomoc-musi-byt-plosna-havlicek-ma-plan-jak-lidem-kompenzovat-drahe-energie/r~aaa296d188397407ec641aaeb13fe090/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-02T04:30:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "137f9b052104",
+        "title": "Sněmovna reprezentantů USA přijala zákony o Epsteinových spisech či infrastruktuře",
+        "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-reprezentantu-usa-prijala-zakon-o-povolovani-infrastrukturnich-projektu-380134",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-12-02T02:10:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "96253081f7ca",
+        "title": "Sněmovna USA schválila zákon, který urychlí povolování energetiky",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/snemovna-usa-schvalila-zakon-ktery-urychli-povolovani-energetiky.A261202_014539_zahranicni_air#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-12-02T01:06:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 1
+      },
+      {
+        "id": "3223cf0e64a1",
+        "title": "Tisíce domácností s fotovoltaikou hledají servis. innogy přichází s novou službou",
+        "url": "https://www.idnes.cz/ekonomika/domaci/innogy-sluzba-servis-fotovoltaiky-udrzba.A261127_092339_ekonomika_vok#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-01T23:00:00Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "e39681c56473",
+        "title": "Vývoj bojů (1741. den): Do Ruska dorazila třetí vlna palivové krize, může být nejhorší",
+        "url": "https://denikn.cz/2275327/vyvoj-boju-1741-den-do-ruska-dorazila-treti-vlna-palivove-krize-muze-byt-nejhorsi/",
+        "outlet": "Deník N",
+        "published_at": "2026-12-01T19:07:33Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "40cfe778deae",
+        "title": "Těžař poslal obcím na Mostecku 200 milionů Kč z úspory na rekultivacích lomu ČSA",
+        "url": "https://www.forum24.cz/tezar-poslal-obcim-na-mostecku-200-milionu-kc-z-uspory-na-rekultivacich-lomu-csa",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-01T18:26:55Z",
+        "topic": "uhli",
+        "frame": "spravedlnost_a_socialni_dopady",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "926b9c5b0ce9",
+        "title": "Když udeří arktický vzduch. Narušený polární vortex může až ztrojnásobit riziko skokového růstu spotřeby elektřiny",
+        "url": "https://vikend.hn.cz/c1-67965080-kdyz-uderi-arkticky-vzduch-naruseny-polarni-vortex-muze-az-ztrojnasobit-riziko-skokoveho-rustu-spotreby-elektriny",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-12-01T17:28:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "d8c2bed9631a",
+        "title": "Jurečka (KDU-ČSL): Jak vláda zajistila dostatek zemního plynu?",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Jurecka-KDU-CSL-Jak-vlada-zajistila-dostatek-zemniho-plynu-800293",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-12-01T17:09:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "68ae55c59161",
+        "title": "Ruská produkce ropy prudce klesá, Putin chce stavět nové rafinerie na Sibiři",
+        "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruska-produkce-ropy-prudce-klesa-putin-chce-stavet-nove-rafinerie-na-sibiri-380104",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-12-01T17:00:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "4aa79d60997c",
+        "title": "Tajemný projekt Babylon. Na Liberecku se bez větší pozornosti chystá výstavba největší baterky v Česku",
+        "url": "https://archiv.hn.cz/c1-67963360-tajemny-projekt-babylon-na-liberecku-se-bez-vetsi-pozornosti-chysta-vystavba-nejvetsi-baterky-v-cesku",
+        "outlet": "Hospodářské noviny – Byznys",
+        "published_at": "2026-12-01T16:42:00Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "69b950331605",
+        "title": "Odložte praní a cestu do práce. Zima ukazuje, že evropské sítě nestačí zelenému tempu",
+        "url": "https://www.e15.cz/byznys/prumysl-a-energetika/odlozte-prani-a-cestu-do-prace-zima-ukazuje-ze-evropske-site-nestaci-zelenemu-tempu-1437731",
+        "outlet": "E15",
+        "published_at": "2026-12-01T16:30:00Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "a9aa449d3958",
+        "title": "Deset tisíc dolarů prodělku na autě. Ford po sto letech balí německou výrobu a otevírá dveře Číňanům",
+        "url": "https://www.info.cz/zpravodajstvi-a-komentare/ford-kolin-nad-rynem-konec-vyroby-elektromobily-nemecko",
+        "outlet": "Info.cz",
+        "published_at": "2026-12-01T15:36:00Z",
+        "topic": "doprava",
+        "frame": "skepse_a_odmitani",
+        "genre": "komentar",
+        "tone": -2
+      },
+      {
+        "id": "0199c4adf37f",
+        "title": "Proudy v Atlantiku zpomalují. Evropě hrozí víc veder, sucha i tuhé zimy, varuje oceánograf",
+        "url": "https://www.respekt.cz/rozhovor/proudy-v-atlantiku-zpomaluji-evrope-hrozi-vic-veder-sucha-i-tuhe-zimy-varuje-oceanograf",
+        "outlet": "Respekt",
+        "published_at": "2026-12-01T15:00:00Z",
+        "topic": "veda_o_klimatu",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "rozhovor",
+        "tone": 1
+      },
+      {
+        "id": "a129f4716cc5",
+        "title": "Vědci mají povinnost oponovat fosilní lobby a vyvracet klimatické dezinformace",
+        "url": "https://www.respekt.cz/podcasty/vedci-maji-povinnost-oponovat-fosilni-lobby-a-vyvracet-klimaticke-dezinformace",
+        "outlet": "Respekt",
+        "published_at": "2026-12-01T15:00:00Z",
+        "topic": "veda_o_klimatu",
+        "frame": "odpovednost_a_moralka",
+        "genre": "rozhovor",
+        "tone": 2
+      },
+      {
+        "id": "b29313abb80a",
+        "title": "Američtí vývozci LNG se i nadále soustředí na Evropu. Objemy rostou",
+        "url": "https://www.idnes.cz/ekonomika/zahranicni/vyvoz-lng-z-usa-evropa.A261201_143105_eko-zahranicni_rie#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-01T14:43:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "995d5349bc41",
+        "title": "Domácnosti s fotovoltaikou hledají servis, když instalační firma skončila",
+        "url": "https://www.denik.cz/podnikani/domacnosti-s-fotovoltaikou-hledaji-servis-kdyz-instalacni-firma-skoncila/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=podnikani",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-01T14:10:00Z",
+        "topic": "obnovitelne_zdroje",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "61f4e345bfbd",
+        "title": "Brusel není Ostrava. Šéf ČEZ vyslal nezvykle ostré varování kvůli zdražování energií",
+        "url": "https://zpravy.aktualne.cz/ekonomika/brusel-neni-ostrava-sef-cez-vyslal-nezvykle-ostre-varovani-kvuli-zdrazovani-energii/r~aaa295f17d176bd59ce0fa2b0351527b/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-01T13:24:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "06877bdc618a",
+        "title": "Místo hnědého uhlí biomasa a plyn. Jak vypadá teplárenství 2.0",
+        "url": "https://www.idnes.cz/ekonomika/domaci/misto-hnedeho-uhli-biomasa-a-plyn-jak-vypada-teplarenstvi-2-0.A261129_224356_ekonomika_ven#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-12-01T13:00:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "technologie_a_inovace",
+        "genre": "analyza",
+        "tone": 1
+      },
+      {
+        "id": "bc9746b24dec",
+        "title": "Ceny energií porostou. Změny se vyhnou těm, kdo mají fixaci",
+        "url": "https://www.denik.cz/podnikani/ceny-energii-porostou-zmeny-se-vyhnou-tem-kdo-maji-fixaci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=podnikani",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-01T11:09:34Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "db3141155c1f",
+        "title": "Jako by závislost léčil drogový dealer, říká o fosilní lobby na jednání o klimatu nobelista Rahmstorf",
+        "url": "https://www.irozhlas.cz/veda-technologie/priroda/jako-zavislost-lecil-drogovy-dealer-rika-o-fosilni-lobby-na-jednani-o-klimatu_2612011200_dci",
+        "outlet": "iROZHLAS – Věda a technologie",
+        "published_at": "2026-12-01T11:00:00Z",
+        "topic": "veda_o_klimatu",
+        "frame": "politicky_konflikt",
+        "genre": "rozhovor",
+        "tone": 2
+      },
+      {
+        "id": "c6ab1a4afc55",
+        "title": "Důlní voda s nebezpečným chemickým koktejlem na Kladensku stoupá k povrchu",
+        "url": "https://zpravy.aktualne.cz/ekonomika/dulni-voda-s-nebezpecnym-chemickym-koktejlem-na-kladensku-stoupa-k-povrchu/r~aaa29f3f15437a8f2a9e5269af5f4986/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-12-01T09:29:00Z",
+        "topic": "uhli",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "dbc1744bf684",
+        "title": "Ekologický dům, na který lidé nemají, není udržitelný, říká developer Martin Louda",
+        "url": "https://www.e15.cz/podcasty/trendy-v-udrzitelnosti/ekologicky-dum-na-ktery-lide-nemaji-neni-udrzitelny-rika-developer-martin-louda-1437705",
+        "outlet": "E15",
+        "published_at": "2026-12-01T09:00:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "rozhovor",
+        "tone": 1
+      },
+      {
+        "id": "b55eb68d197e",
+        "title": "Studenti se bouří proti Turkovi na VŠE. Ten jim vpálil „metody mladých komunistů“",
+        "url": "https://zpravy.aktualne.cz/domaci/studenti-se-bouri-proti-turkovi-na-vse-ten-jim-vpalil-metody-mladych-komunistu/r~aaa296bd95d94da0099a660fb0f69b8e/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-12-01T04:30:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "fca74d520512",
+        "title": "El Niño čeká v příštím roce rychlý kolaps. Vládu převezme La Niña a změní počasí",
+        "url": "https://www.denik.cz/pocasi/pocasi-el-nino-kolaps-vladu-prevezme-opacny-jev-la-nina-zmena-pocasi/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=pocasi",
+        "outlet": "Deník.cz",
+        "published_at": "2026-12-01T04:30:00Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "c82613173f38",
+        "title": "Putinova válka vysušuje ruské pumpy. Petrohrad už tankuje benzín z Egypta",
+        "url": "https://www.forum24.cz/putinova-valka-vysusuje-ruske-pumpy-petrohrad-uz-tankuje-benzin-z-egypta",
+        "outlet": "FORUM 24",
+        "published_at": "2026-12-01T04:00:00Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "1ead81a3d34d",
+        "title": "Elektromobil se firmám může vyplatit. Přesto čekají, až je k nabíjení dotlačí zákon",
+        "url": "https://archiv.hn.cz/c1-67966520-elektromobil-se-firmam-muze-vyplatit-presto-cekaji-az-je-k-nabijeni-dotlaci-zakon",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-11-30T23:00:00Z",
+        "topic": "doprava",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "analyza",
+        "tone": 1
+      },
+      {
+        "id": "96025a39d590",
+        "title": "Vyhrál ten, kdo fixoval v prvním pololetí, shodují se odborníci u růstu ceny energií",
+        "url": "https://www.idnes.cz/ekonomika/domaci/vyhral-ten-kdo-fixoval-v-prvnim-pololeti-shoduji-se-odbornici-u-rustu-ceny-energii.A261130_124926_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-11-30T23:00:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "673fb15ef6ab",
+        "title": "Tichý Atlantik, rekordní Pacifik. Hurikánové sezóny řídil El Niño",
+        "url": "https://www.novinky.cz/clanek/pocasi-tichy-atlantik-rekordni-pacifik-hurikanove-sezony-ridil-el-nino-40611292",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-11-30T21:56:07Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "a40262f572f4",
+        "title": "Los Angeles zasáhne extrémní bouře",
+        "url": "https://www.novinky.cz/clanek/pocasi-los-angeles-zasahne-extremni-boure-40611232",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-11-30T19:13:41Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "21f78a121331",
+        "title": "Velké změny v ČEZu: Tři dceřiné firmy míří pod ČEZ Energy",
+        "url": "https://www.blesk.cz/clanek/zpravy-domaci/853879/velke-zmeny-v-cezu-tri-dcerine-firmy-miri-pod-cez-energy.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-11-30T18:18:00Z",
+        "topic": "jine",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "4697038c5b07",
+        "title": "Hospodářská komora: Dočasná krizová pomoc podnikatelům",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/Hospodarska-komora-Docasna-krizova-pomoc-podnikatelum-800227",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-11-30T18:15:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "de9de09b6dec",
+        "title": "ČEZ v nejbližších dnech dokončí převod prvních firem do nové ČEZ Energy",
+        "url": "https://byznys.hn.cz/c1-67966890-cez-v-nejblizsich-dnech-dokonci-prevod-prvnich-firem-do-nove-cez-energy",
+        "outlet": "Hospodářské noviny – Byznys",
+        "published_at": "2026-11-30T17:44:00Z",
+        "topic": "jine",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "4cd87cb4e738",
+        "title": "Velké nabíjecí huby obsazují dálnice. Stojany jsou ale z většiny času prázdné",
+        "url": "https://www.e15.cz/byznys/cesky-a-evropsky-autoprumysl/velke-nabijeci-huby-obsazuji-dalnice-stojany-jsou-ale-z-vetsiny-casu-prazdne-1437700",
+        "outlet": "E15",
+        "published_at": "2026-11-30T17:00:00Z",
+        "topic": "doprava",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": -1
+      },
+      {
+        "id": "878fd035ba09",
+        "title": "Rusko dál útočí na tepelné elektrárny, zničilo žytomyrskou a blokuje opravy",
+        "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-znicilo-zytomyrskou-tepelnou-elektrarnu-a-blokuje-opravy-40611209",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-11-30T15:11:48Z",
+        "topic": "energeticka_bezpecnost",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "715d0f16f02b",
+        "title": "Turek čelí exekuci kvůli omluvě Hnutí Duha. Dostal pokutu 30 tisíc",
+        "url": "https://www.lidovky.cz/domov/filip-turek-omluva-hnuti-duha-exekuce-vyrok-deratizace-povodne.A261130_161111_ln_domov_rkj#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+        "outlet": "Lidovky.cz",
+        "published_at": "2026-11-30T15:11:11Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "5c537663893b",
+        "title": "Za chybnou omluvu dostal Turek v exekučním řízení pokutu 30 tisíc korun. Hnutí Duha požaduje nápravu",
+        "url": "https://www.irozhlas.cz/zpravy-domov/za-chybnou-omluvu-dostal-turek-v-exekucnim-rizeni-pokutu-30-tisic-korun-hnuti_2611301609_ntu",
+        "outlet": "iROZHLAS – všechny zprávy",
+        "published_at": "2026-11-30T15:09:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "f2c97c6014da",
+        "title": "Šťastný podcast: Výlet na Orlí hnízdo s kurzy vaření. Čím si vás koupí ČEZ?",
+        "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-stastny-podcast-stastny-podcast-vylet-na-orli-hnizdo-s-kurzy-vareni-cim-si-vas-koupi-cez-321849",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-11-30T15:00:00Z",
+        "topic": "jine",
+        "frame": "politicky_konflikt",
+        "genre": "jine",
+        "tone": 0
+      },
+      {
+        "id": "a03ce49a0125",
+        "title": "Plyn a elektřina podraží: Tabulky ukazují, jak vzrostou regulované ceny energií",
+        "url": "https://www.denik.cz/ekonomika/energie-energeticky-regulacni-urad-cena-plyn-elejtrina-zdrazeni-2027/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+        "outlet": "Deník.cz",
+        "published_at": "2026-11-30T14:55:18Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "6fd450c45098",
+        "title": "Elektromobil se firmám může vyplatit. Přesto čekají, až je k nabíjení dotlačí zákon",
+        "url": "https://video.aktualne.cz/aktualne-pro-byznys/elektromobil-se-firmam-muze-vyplatit-presto-cekaji-az-je-k-nabijeni-dotlaci-zakon/r~aaa2998f6f633285cf1592f8481eeaee/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-11-30T14:48:00Z",
+        "topic": "doprava",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "analyza",
+        "tone": 1
+      },
+      {
+        "id": "d2fb99269ece",
+        "title": "Turek čelí exekuci kvůli omluvě Hnutí Duha. Dostal pokutu 30 tisíc",
+        "url": "https://www.idnes.cz/zpravy/domaci/filip-turek-omluva-hnuti-duha-exekuce-vyrok-deratizace-povodne.A261130_141740_domaci_linh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "outlet": "iDNES.cz – zpravodaj",
+        "published_at": "2026-11-30T14:45:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "46a0fab412ea",
+        "title": "Turek se řádně neomluvil, dostal v exekučním řízení pokutu 30 tisíc korun",
+        "url": "https://zpravy.aktualne.cz/domaci/turek-se-radne-neomluvil-dostal-v-exekucnim-rizeni-pokutu-30-tisic-korun/r~aaa299aa62b605106fee4f89ece8ec34/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-11-30T14:13:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "7d183f8b759e",
+        "title": "Dohra Turkovy svérázné omluvy: Mastná pokuta a uhrazení exekučního řízení!",
+        "url": "https://www.blesk.cz/clanek/zpravy-politika/853855/dohra-turkovy-sverazne-omluvy-mastna-pokuta-a-uhrazeni-exekucniho-rizeni.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-11-30T14:12:00Z",
+        "topic": "klimaticka_politika",
+        "frame": "politicky_konflikt",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "7d5da84ceabb",
+        "title": "Zdražování energií se dotkne hlavně domácností. ‚Důvodem jsou investice do sítí,‘ říká Klímová",
+        "url": "https://www.irozhlas.cz/ekonomika/zdrazovani-energii-se-dotkne-hlavne-domacnosti-duvodem-jsou-investice-do-siti_2611301247_vaa",
+        "outlet": "iROZHLAS – všechny zprávy",
+        "published_at": "2026-11-30T11:47:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "9c93fdf8023d",
+        "title": "Regulovaná složka energií příští rok příliš nezdraží. Jiné to však bude s tržní cenou elektřiny a plynu",
+        "url": "https://byznys.hn.cz/c1-67966600-regulovana-slozka-energii-pristi-rok-prilis-nezdrazi-jine-to-vsak-bude-s-trzni-cenou-elektriny-a-plynu",
+        "outlet": "Hospodářské noviny – Byznys",
+        "published_at": "2026-11-30T11:10:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "b35b943cc858",
+        "title": "Regulovaná složka energií příští rok příliš nezdraží. Jiné to však bude s tržní cenou elektřiny a plynu",
+        "url": "https://archiv.hn.cz/c1-67966600-regulovana-slozka-energii-pristi-rok-prilis-nezdrazi-jine-to-vsak-bude-s-trzni-cenou-elektriny-a-plynu",
+        "outlet": "Hospodářské noviny – Byznys",
+        "published_at": "2026-11-30T11:10:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "e23a6e82e555",
+        "title": "Čínská značka nabízí elektro za cenu benzinu. Slevy až půl milionu však mají jeden háček",
+        "url": "https://zpravy.aktualne.cz/ekonomika/auto/nove-automobily/cinska-znacka-nabizi-elektro-za-cenu-benzinu-slevy-az-pul-milionu-vsak-maji-jeden-hacek/r~aaa2957cf68aa528ac960d3fba5881ba/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-11-30T10:29:00Z",
+        "topic": "doprava",
+        "frame": "ekonomicka_prilezitost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "f48c8c976f67",
+        "title": "Za energie si v příštím roce připlatíme, uvedl úřad. Zmínil konkrétní částky",
+        "url": "https://cnn.iprima.cz/za-energie-si-v-pristim-roce-priplatime-uvedl-urad-o-kolik-vyroste-statem-dana-cast-ceny-528501",
+        "outlet": "CNN Prima News",
+        "published_at": "2026-11-30T10:07:48Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "74ba91ee5165",
+        "title": "ERÚ potvrdil zdražování: Domácnosti si připlatí za energie! Roste i cena u dodavatelů",
+        "url": "https://www.blesk.cz/clanek/zpravy-politika/853815/eru-potvrdil-zdrazovani-domacnosti-si-priplati-za-energie-roste-i-cena-u-dodavatelu.html",
+        "outlet": "Blesk.cz",
+        "published_at": "2026-11-30T10:01:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "13f336b63be0",
+        "title": "Zdražování energií nekončí: Stát zvedne poplatky jen mírně, hlavní účet vystaví dodavatelé",
+        "url": "https://www.reflex.cz/clanek/zpravy/139645/zdrazovani-energii-nekonci-stat-zvedne-poplatky-jen-mirne-hlavni-ucet-vystavi-dodavatele.html",
+        "outlet": "Reflex",
+        "published_at": "2026-11-30T09:50:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "a3ec73de78e3",
+        "title": "Regulovaná cena energií vzroste o desítky korun, větší zdražení ale přidají dodavatelé",
+        "url": "https://www.e15.cz/byznys/prumysl-a-energetika/regulovana-cena-energii-vzroste-o-desitky-korun-vetsi-zdrazeni-ale-pridaji-dodavatele-1437689",
+        "outlet": "E15",
+        "published_at": "2026-11-30T09:47:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "b87c12005ebe",
+        "title": "Elektřina a plyn od ledna podraží. Regulovaná část ceny vzroste o desítky korun",
+        "url": "https://www.denik.cz/ekonomika/elektrina-a-plyn-od-ledna-podrazi-regulovana-cast-ceny-vzroste-o-desitky-korun/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+        "outlet": "Deník.cz",
+        "published_at": "2026-11-30T09:44:58Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "747af7c1de8c",
+        "title": "Ceny energií příští rok porostou, domácnosti si připlatí za elektřinu i plyn",
+        "url": "https://zpravy.aktualne.cz/ekonomika/domacnostem-pristi-rok-mirne-vzrostou-regulovane-ceny-elektriny-i-plynu/r~aaa29defeec275113f8cb7b46ab1ea71/",
+        "outlet": "Aktuálně.cz – ekonomika",
+        "published_at": "2026-11-30T09:34:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "08cf29deb588",
+        "title": "Domácnosti si připlatí za energie. Úřad řekl, o kolik zdraží regulovaná složka",
+        "url": "https://www.idnes.cz/ekonomika/domaci/regulovana-cast-cen-energii-se-od-ledna-mirne-zvysi-oznamil-urad.A261129_174010_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-11-30T09:21:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "75d801aa6132",
+        "title": "48. týden na trhu pohonných hmot ČMKB",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/48-tyden-na-trhu-pohonnych-hmot-CMKB-800214",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-11-30T09:17:00Z",
+        "topic": "ceny_energii",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "e11738a8f30b",
+        "title": "Dražší plyn a elektřina jako nový inflační impulz. Jak silný nakonec bude?",
+        "url": "https://archiv.hn.cz/c1-67965110-drazsi-plyn-a-elektrina-jako-novy-inflacni-impulz-jak-silny-bude-lze-jen-spekulovat",
+        "outlet": "Hospodářské noviny",
+        "published_at": "2026-11-30T09:04:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "analyza",
+        "tone": 0
+      },
+      {
+        "id": "042c77dda47d",
+        "title": "Sucho se podepsalo i na plantážích vánočních stromků. Ubývá těch kvalitních a lidé si připlatí",
+        "url": "https://www.irozhlas.cz/veda-technologie/priroda/sucho-se-podepsalo-i-na-plantazich-vanocnich-stromku-ubyva-tech-kvalitnich-a_2611300949_jor",
+        "outlet": "iROZHLAS – Věda a technologie",
+        "published_at": "2026-11-30T08:49:00Z",
+        "topic": "pocasi_a_adaptace",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "54f340b41b78",
+        "title": "48. týden na Energetické burze ČMKB",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/48-tyden-na-Energeticke-burze-CMKB-800207",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-11-30T08:49:00Z",
+        "topic": "ceny_energii",
+        "frame": "neutralni_informovani",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "3c7f383ff68e",
+        "title": "Temelín zahájil přechod na americké palivo. Výměna potrvá do roku 2029",
+        "url": "https://www.idnes.cz/ekonomika/podniky/temelin-jaderna-elektrarna-palivo-westinghouse-cez-odstavka.A261130_092451_ekoakcie_aya#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main",
+        "outlet": "iDNES.cz – ekonomika",
+        "published_at": "2026-11-30T08:43:00Z",
+        "topic": "jadro",
+        "frame": "energeticka_bezpecnost",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "b6f3c3088679",
+        "title": "SPP uvádí Trhák: garance cen plynu a elektřiny až do konce roku 2029 a bonus 6 000 korun",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/SPP-uvadi-Trhak-garance-cen-plynu-a-elektriny-az-do-konce-roku-2029-a-bonus-6-000-korun-800205",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-11-30T07:26:00Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "92a9e171c5ec",
+        "title": "AOPK ČR: Konference přiblíží vliv změny klimatu na biologickou rozmanitost",
+        "url": "https://www.parlamentnilisty.cz/zpravy/tiskovezpravy/AOPK-CR-Konference-priblizi-vliv-zmeny-klimatu-na-biologickou-rozmanitost-800156",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-11-30T06:27:00Z",
+        "topic": "veda_o_klimatu",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "81b3e587219f",
+        "title": "Dealer Toyot zkrachoval pod tíhou 828 milionů. Stát měl u něj objednané stovky elektromobilů",
+        "url": "https://zpravy.aktualne.cz/ekonomika/auto/dealer-toyot-zkrachoval-pod-tihou-828-milionu-stat-mel-u-nej-objednane-stovky-elektromobilu/r~aaa2996a73f28e071ec616c1692a0ab9/",
+        "outlet": "Aktuálně.cz",
+        "published_at": "2026-11-30T06:20:00Z",
+        "topic": "doprava",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "1ccc3f6736e6",
+        "title": "Nové domy už za tři roky nebudou smět topit plynem",
+        "url": "https://www.novinky.cz/clanek/ekonomika-nove-domy-uz-za-tri-roky-nebudou-smet-topit-plynem-40610506",
+        "outlet": "Novinky.cz",
+        "published_at": "2026-11-30T04:45:00Z",
+        "topic": "teplo_a_budovy",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      },
+      {
+        "id": "3cbf317c7bca",
+        "title": "Na nádory tu umírá o polovinu víc lidí. Proč to tak je, stát nezajímá",
+        "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-neznama-cisla-vice-rakoviny-vice-umrti-na-severu-cech-stat-nezjistuje-proc-321642",
+        "outlet": "Seznam Zprávy",
+        "published_at": "2026-11-30T04:00:00Z",
+        "topic": "uhli",
+        "frame": "zdravi_a_zivotni_prostredi",
+        "genre": "zprava",
+        "tone": -1
+      },
+      {
+        "id": "75de6159f5ed",
+        "title": "Okamura (SPD): Plníme své sliby a bojujeme za levnější energie",
+        "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Okamura-SPD-Plnime-sve-sliby-a-bojujeme-za-levnejsi-energie-800179",
+        "outlet": "Parlamentní listy",
+        "published_at": "2026-11-30T03:32:00Z",
+        "topic": "ceny_energii",
+        "frame": "politicky_konflikt",
+        "genre": "komentar",
+        "tone": 0
+      },
+      {
+        "id": "48cded4e1084",
+        "title": "ERÚ představí regulovanou část ceny elektřiny a plynu pro příští rok",
+        "url": "https://ct24.ceskatelevize.cz/clanek/domaci/eru-predstavi-regulovanou-cast-ceny-elektriny-a-plynu-pro-pristi-rok-380063",
+        "outlet": "ČT24 – všechny zprávy",
+        "published_at": "2026-11-30T03:05:54Z",
+        "topic": "ceny_energii",
+        "frame": "naklady_a_zatez",
+        "genre": "zprava",
+        "tone": 0
+      }
+    ],
+    "notes": []
+  },
+  "data_gaps_cs": [
+    "Chybí nové české průzkumy o postojích k dekarbonizaci kromě části CVVM o odpadech; N tohoto šetření ve vstupu není.",
+    "U několika položek (např. Ústí nad Labem a teplárna ČEZ, projekt Babylon) jsou dostupné jen titulky nebo krátké perexy, takže detaily nelze ověřit.",
+    "Chybí údaje o rozsahu vlivu ceny na konečné účty domácností v roce 2027."
+  ],
+  "items": [
+    {
+      "id": "a3d85fef015b",
+      "title": "Elektřina na spotu prudce zdražuje: Evropa doplácí na bezvětří i chybnou sázku obchodníků s plynem",
+      "title_cs": "",
+      "url": "https://www.info.cz/zpravodajstvi-a-komentare/elektrina-spot-zdrazuje-peterka",
+      "source_name": "Info.cz",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-03T18:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets",
+        "forecast"
+      ],
+      "one_line_cs": "Velkoobchodní spotová cena elektřiny v ČR v listopadu prudce vzrostla kvůli bezvětří a nízkým zásobám plynu.",
+      "final_score": 14.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -2,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "af69683c3ab2",
+      "title": "Názory na energetické využití odpadů",
+      "title_cs": "",
+      "url": "https://cvvm.soc.cas.cz/cz/tiskove-zpravy/ostatni/ekologie/6277-nazory-na-energeticke-vyuziti-odpadu",
+      "source_name": "CVVM – Ekologie",
+      "source_type": "polling",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-04T11:03:14Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "public_attitudes",
+        "study"
+      ],
+      "one_line_cs": "CVVM zjišťuje postoje Čechů k energetickému využití odpadů, včetně subjektivně deklarované znalosti tématu.",
+      "final_score": 14.4,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "32ba5caae1e4",
+      "title": "ERÚ vydal cenové výměry k regulovaným cenám elektřiny a plynu na rok 2027",
+      "title_cs": "",
+      "url": "https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027",
+      "source_name": "Energetický regulační úřad",
+      "source_type": "government",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-11-30T08:36:51Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "ERÚ vydal cenové výměry regulovaných cen elektřiny a plynu pro rok 2027; ceny pro domácnosti mají růst zhruba o inflaci.",
+      "final_score": 13.8,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "50e8aab5e474",
+      "title": "Horkovod z Dukovan může být vzorem pro Evropu. Europoslanci chtějí odstranit překážky pro jaderné teplo",
+      "title_cs": "",
+      "url": "https://www.info.cz/zpravodajstvi-a-komentare/horkovod-dukovany-brno-jaderne-teplo-evropa-europoslanci",
+      "source_name": "Info.cz",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-03T07:40:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "technology"
+      ],
+      "one_line_cs": "Čeští europoslanci chtějí odstranit překážky pro jaderné teplo; horkovod z Dukovan do Brna může být vzorem pro další evropská města.",
+      "final_score": 13.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "b35b943cc858",
+      "title": "Regulovaná složka energií příští rok příliš nezdraží. Jiné to však bude s tržní cenou elektřiny a plynu",
+      "title_cs": "",
+      "url": "https://archiv.hn.cz/c1-67966600-regulovana-slozka-energii-pristi-rok-prilis-nezdrazi-jine-to-vsak-bude-s-trzni-cenou-elektriny-a-plynu",
+      "source_name": "Hospodářské noviny – Byznys",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-11-30T11:10:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets",
+        "decarbonization_policy"
+      ],
+      "one_line_cs": "Regulované ceny energií pro příští rok nebudou výrazně růst, ale tržní ceny elektřiny a plynu se podle článku změní.",
+      "final_score": 13.1,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "0d80d919bb30",
+      "title": "Megawatthodina za 365 tisíc korun. V Temelíně vypadl druhý blok, soustavu musely srovnat přečerpávačky",
+      "title_cs": "",
+      "url": "https://archiv.hn.cz/c1-67967840-megawatthodina-za-365-tisic-korun-v-temeline-vypadl-druhy-blok-soustavu-musely-srovnat-precerpavacky-co-se-presne-stalo",
+      "source_name": "Hospodářské noviny – Byznys",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-02T16:42:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Temelín zavezl americké palivo a výpadek druhého bloku vyhnal cenu elektřiny na burze výrazně nahoru.",
+      "final_score": 12.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "7908a717cabb",
+      "title": "Největší bateriové úložiště v Česku. V bývalém dolu na Karvinsku se obchoduje s elektřinou",
+      "title_cs": "",
+      "url": "https://www.irozhlas.cz/veda-technologie/technologie/nejvetsi-bateriove-uloziste-v-cesku-v-byvalem-dolu-na-karvinsku-se-obchoduje-s_2612030600_lbl",
+      "source_name": "iROZHLAS – Věda a technologie",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-03T05:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets",
+        "technology"
+      ],
+      "one_line_cs": "Největší česká bateriová úložiště začala fungovat ve Stonavě na Karvinsku na bývalém uhelném dole.",
+      "final_score": 12.3,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "7b3e4a2cd7a4",
+      "title": "Zájem o investice z Operačního programu Životní prostředí přesáhl 100 miliard, MŽP představilo priority pro další období",
+      "title_cs": "",
+      "url": "https://mzp.gov.cz/cz/pro-media-a-verejnost/aktuality/archiv-tiskovych-zprav/zajem-o-investice-z-operacniho-programu-zivotni-prostredi-presahl-100-miliard-mzp-predstavilo",
+      "source_name": "Ministerstvo životního prostředí",
+      "source_type": "government",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-04T11:32:11Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy"
+      ],
+      "one_line_cs": "MŽP uvádí, že OPŽP 2021–2027 využívá více než 90 % alokace, a představuje priority pro další období, zejména adaptaci na sucho.",
+      "final_score": 11.8,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "9fa9ea3c97f9",
+      "title": "Ústí nad Labem se loučí s uhlím. ČEZ investuje 12 miliard do nové teplárny",
+      "title_cs": "",
+      "url": "https://www.obnovitelne.cz/clanek/5023/usti-nad-labem-se-louci-s-uhlim-cez-investuje-12-miliard-do-nove-teplarny",
+      "source_name": "Obnovitelně.cz",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": null,
+      "date_is_first_seen": true,
+      "topics": [
+        "decarbonization_policy",
+        "just_transition"
+      ],
+      "one_line_cs": "ČEZ investuje do nové teplárny v Ústí nad Labem, která nahradí uhelný provoz; jde o zprávu o odklonu od uhlí.",
+      "final_score": 11.1,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": false,
+      "from_media": false
+    },
+    {
+      "id": "4aa79d60997c",
+      "title": "Tajemný projekt Babylon. Na Liberecku se bez větší pozornosti chystá výstavba největší baterky v Česku",
+      "title_cs": "",
+      "url": "https://archiv.hn.cz/c1-67963360-tajemny-projekt-babylon-na-liberecku-se-bez-vetsi-pozornosti-chysta-vystavba-nejvetsi-baterky-v-cesku",
+      "source_name": "Hospodářské noviny – Byznys",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-01T16:42:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Záměr výstavby největší baterie v Česku na Liberecku, o kterém je veřejně známo jen málo.",
+      "final_score": 11.1,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "7eaca0bf7f8c",
+      "title": "Ministerstvo rozhodlo, že inspekce i krajský úřad posoudily stavbu na Bečvě bez potřebných podkladů",
+      "title_cs": "",
+      "url": "https://www.enviweb.cz/135055?utm_source=rss&utm_medium=rss&utm_campaign=rss_clanky",
+      "source_name": "Enviweb",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-01T12:49:17Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy"
+      ],
+      "one_line_cs": "Ministerstvo životního prostředí vytklo inspekci a krajskému úřadu posouzení stavby na Bečvě bez biologického průzkumu ohroženého druhu.",
+      "final_score": 11.1,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "19747cca58e2",
+      "title": "Energy Transition Attitudes and EU Energy Coordination",
+      "title_cs": "Postoje k energetické transformaci a koordinace energetiky v EU",
+      "url": "https://doi.org/10.3390/en19235811",
+      "source_name": "Energies",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "public_attitudes",
+        "energy_markets",
+        "study"
+      ],
+      "one_line_cs": "Analýza Eurobarometru 2024 ukazuje, že pochybnosti o finančních přínosech transformace neznamenají odmítnutí společné energetické koordinace v EU.",
+      "final_score": 16.1,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "5fb5ccfd4b82",
+      "title": "Emisní povolenky ničí průmysl, varují Babiš a Tusk. Chtějí zásah EU",
+      "title_cs": "",
+      "url": "https://oenergetice.cz/evropska-unie/emisni-povolenky-nici-prumysl-varuji-babis-a-tusk-chteji-zasah-eu",
+      "source_name": "oEnergetice",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "EU",
+      "published_at": "2026-12-03T15:29:07Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Babiš a Tusk žádají EU, aby přehodnotila systém emisních povolenek a propojení cen plynu a elektřiny kvůli růstu cen energií.",
+      "final_score": 14.6,
+      "is_opinion": true,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "36967de8819a",
+      "title": "Putting democracy on hold? Citizens’ responses to an eco-authoritarian proposition in an Alpine province",
+      "title_cs": "",
+      "url": "https://doi.org/10.1080/21681376.2026.2761217",
+      "source_name": "Regional Studies Regional Science",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "public_attitudes",
+        "decarbonization_policy",
+        "study"
+      ],
+      "one_line_cs": "Pravděpodobnostní průzkum 1028 obyvatel alpské provincie zkoumá reakce na návrh dočasně pozastavit demokracii kvůli klimatu.",
+      "final_score": 14.3,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "976541b901c8",
+      "title": "Exploring young people's attitudes and behaviours in relation to the climate crisis: insights from an exploratory survey in four European city-regions",
+      "title_cs": "",
+      "url": "https://doi.org/10.5281/zenodo.24751711",
+      "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-12-02T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "public_attitudes",
+        "study"
+      ],
+      "one_line_cs": "Průzkum postojů a chování mladých lidí ke klimatické krizi ve čtyřech evropských městských regionech.",
+      "final_score": 13.3,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "1c1b49ba8237",
+      "title": "Exploring Regional and European Attitudes Towards the EU Green Deal and Just Transition Initiatives",
+      "title_cs": "Postoje v regionech a Evropě k Zelené dohodě EU a iniciativám spravedlivé transformace",
+      "url": "https://doi.org/10.1007/s40797-026-00423-z",
+      "source_name": "Italian Economic Journal",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-11-30T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "public_attitudes",
+        "just_transition",
+        "decarbonization_policy"
+      ],
+      "one_line_cs": "Článek se zabývá postoji k Zelené dohodě EU a spravedlivé transformaci; výtah chybí, obsah nelze blíže posoudit.",
+      "final_score": 13.1,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": false,
+      "from_media": false
+    },
+    {
+      "id": "c44196b81d2e",
+      "title": "UK-EU ETS linking: what are the economic benefits and what comes next?",
+      "title_cs": "",
+      "url": "https://www.lse.ac.uk/granthaminstitute/news/uk-eu-ets-linking-what-are-the-economic-benefits-and-what-comes-next/",
+      "source_name": "Grantham Institute (LSE) – news",
+      "source_type": "research",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-11-30T11:39:13Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets",
+        "forecast"
+      ],
+      "one_line_cs": "Analýza odhaduje, že propojení britského a evropského systému emisních povolenek by snížilo roční náklady, z velké části ve prospěch Spojeného království.",
+      "final_score": 12.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "268100da3ac4",
+      "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+      "title_cs": "Komise zpřístupňuje 5,2 miliardy eur z příjmů EU ETS na investice do čisté transformace",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
+      "source_name": "CINEA – Evropská výkonná agentura pro klima, infrastrukturu a životní prostředí",
+      "source_type": "government",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-03T23:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Evropská komise otevřela pět nových výzev Inovačního fondu s rozpočtem 5,2 miliardy eur z příjmů EU ETS.",
+      "final_score": 12.6,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 2,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "8e81cfacdab4",
+      "title": "Geopolitical risk and renewable energy in Europe: Institutions, shocks, and energy security",
+      "title_cs": "Geopolitické riziko a obnovitelné zdroje v Evropě: instituce, šoky a energetická bezpečnost",
+      "url": "https://doi.org/10.1016/j.enpol.2026.115760",
+      "source_name": "Energy Policy",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-12-05T13:07:21Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "study",
+        "energy_markets"
+      ],
+      "one_line_cs": "Recenzovaná studie zkoumá, jak geopolitická rizika ovlivňují rozvoj obnovitelných zdrojů v Evropě.",
+      "final_score": 12.6,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": false,
+      "from_media": false
+    },
+    {
+      "id": "1849b4cd4be5",
+      "title": "Beyond capacity: The structural roots of Europe's transition vulnerability",
+      "title_cs": "Za hranicemi kapacity: strukturální kořeny zranitelnosti evropské transformace",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2026.103261",
+      "source_name": "Global Environmental Change",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "study",
+        "just_transition"
+      ],
+      "one_line_cs": "Prostorová analýza ukazuje, jak historická průmyslová specializace a uhlíkově náročná infrastruktura určují regionální zranitelnost dekarbonizace v Evropě.",
+      "final_score": 12.6,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "55f8cc6e8beb",
+      "title": "The economics and psychology of carbon tax acceptance: Evidence from a randomized survey experiment",
+      "title_cs": "Ekonomie a psychologie přijetí uhlíkové daně: důkazy z randomizovaného průzkumného experimentu",
+      "url": "https://doi.org/10.1016/j.jeem.2026.103454",
+      "source_name": "Journal of Environmental Economics and Management",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "US",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "public_attitudes",
+        "study"
+      ],
+      "one_line_cs": "Randomizovaný experiment ukazuje, že věcné vysvětlení politiky a sociálně-psychologické faktory ovlivňují přijetí uhlíkové daně.",
+      "final_score": 12.5,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "fa4e0597bac8",
+      "title": "Success factors of sustainability transformation: an interdisciplinary policy model and empirical insights from Germany",
+      "title_cs": "Faktory úspěchu transformace k udržitelnosti: interdisciplinární politický model a empirické poznatky z Německa",
+      "url": "https://doi.org/10.1007/s00550-026-00597-1",
+      "source_name": "Sustainability Nexus Forum",
+      "source_type": "journal",
+      "region": "GLOBAL",
+      "geo_focus": "EU",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "study",
+        "public_attitudes",
+        "decarbonization_policy"
+      ],
+      "one_line_cs": "Studie zkoumá, zda postoje a psychologické nebo sociální okolnosti brzdí samonosnou transformaci k efektivnějšímu chování, s daty z Německa.",
+      "final_score": 12.3,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": true,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "b8e78a5e0ce0",
+      "title": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
+      "title_cs": "EU zvažuje, že velké ropné firmy budou muset ukládat uhlík jako podmínku pro prodej fosilních paliv",
+      "url": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe – Energy",
+      "source_type": "media",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-04T18:06:57Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "technology"
+      ],
+      "one_line_cs": "EU zvažuje pravidla, která by velké ropné firmy zavazovala k ukládání uhlíku jako podmínce pro pokračování prodeje fosilních paliv.",
+      "final_score": 12.2,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "12ef9e19d38a",
+      "title": "EU lawmakers weaken key protections against pollution and chemicals in sweeping Omnibus rollback",
+      "title_cs": "",
+      "url": "https://eeb.org/en/eu-lawmakers-weaken-key-protections-against-pollution/",
+      "source_name": "European Environmental Bureau",
+      "source_type": "ngo",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-01T15:42:48Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "communication"
+      ],
+      "one_line_cs": "Stanovisko NGO kritizuje hlasování Evropského parlamentu, které oslabuje ochranu před znečištěním a chemikáliemi.",
+      "final_score": 12.1,
+      "is_opinion": true,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -2,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "b59c8fe44f9a",
+      "title": "Europe’s Tilt Back Toward Nuclear Is Almost Complete",
+      "title_cs": "Obrat Evropy zpět k jaderné energetice je téměř dokončen",
+      "url": "https://heatmap.news/politics/spain-germany-nuclear",
+      "source_name": "Heatmap News",
+      "source_type": "media",
+      "region": "US",
+      "geo_focus": "EU",
+      "published_at": "2026-12-04T20:34:45Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Článek popisuje návrat evropských zemí k jaderné energetice, včetně změn německé a španělské politiky.",
+      "final_score": 11.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "f7204561879b",
+      "title": "Make the EU ETS work for affordable energy",
+      "title_cs": "Zajistit, aby EU ETS fungoval pro dostupnou energii",
+      "url": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe – Energy",
+      "source_type": "media",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-03T04:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets",
+        "just_transition"
+      ],
+      "one_line_cs": "Stanovisko požaduje, aby revize EU ETS chránila domácnosti před růstem účtů za topení a udržela dostupnou elektřinu pro průmysl.",
+      "final_score": 11.9,
+      "is_opinion": true,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "b8b4f6b83702",
+      "title": "Innovation Fund awards €543 million to almost 50 heat and hydrogen projects",
+      "title_cs": "",
+      "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en",
+      "source_name": "Evropská komise – DG CLIMA",
+      "source_type": "government",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-01T23:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets",
+        "technology"
+      ],
+      "one_line_cs": "Inovační fond přidělil granty 49 projektům v oblasti tepla a vodíku, celkem 543 milionů eur.",
+      "final_score": 11.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 2,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "cc40d47931b5",
+      "title": "EU abandons winter gas storage rules in energy security overhaul",
+      "title_cs": "",
+      "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe – Energy",
+      "source_type": "media",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-02T10:44:11Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Komise navrhuje zrušit zimní povinné cíle skladování plynu, protože poptávka klesá a kapacity LNG rostou.",
+      "final_score": 11.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "ca514ec6886b",
+      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+      "title_cs": "",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+      "source_name": "Evropská komise – DG ENER",
+      "source_type": "government",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-01T23:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Komise zahájila první vlnu dohod firemních kupců o odstraňování uhlíku v 13 projektech v Evropě za více než 120 milionů eur.",
+      "final_score": 11.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "2d4d10d93ed1",
+      "title": "German finance ministry report advises against extending EV tax break beyond 2030",
+      "title_cs": "Německé ministerstvo financí doporučuje neprodlužovat daňovou úlevu pro elektromobily po roce 2030",
+      "url": "https://www.cleanenergywire.org/news/german-finance-ministry-report-advises-against-extending-ev-tax-break-beyond-2030",
+      "source_name": "Clean Energy Wire – news",
+      "source_type": "media",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-04T12:17:07Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Německé ministerstvo financí zpráva doporučuje neprodloužit daňové zvýhodnění elektromobilů nad rok 2030.",
+      "final_score": 11.4,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": false,
+      "from_media": false
+    },
+    {
+      "id": "b756ebc28140",
+      "title": "Use of international carbon credits towards the EU’s strategic agenda",
+      "title_cs": "Využití mezinárodních uhlíkových kreditů pro strategickou agendu EU",
+      "url": "https://www.lse.ac.uk/granthaminstitute/publication/use-of-international-carbon-credits-towards-the-eus-strategic-agenda/",
+      "source_name": "Grantham Institute (LSE) – publikace",
+      "source_type": "research",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-03T17:22:28Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "energy_markets"
+      ],
+      "one_line_cs": "Článek navrhuje rámec pro nákup mezinárodních uhlíkových kreditů, který by podpořil strategické zájmy EU a partnerství podle článku 6.",
+      "final_score": 11.3,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "25d9cd29238a",
+      "title": "English constituencies will suffer Britain’s surging energy costs in January 2027, with Labour MPs hardest hit",
+      "title_cs": "Anglické volební obvody ponesou největší dopad rostoucích cen energie v lednu 2027",
+      "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/?utm_source=rss&utm_medium=rss&utm_campaign=english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit",
+      "source_name": "E3G",
+      "source_type": "think_tank",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-04T06:55:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets",
+        "just_transition",
+        "forecast"
+      ],
+      "one_line_cs": "Analýza E3G řadí anglické volební obvody podle vystavení prudkému růstu cen energie od ledna 2027.",
+      "final_score": 11.0,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "f553c4b483bb",
+      "title": "Western Balkans risk losing millions in EU funds as two-thirds of energy reforms stall – new report",
+      "title_cs": "Západní Balkán riskuje ztrátu milionů z fondů EU, protože dvě třetiny energetických reforem stagnují",
+      "url": "https://bankwatch.org/press_release/western-balkans-risk-losing-millions-in-eu-funds-as-two-thirds-of-energy-reforms-stall-new-report",
+      "source_name": "CEE Bankwatch Network",
+      "source_type": "ngo",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-04T08:36:04Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "decarbonization_policy",
+        "study"
+      ],
+      "one_line_cs": "Analýza ukazuje, že z plánovaných energetických reforem na Západním Balkánu je dokončena jen třetina.",
+      "final_score": 10.4,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": -1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "572949d6195a",
+      "title": "NRG_IND_REN - \"Dataset: updated data\"",
+      "title_cs": "",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_IND_REN",
+      "source_name": "Eurostat – aktualizace statistik",
+      "source_type": "government",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-02T11:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "study"
+      ],
+      "one_line_cs": "Eurostat aktualizoval data o podílu obnovitelných zdrojů energie.",
+      "final_score": 9.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "ded6b58ab11b",
+      "title": "SDG_07_40 - \"Dataset: updated data\"",
+      "title_cs": "",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/SDG_07_40",
+      "source_name": "Eurostat – aktualizace statistik",
+      "source_type": "government",
+      "region": "EU",
+      "geo_focus": "EU",
+      "published_at": "2026-12-02T11:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "study"
+      ],
+      "one_line_cs": "Eurostat aktualizoval statistiku podílu obnovitelných zdrojů na hrubé konečné spotřebě energie podle sektorů.",
+      "final_score": 9.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 1,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": false
+    },
+    {
+      "id": "2108441943d7",
+      "title": "Cesta k měkkému přistání se zužuje. Světovou ekonomiku může více než recese ohrozit stagflace",
+      "title_cs": "",
+      "url": "https://www.e15.cz/nazory-a-analyzy/cesta-k-mekkemu-pristani-se-zuzuje-svetovou-ekonomiku-muze-vice-nez-recese-ohrozit-stagflace-1437748",
+      "source_name": "E15",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-02T17:00:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets"
+      ],
+      "one_line_cs": "Světová ekonomika zatím ustála vyšší inflaci i sazby, prostor pro další nepříznivá překvapení se ale zmenšuje. Americký růst v roce 2027 podle hlavního scénáře zpomalí na 1,7 proce",
+      "final_score": 11.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": true
+    },
+    {
+      "id": "9c93fdf8023d",
+      "title": "Regulovaná složka energií příští rok příliš nezdraží. Jiné to však bude s tržní cenou elektřiny a plynu",
+      "title_cs": "",
+      "url": "https://byznys.hn.cz/c1-67966600-regulovana-slozka-energii-pristi-rok-prilis-nezdrazi-jine-to-vsak-bude-s-trzni-cenou-elektriny-a-plynu",
+      "source_name": "Hospodářské noviny – Byznys",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-11-30T11:10:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets"
+      ],
+      "one_line_cs": "V posledních letech bylo zveřejnění výše regulované části cen elektřiny a plynu pro následující rok ze strany Energetického regulačního úřadu (ERÚ) poměrně bouřlivou událostí. Od e",
+      "final_score": 11.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": true
+    },
+    {
+      "id": "13f336b63be0",
+      "title": "Zdražování energií nekončí: Stát zvedne poplatky jen mírně, hlavní účet vystaví dodavatelé",
+      "title_cs": "",
+      "url": "https://www.reflex.cz/clanek/zpravy/139645/zdrazovani-energii-nekonci-stat-zvedne-poplatky-jen-mirne-hlavni-ucet-vystavi-dodavatele.html",
+      "source_name": "Reflex",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-11-30T09:50:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets"
+      ],
+      "one_line_cs": "Domácnosti si v příštím roce mírně připlatí za regulovanou složku energií, kdy elektřina zdraží v průměru o 2,8 % a plyn o 3,6 %, zatímco velkým odběratelům na velmi vysokém napětí",
+      "final_score": 11.7,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": true
+    },
+    {
+      "id": "e11738a8f30b",
+      "title": "Dražší plyn a elektřina jako nový inflační impulz. Jak silný nakonec bude?",
+      "title_cs": "",
+      "url": "https://archiv.hn.cz/c1-67965110-drazsi-plyn-a-elektrina-jako-novy-inflacni-impulz-jak-silny-bude-lze-jen-spekulovat",
+      "source_name": "Hospodářské noviny",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-11-30T09:04:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets"
+      ],
+      "one_line_cs": "Už od začátku konfliktu v Perském zálivu se pozornost spotřebitelů i firem možná až příliš soustředí na vývoj cen pohonných hmot. Vláda se je dokonce dvakrát rozhodla regulovat a d",
+      "final_score": 11.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": true
+    },
+    {
+      "id": "2bbfff1cbfc9",
+      "title": "Beran: Veksláci se napakovali na běžném výpadku Temelína. Ukončeme to",
+      "title_cs": "",
+      "url": "https://www.parlamentnilisty.cz/arena/rozhovory/Beran-Vekslaci-se-napakovali-na-beznem-vypadku-Temelina-Ukonceme-to-800367",
+      "source_name": "Parlamentní listy",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-03T07:20:00Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets"
+      ],
+      "one_line_cs": "Běžný provozní výpadek jaderné elektrárny Temelín dočasně vystřelil ceny energie, upozorňuje energetik Hynek Beran. Nic fatálního se nestalo, jen dle odborníka ČEZ doplatil na přít",
+      "final_score": 11.1,
+      "is_opinion": true,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": true
+    },
+    {
+      "id": "d8cc95fcf9f1",
+      "title": "Domácnosti si připlatí za jistič, někde i více než 900 korun ročně",
+      "title_cs": "",
+      "url": "https://www.novinky.cz/clanek/ekonomika-domacnosti-si-priplati-za-jistic-nekde-i-vice-nez-900-korun-rocne-40611842",
+      "source_name": "Novinky.cz",
+      "source_type": "media",
+      "region": "CZ",
+      "geo_focus": "CZ",
+      "published_at": "2026-12-06T14:43:20Z",
+      "date_is_first_seen": false,
+      "topics": [
+        "energy_markets"
+      ],
+      "one_line_cs": "Od Nového roku vzrostou měsíční platby za elektrický jistič. Vyšší měsíční platba zasáhne i domácnosti, které mají cenu elektřiny zafixovanou. Nejvíc si připlatí lidé, kteří elektř",
+      "final_score": 11.9,
+      "is_opinion": false,
+      "is_public_attitudes_or_communication": false,
+      "sentiment": 0,
+      "is_event": false,
+      "has_summary": true,
+      "from_media": true
+    }
+  ],
+  "usage": {
+    "calls": 44,
+    "input_tokens": 276089,
+    "output_tokens": 192310,
+    "cache_creation_input_tokens": 6734,
+    "cache_read_input_tokens": 144430,
+    "cost_usd": 0.309555,
+    "by_model": {
+      "claude-haiku-5-5": {
+        "calls": 41.0,
+        "input_tokens": 371296.0,
+        "output_tokens": 184185.0,
+        "cost_usd": 0.116391
+      },
+      "claude-sonnet-5-5": {
+        "calls": 3.0,
+        "input_tokens": 55957.0,
+        "output_tokens": 8125.0,
+        "cost_usd": 0.193164
+      }
+    }
+  },
+  "validation_log": [
+    "doporučení: bod opakuje položku z jiného oddílu – vynechán: Při komunikaci cen zdůrazňovat rozdíl mezi regulovanou a trž",
+    "doporučení: bod opakuje položku z jiného oddílu – vynechán: Kombinovat věcné vysvětlení politiky se sociálními normami: ",
+    "rotace zdrojů: nesehnuti: 4 týdny nic k tématu (5 položek), náhrada v zásobníku chybí – zůstává aktivní",
+    "rotace zdrojů: hnuti-duha: 4 týdny nic k tématu (4 položek), náhrada v zásobníku chybí – zůstává aktivní",
+    "rotace zdrojů: incien: 4 týdny nic k tématu (1 položek), náhrada v zásobníku chybí – zůstává aktivní",
+    "rotace zdrojů: more-in-common-de: 4 týdny nic k tématu (1 položek), náhrada v zásobníku chybí – zůstává aktivní",
+    "rotace zdrojů: more-in-common-uk: 4 týdny nic k tématu (1 položek), náhrada v zásobníku chybí – zůstává aktivní"
+  ]
+}
