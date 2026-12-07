@@ -1,0 +1,48 @@
+{
+  "week": "2026-W49",
+  "generated_at": "2026-12-07T08:17:55.417992Z",
+  "model": "bez AI (zjištění z přehledu)",
+  "headline_cs": "České energetické ceny dominují týdnu: regulovaná složka mírně roste, spot i plyn tlačí účty vzhůru a Babiš s Tuskem žádají zásah do povolenek.",
+  "report_url": "https://martinphilippstem.github.io/decarbotracker/tydny/2026-w49/",
+  "findings": [
+    {
+      "item_id": "32ba5caae1e4",
+      "geo": "CZ",
+      "title_cs": "Regulované ceny porostou zhruba o inflaci",
+      "text_cs": "ERÚ (Energetický regulační úřad) stanovil regulované ceny na rok 2027: u elektřiny pro domácnosti přibližně o úroveň inflace, u plynu do dvou procentních bodů nad ni. Velkoobchodní trh je ale nepříznivý a účty zvýší hlavně dodavatelé.",
+      "title": "ERÚ vydal cenové výměry k regulovaným cenám elektřiny a plynu na rok 2027",
+      "url": "https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027",
+      "source_name": "Energetický regulační úřad"
+    },
+    {
+      "item_id": "a3d85fef015b",
+      "geo": "CZ",
+      "title_cs": "Spotová elektřina nejdražší od roku 2022",
+      "text_cs": "Průměrná spotová cena v Česku byla v listopadu nejvyšší od roku 2022 a meziročně se více než zdvojnásobila. Příčinou je mrazivé bezvětří a nízké zásoby drahého plynu.",
+      "title": "Elektřina na spotu prudce zdražuje: Evropa doplácí na bezvětří i chybnou sázku obchodníků s plynem",
+      "url": "https://www.info.cz/zpravodajstvi-a-komentare/elektrina-spot-zdrazuje-peterka",
+      "source_name": "Info.cz"
+    },
+    {
+      "item_id": "5fb5ccfd4b82",
+      "geo": "EU",
+      "title_cs": "Babiš a Tusk chtějí přehodnotit povolenky",
+      "text_cs": "Čeští a polští premiéři se 3. prosince ve Varšavě shodli, že EU musí přehodnotit systém emisních povolenek i propojení cen plynu a elektřiny. Jde o politické stanovisko, nikoli o rozhodnutí EU.",
+      "title": "Emisní povolenky ničí průmysl, varují Babiš a Tusk. Chtějí zásah EU",
+      "url": "https://oenergetice.cz/evropska-unie/emisni-povolenky-nici-prumysl-varuji-babis-a-tusk-chteji-zasah-eu",
+      "source_name": "oEnergetice"
+    }
+  ],
+  "x_thread": [],
+  "notes": [],
+  "usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0.0,
+    "by_model": {}
+  },
+  "sent_at": "2026-12-07T08:17:55.588037Z"
+}
