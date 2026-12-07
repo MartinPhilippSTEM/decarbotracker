@@ -2,8 +2,8 @@
   "week": "2026-W49",
   "meta": {
     "first_collection": "2026-11-30T03:35:25.181466+00:00",
-    "last_collection": "2026-12-07T08:04:28.276838+00:00",
-    "collections": 17
+    "last_collection": "2026-12-07T15:51:35.886571+00:00",
+    "collections": 18
   },
   "items": [
     {
@@ -36204,6 +36204,26 @@
       "date_is_first_seen": false
     },
     {
+      "id": "2be3a3eae6fe",
+      "title": "Deníky papeže Františka ukazují děsivé mystické zkušenosti s ďáblem, vnitřní boje i okamžiky, které změnily jeho vnímání církevní moci",
+      "url": "https://archiv.hn.cz/c1-67966480-deniky-papeze-frantiska-ukazuji-desive-mysticke-zkusenosti-s-dablem-vnitrni-boje-i-okamziky-ktere-zmenily-jeho-vnimani-cirkevni-moci",
+      "source_id": "hn",
+      "source_name": "Hospodářské noviny",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-03T06:13:00Z",
+      "first_seen": "2026-12-07T15:51:35.886571Z",
+      "summary_raw": "Po náročné, ale úspěšné cestě nynějšího papeže do Jižní Ameriky se tentokrát mediální pozornost k Vatikánu upnula kvůli jeho předchůdci v úřadu. Zatím v pěti jazycích totiž vyšly soukromé záznamy papeže Františka, které zahrnují dobu od prosince...",
+      "authors": [
+        "Jaroslav Šebek"
+      ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
       "id": "f3eab8f1c615",
       "title": "Deníky papeže Františka ukazují děsivé mystické zkušenosti s ďáblem, vnitřní boje i okamžiky, které změnily jeho vnímání církevní moci",
       "url": "https://nazory.hn.cz/c1-67966480-deniky-papeze-frantiska-ukazuji-desive-mysticke-zkusenosti-s-dablem-vnitrni-boje-i-okamziky-ktere-zmenily-jeho-vnimani-cirkevni-moci",
@@ -46711,6 +46731,26 @@
       "published_at": "2026-12-04T06:36:00Z",
       "first_seen": "2026-12-04T15:08:04.252531Z",
       "summary_raw": "Před dvěma týdny si americký prezident potřásl v čínském Šen-čenu rukou s ruským diktátorem a do kamer ho nazval „svým přítelem“. Český premiér ve stejném týdnu odletěl do Izraele, čímž se elegantně vyhnul oslavám 17. listopadu na...",
+      "authors": [
+        "Tomáš Fencl"
+      ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "8a0590ca2349",
+      "title": "Premiérovy výmluvy a kličky v oblasti obrany nás jednou přijdou draho – když ne ve smyslu svobody, tak peněz určitě",
+      "url": "https://archiv.hn.cz/c1-67966440-premierovy-vymluvy-a-klicky-v-oblasti-obrany-nas-jednou-prijdou-draho-kdyz-ne-ve-smyslu-svobody-tak-penez-urcite",
+      "source_id": "hn",
+      "source_name": "Hospodářské noviny",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-04T06:36:00Z",
+      "first_seen": "2026-12-07T15:51:35.886571Z",
+      "summary_raw": "Před třemi týdny si americký prezident potřásl v čínském Šen-čenu rukou s ruským diktátorem a do kamer ho nazval „svým přítelem“. Český premiér ve stejném týdnu odletěl do Izraele, čímž se elegantně vyhnul oslavám 17. listopadu na...",
       "authors": [
         "Tomáš Fencl"
       ],
@@ -76294,6 +76334,24 @@
       "authors": [
         "red"
       ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "8fcc78dc6438",
+      "title": "Adam Zvada: Kancelář musí lidem dávat důvod se vracet",
+      "url": "https://www.e15.cz/prezentace-klienta/adam-zvada-kancelar-musi-lidem-davat-duvod-se-vracet-1437750",
+      "source_id": "e15",
+      "source_name": "E15",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-06T23:00:00Z",
+      "first_seen": "2026-12-07T15:51:35.886571Z",
+      "summary_raw": "Ve 27. patře City Tower na pražské Pankráci vzniká Horizon27, nové centrum Scott.Weber Workspace. Výhled na Prahu ale podle jeho zakladatele Adama Zvady není důvod, proč si firmy vybírají stejného partnera i po roce. Rozhodují lidé, kteří se postarají o ně i o jejich hosty.",
+      "authors": [],
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.8,
