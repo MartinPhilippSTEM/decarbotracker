@@ -2,8 +2,8 @@
   "week": "2026-W49",
   "meta": {
     "first_collection": "2026-11-30T03:35:25.181466+00:00",
-    "last_collection": "2026-12-07T03:39:44.769406+00:00",
-    "collections": 16
+    "last_collection": "2026-12-07T08:04:28.276838+00:00",
+    "collections": 17
   },
   "items": [
     {
@@ -26551,6 +26551,26 @@
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.9,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "dfa93adf11c2",
+      "title": "Největší hrozba pro Evropu? Bžoch ukazuje na problém, který nezmizí ani po konci války",
+      "url": "https://zpravy.aktualne.cz/zahranici/babisuv-muz-v-evrope-jak-v-materske-skolce-jake-to-je-za-sanitarnim-kordonem/r~aaa2987f743d69326d08dbc3c3138938/",
+      "source_id": "aktualne",
+      "source_name": "Aktuálně.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-02T06:01:00Z",
+      "first_seen": "2026-12-07T08:04:28.276838Z",
+      "summary_raw": "Český europoslanec Jaroslav Bžoch z hnutí ANO a frakce Patrioti pro Evropu považuje za svou hlavní prioritu vnitřní bezpečnost. Válku na Ukrajině vnímá jako vnější hrozbu, ale zdůrazňuje také rizika uvnitř kontinentu.",
+      "authors": [
+        "Jaroslav Synčák"
+      ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
       "date_is_first_seen": false
     },
     {
@@ -75781,6 +75801,24 @@
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.9,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "129a5ef4d03a",
+      "title": "VIDEO: Trofej pro krále sportu už je v Karlových Varech",
+      "url": "https://plzensky.denik.cz/ostatni-sporty/video-trofej-kral-anketa-sportovec-roku-karlovy-vary-cisarske-lazne/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ostatni-sporty",
+      "source_id": "denik-cz",
+      "source_name": "Deník.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-06T20:51:51Z",
+      "first_seen": "2026-12-07T08:04:28.276838Z",
+      "summary_raw": "Poprvé v novodobé historii 68 ročníků ankety Sportovec roku proběhne její vyhlášení mimo Prahu. Slavnostní večer budou hostit Karlovy Vary. Nejlepší sportovce roku 2026 korunují v sobotu 19. prosince v reprezentativní budově Císařské lázně.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
       "date_is_first_seen": false
     },
     {
