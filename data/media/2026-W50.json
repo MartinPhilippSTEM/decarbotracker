@@ -1,0 +1,82 @@
+{
+  "week": "2026-W50",
+  "meta": {
+    "first_collection": "2026-12-07T03:39:44.769406+00:00",
+    "last_collection": "2026-12-07T03:39:44.769406+00:00",
+    "collections": 1
+  },
+  "items": [
+    {
+      "id": "ec107e255df8",
+      "title": "Vybržďování jako trestný čin. Pirátům silnic bude hrozit vězení i zabavení auta",
+      "url": "https://www.denik.cz/doprava/cesko-vybrzdovani-bude-trestny-cin-rodicum-bude-hrozit-vezeni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=doprava",
+      "source_id": "denik-cz",
+      "source_name": "Deník.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-07T03:00:00Z",
+      "first_seen": "2026-12-07T03:39:44.769406Z",
+      "summary_raw": "Vybržďování, vytlačování z pruhu i brutální útoky. Agresivní jízda na českých silnicích dnes končí většinou jen jako přestupek, i když bezprostředně ohrožuje životy. To by se však mělo změnit – vláda schválila novelu trestního zákoníku, která konečně definuje agresivitu za volantem jako trestný čin a přináší tvrdší postihy i zabavování aut.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "6085815ef082",
+      "title": "U nejhorších případů agrese by se mělo prověřovat dušení zdraví, soudí expert",
+      "url": "https://www.denik.cz/doprava/cesko-ridici-silnice-predpisy-vybrzdovani-jak-se-zachovat/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=doprava",
+      "source_id": "denik-cz",
+      "source_name": "Deník.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-07T03:01:00Z",
+      "first_seen": "2026-12-07T03:39:44.769406Z",
+      "summary_raw": "Autoškolu zvládne i člověk, kterému chybí emoční stabilita a zdravý selský rozum, říká v rozhovoru pro Deník.cz dopravní odborník z Platformy Vize 0 Roman Budský. Podle něj by u záměrných agresorů mělo přicházet v úvahu i prověřování duševního zdraví a trvalý zákaz řízení, protože ani chystané zákony samy o sobě nemusí stačit. Při zátěži a stresu se totiž sklony k agresi projeví snáz, než naznačí běžná zkouška. „V případě ohrožení se v autě zamkněte a volejte policii,“ radí expert.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "c9da673a912d",
+      "title": "Deepfake a podvodné investice. Jak ochránit peníze před kyberšmejdy",
+      "url": "https://www.denik.cz/ekonomika/deepfake-podvodne-investice-jak-se-chranit/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+      "source_id": "denik-cz",
+      "source_name": "Deník.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-07T03:30:00Z",
+      "first_seen": "2026-12-07T03:39:44.769406Z",
+      "summary_raw": "Vidíte známou tvář, slyšíte její hlas a nabídka zní lákavě? Právě takhle dnes fungují online podvody s umělou inteligencí. Bankovní odborníci upozorňují, že deepfake videa umí napodobit skutečné lidi tak dokonale, že rozpoznat klam je stále těžší. Fenoménu takzvaných deepfake se věnuje další díl seriálu Digitální podvody.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "bd7dff365ea5",
+      "title": "Rédová (Stačilo!): Strach je velmi účinný politický nástroj",
+      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Redova-Stacilo-Strach-je-velmi-ucinny-politicky-nastroj-800489",
+      "source_id": "parlamentni-listy",
+      "source_name": "Parlamentní listy",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-07T03:31:00Z",
+      "first_seen": "2026-12-07T03:39:44.769406Z",
+      "summary_raw": "Reakce na svém veřejném facebookovém profilu na výsledky průzkumu, zda se Češi bojí ruského útoku",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    }
+  ]
+}
