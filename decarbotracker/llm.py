@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import time
 from typing import Any, TypeVar
 
 import anthropic
@@ -125,6 +126,19 @@ def make_anthropic_client(settings: Settings, *, max_retries: int, timeout: floa
                                default_headers=headers)
 
 
+STREAM_ATTEMPTS = 3
+
+
+def _is_transient(exc: BaseException) -> bool:
+    """Přechodná chyba: přerušené spojení (i uprostřed streamu), timeout, přetížení nebo chyba serveru."""
+    if isinstance(exc, anthropic.APIConnectionError):  # zahrnuje APITimeoutError
+        return True
+    if isinstance(exc, anthropic.APIStatusError):
+        return exc.status_code >= 500
+    mod = type(exc).__module__ or ""
+    return mod.startswith(("httpx", "httpcore")) or isinstance(exc, ConnectionError | TimeoutError)
+
+
 def _text_of(message: Any) -> str:
     return "".join(getattr(b, "text", "") for b in message.content if getattr(b, "type", "") == "text")
 
@@ -161,6 +175,24 @@ class ClaudeClient:
                    effort: str | None = None, cache_system: bool = True,
                    server_fallback: bool = False) -> tuple[T, Any]:
         kwargs = self._kwargs(model, system, user, schema, max_tokens, effort, cache_system)
+        attempts = STREAM_ATTEMPTS
+        for attempt in range(1, attempts + 1):
+            try:
+                message = self._stream_once(kwargs, model, server_fallback)
+                break
+            except Exception as exc:  # noqa: BLE001 – přerušené spojení uprostřed odpovědi se zkusí znovu
+                if attempt < attempts and _is_transient(exc):
+                    wait = 10 * attempt
+                    log.warning("Spojení s Claude API přerušeno (%s), pokus %d/%d za %d s",
+                                type(exc).__name__, attempt + 1, attempts, wait)
+                    time.sleep(wait)
+                    continue
+                if _is_transient(exc):
+                    raise LLMError(f"Síťová chyba nebo chyba serveru Claude API (po {attempt} pokusech): {exc}") from exc
+                raise
+        return self._parse(message, model, schema, max_tokens)
+
+    def _stream_once(self, kwargs: dict[str, Any], model: str, server_fallback: bool) -> Any:
         try:
             if server_fallback:
                 try:
@@ -193,11 +225,13 @@ class ClaudeClient:
             if "workspace" in msg.lower():
                 raise LLMAuthError(WORKSPACE_HINT) from exc
             raise LLMError(f"Chybný požadavek (400): {msg}") from exc
-        except anthropic.APIConnectionError as exc:
-            raise LLMError(f"Síťová chyba při volání Claude API: {exc}") from exc
         except anthropic.APIStatusError as exc:
+            if exc.status_code >= 500:
+                raise  # přetížení / chyba serveru – structured() to zkusí znovu
             raise LLMError(f"Chyba Claude API ({exc.status_code}): {exc.message}") from exc
+        return message
 
+    def _parse(self, message: Any, model: str, schema: type[T], max_tokens: int) -> tuple[T, Any]:
         used_model = getattr(message, "model", model) or model
         self.tracker.add(used_model, message.usage)
         stop = getattr(message, "stop_reason", None)
