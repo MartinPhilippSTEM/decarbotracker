@@ -1,0 +1,48 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-14T14:37:12.557987Z",
+  "model": "bez AI (zjištění z přehledu)",
+  "headline_cs": "Rada EU se neshodla na reformě povolenek, Česko brzdí ETS2 a vláda dává průmyslu levnější elektřinu, zatímco ceny energií tlačí na domácnosti.",
+  "report_url": "https://martinphilippstem.github.io/decarbotracker/tydny/2026-w50/",
+  "findings": [
+    {
+      "item_id": "efd851f9b8fe",
+      "geo": "CZ",
+      "title_cs": "Vláda schválila „německou“ cenu elektřiny pro průmysl",
+      "text_cs": "Kabinet schválil úlevu pro energeticky náročné firmy, stejné opatření, jaké od letoška zavedlo Německo. Titulek mluví o čtyřech miliardách pro průmysl.",
+      "title": "Čtyři miliardy pro průmysl. Vláda schválila „německou“ cenu elektřiny pro energeticky náročné firmy",
+      "url": "https://archiv.hn.cz/c1-67972750-ctyri-miliardy-pro-prumysl-vlada-projedna-bdquo-nemeckou-ldquo-cenu-elektriny-pro-energeticky-narocne-firmy",
+      "source_name": "Hospodářské noviny – Byznys"
+    },
+    {
+      "item_id": "1757e77e0bf9",
+      "geo": "CZ",
+      "title_cs": "Stát letos nevypíše aukci na podporu větrných elektráren",
+      "text_cs": "Ministerstvo průmyslu a obchodu letos nevypíše aukci na větrné elektrárny. Ministr Havlíček to zdůvodnil tím, že loňská aukce ukázala, že větrná energie je pro stát drahá.",
+      "title": "Stát letos nevypíše aukci na podporu větrných elektráren. Pro stát je to moc drahé, tvrdí Havlíček",
+      "url": "https://byznys.hn.cz/c1-67969640-stat-letos-nevypise-aukci-na-podporu-vetrnych-elektraren-pro-stat-je-to-moc-drahe-tvrdi-havlicek",
+      "source_name": "Hospodářské noviny – Byznys"
+    },
+    {
+      "item_id": "46be24f64c58",
+      "geo": "EU",
+      "title_cs": "Rada EU se na reformě povolenek neshodla",
+      "text_cs": "Členské státy se ani po celodenním jednání nedohodly na společném postoji k reformě emisních povolenek (ETS). Česko bude dál prosazovat výraznější úpravy pravidel a zachování Modernizačního fondu po roce 2030.",
+      "title": "Rada pro životní prostředí se na reformě emisních povolenek neshodla",
+      "url": "https://mzp.gov.cz/cz/pro-media-a-verejnost/aktuality/archiv-tiskovych-zprav/rada-pro-zivotni-prostredi-se-na-reforme-emisnich-povolenek-neshodla",
+      "source_name": "Ministerstvo životního prostředí"
+    }
+  ],
+  "x_thread": [],
+  "notes": [],
+  "usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0.0,
+    "by_model": {}
+  },
+  "sent_at": "2026-12-14T14:37:12.787759Z"
+}
