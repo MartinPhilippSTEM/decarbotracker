@@ -2,8 +2,8 @@
   "week": "2026-W50",
   "meta": {
     "first_collection": "2026-12-07T03:39:44.769406+00:00",
-    "last_collection": "2026-12-14T05:46:40.376950+00:00",
-    "collections": 14
+    "last_collection": "2026-12-14T14:23:49.528312+00:00",
+    "collections": 15
   },
   "items": [
     {
@@ -80059,6 +80059,24 @@
       "date_is_first_seen": false
     },
     {
+      "id": "3dddc80703f2",
+      "title": "Elektrický pohon bez obav z dojezdu. Jak funguje technologie REEV v novém iCAUR V27",
+      "url": "https://www.blesk.cz/clanek/prezentace-klienta/854866/elektricky-pohon-bez-obav-z-dojezdu-jak-funguje-technologie-reev-v-novem-icaur-v27.html",
+      "source_id": "blesk",
+      "source_name": "Blesk.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-13T23:00:00Z",
+      "first_seen": "2026-12-14T14:23:49.528312Z",
+      "summary_raw": "Kdo zvažuje elektromobil, obvykle řeší stejnou otázku: jak daleko dojede a kde bude nabíjet. Nový iCAUR V27 na ni odpovídá technologií REEV (Range Extended Electric Vehicle). Kola pohánějí výhradně elektromotory, zatímco benzinový motor slouží jako zdroj energie pro elektrický pohon. Řidič tak získá jízdní projev elektromobilu a zároveň celkový dojezd, který podle metodiky WLTP dosahuje až 905 kilometrů.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
       "id": "527baf9d4fa4",
       "title": "Nejsem ořezávátko, Babiš mě pochválil. Klempíř o protestech, ČT i Stehlíkovi",
       "url": "https://www.idnes.cz/zpravy/domaci/nejsem-orezavatko-babis-me-pochvalil-klempir-o-protestech-i-poplatcich-ct.A261213_183431_domaci_kton#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
@@ -80088,6 +80106,24 @@
       "published_at": "2026-12-13T23:00:00Z",
       "first_seen": "2026-12-14T05:46:40.376950Z",
       "summary_raw": "Zatímco Evropská unie po vypuknutí plnohodnotné ruské invaze na Ukrajinu výrazně zpřísnila vízová pravidla pro občany Ruské federace, současně se otevřel i vysoce organizovaný podvodný kanál do schengenského prostoru. Vyšetřování odhalilo, že stovky cizinců – včetně osob napojených na zbrojní průmysl, čečenské elity či organizovaný zločin – získaly pravé pasy EU a rumunské občanství.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "5e15d8c3accb",
+      "title": "Výpočet mezd je ta jednodušší část. Těžší je cesta dat do systému",
+      "url": "https://www.e15.cz/prezentace-klienta/vypocet-mezd-je-ta-jednodussi-cast-tezsi-je-cesta-dat-do-systemu-1437872",
+      "source_id": "e15",
+      "source_name": "E15",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-13T23:00:00Z",
+      "first_seen": "2026-12-14T14:23:49.528312Z",
+      "summary_raw": "Desítky formulářů pro několik úřadů má postupně nahradit jedno měsíční hlášení. První měsíce ostrého provozu ukázaly, jak zásadní je kvalita dat, a to na straně firem i státu. Letošní rok je tak pro všechny zúčastněné obdobím společného ladění.",
       "authors": [],
       "doi": null,
       "topic_filter": true,
