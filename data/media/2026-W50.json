@@ -2,8 +2,8 @@
   "week": "2026-W50",
   "meta": {
     "first_collection": "2026-12-07T03:39:44.769406+00:00",
-    "last_collection": "2026-12-14T14:23:49.528312+00:00",
-    "collections": 15
+    "last_collection": "2026-12-15T02:19:22.764531+00:00",
+    "collections": 16
   },
   "items": [
     {
@@ -37050,6 +37050,26 @@
       "date_is_first_seen": false
     },
     {
+      "id": "33e30b20350e",
+      "title": "Women in Tech završil pátý ročník. Osm podnikatelek rozvíjelo vlastní technologické projekty",
+      "url": "https://www.info.cz/zpravodajstvi/byznys/women-in-tech-zavrsil-paty-rocnik-osm-podnikatelek-rozvijelo-vlastni-technologicke-projekty",
+      "source_id": "info-cz",
+      "source_name": "Info.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-09T18:04:00Z",
+      "first_seen": "2026-12-15T02:19:22.764531Z",
+      "summary_raw": "Osm podnikatelek získalo letos podporu Women in Tech, vzdělávacího a mentoringového programu pro ženy, které vyvíjejí vlastní technologie a chtějí s nimi uspět na trhu. Český program pořádá Hospodářská komora České republiky ve spolupráci s Výzkumným ústavem pro podnikání a inovace (VUPI) a společností Huawei, která stála u jeho vzniku. Výsledky pátého ročníku představili pořadatelé 7. prosince v Praze společně s účastnicemi.",
+      "authors": [
+        "Partnerská spolupráce"
+      ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
       "id": "6bc5af79c5ba",
       "title": "Třesou se mi ruce, že zachraňuji takový odpad, říká ukrajinská sestra o Rusech",
       "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-slovjansk-zdravotnici-ljudmila-rusti-valecni-zajatci-valka-rusko.A261209_175729_zahranicni_kha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
@@ -44792,6 +44812,26 @@
       "date_is_first_seen": false
     },
     {
+      "id": "8c951dbe2048",
+      "title": "Když se budeš hodně snažit, dokážeš cokoli! Nejhorší rodičovská lež, říká psycholožka a radí, jak děti motivovat lépe",
+      "url": "https://archiv.hn.cz/c1-67971020-kdyz-se-budes-hodne-snazit-dokazes-cokoli-nejhorsi-rodicovska-lez-rika-psycholozka-a-radi-jak-deti-motivovat-lepe",
+      "source_id": "hn",
+      "source_name": "Hospodářské noviny",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-10T13:22:00Z",
+      "first_seen": "2026-12-15T02:19:22.764531Z",
+      "summary_raw": "Lidé, kteří vyrůstali v devadesátkách, to důvěrně znají. Rodiče jim říkali, že když se budou snažit, dobře se učit a nosit samé jedničky, mohou dělat cokoli a budou se mít dobře. Nyní jako třicátníci a čtyřicátníci už vědí, že takhle jednoduché to...",
+      "authors": [
+        "Markéta Hronová"
+      ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
       "id": "8940a1e55f0f",
       "title": "Strnadova CSG postaví s Estonskem továrnu na trhavinu RDX. Bude první v Pobaltí",
       "url": "https://www.info.cz/zpravodajstvi-a-komentare/csg-estonsko-zavod-rdx-hexogen",
@@ -51041,6 +51081,24 @@
       "date_is_first_seen": false
     },
     {
+      "id": "4f0cab4e3056",
+      "title": "Hloubkově čisticí šampon: co znamená „detox vlasů“ a kdy má smysl?",
+      "url": "https://www.reflex.cz/clanek/prezentace-klienta/139923/hloubkove-cistici-sampon-co-znamena-detox-vlasu-a-kdy-ma-smysl.html",
+      "source_id": "reflex",
+      "source_name": "Reflex",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-10T23:00:00Z",
+      "first_seen": "2026-12-15T02:19:22.764531Z",
+      "summary_raw": "Detox zní stejně jako řada jiných módních výrazů velmi slibně. Označuje očistu, při níž se tělo zbavuje nečistot a škodlivých látek. V péči o vlasy má však trochu jiný význam. Jde o důkladné odstranění přebytečného kožního mazu, zbytků stylingových přípravků a usazenin z vlasové kosmetiky. S tím si dobře poradí hloubkově čisticí šampon.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.7,
+      "date_is_first_seen": false
+    },
+    {
       "id": "54bd747b2e6f",
       "title": "Faitův Jet Investment posiluje v průmyslových halách v Polsku, u Varšavy postaví nový areál za půl miliardy",
       "url": "https://archiv.hn.cz/c1-67971760-faituv-jet-investment-posiluje-v-prumyslovych-halach-v-polsku-u-varsavy-postavi-novy-areal-za-pul-miliardy",
@@ -52745,6 +52803,24 @@
       "published_at": "2026-12-11T08:30:00Z",
       "first_seen": "2026-12-11T16:38:01.173497Z",
       "summary_raw": "Na vytíženém železničním koridoru mezi stanicemi Praha-Uhříněves a Říčany byl v pátek časně ráno zastaven provoz. Důvodem byl nebezpečně nakloněný strom. Provoz byl řerušený od pěti do zhruba 8.20 hodin.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "9c59a7b4c918",
+      "title": "Výročí Charty 77. Političtí vězni z padesátých let ji nepodepsali",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-historie-vyroci-charty-77-politicti-vezni-z-padesatych-let-ji-nepodepsali-322481",
+      "source_id": "seznam-zpravy",
+      "source_name": "Seznam Zprávy",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-11T08:30:00Z",
+      "first_seen": "2026-12-15T02:19:22.764531Z",
+      "summary_raw": "Před 50 lety vznikla Charta 77. Státní bezpečnost utrpěla citelnou prohru, když se jí nepodařilo zabránit, aby se text Václava Havla a Pavla Kohouta dostal na Západ. Propagandistická Anticharta paradoxně zvedla o Chartu zájem.",
       "authors": [],
       "doi": null,
       "topic_filter": true,
@@ -56765,6 +56841,26 @@
       "first_seen": "2026-12-11T16:38:01.173497Z",
       "summary_raw": "Alzheimerova nemoc zatím zůstává nevyléčitelná. Nové léky však u části pacientů dokážou zpomalit její postup. Světová zpráva o Alzheimerově nemoci pro rok 2026 ukazuje, kam se výzkum posunul a proč může záležet už na prvních nenápadných potížích s pamětí.",
       "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "e074fd143f76",
+      "title": "Od aut a vlaků po jaderné reaktory. Návštěva indického premiéra Módího může odstartovat novou éru byznysu",
+      "url": "https://archiv.hn.cz/c1-67972420-od-aut-a-vlaku-po-jaderne-reaktory-navsteva-indickeho-premiera-modiho-muze-odstartovat-novou-eru-byznysu",
+      "source_id": "hn-byznys",
+      "source_name": "Hospodářské noviny – Byznys",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-11T14:00:00Z",
+      "first_seen": "2026-12-15T02:19:22.764531Z",
+      "summary_raw": "Zatímco v Číně prodala mladoboleslavská Škoda Auto za prvních devět měsíců letošního roku pouhých 700 vozů, v Indii už to bylo přes 53 tisíc. Země se tak pro automobilku stala čtvrtým největším odbytištěm na světě. A jejího potenciálu si začínají...",
+      "authors": [
+        "Viktor Votruba"
+      ],
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.8,
