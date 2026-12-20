@@ -2,8 +2,8 @@
   "week": "2026-W51",
   "meta": {
     "first_collection": "2026-12-14T05:46:40.376950+00:00",
-    "last_collection": "2026-12-19T23:14:15.509579+00:00",
-    "collections": 20
+    "last_collection": "2026-12-20T02:01:33.625449+00:00",
+    "collections": 21
   },
   "items": [
     {
@@ -78309,6 +78309,42 @@
       "doi": null,
       "topic_filter": true,
       "source_weight": 0.9,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "8140cd23b26b",
+      "title": "Útok armády USA na loď v Pacifiku spojovanou s drogami přežili tři lidé",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/utok-armady-usa-na-lod-v-pacifiku-spojovanou-s-drogami-prezili-tri-lide-380621",
+      "source_id": "ct24",
+      "source_name": "ČT24 – všechny zprávy",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-20T00:25:03Z",
+      "first_seen": "2026-12-20T02:01:33.625449Z",
+      "summary_raw": "Americká armáda v sobotu oznámila, že den předtím ve východním Tichomoří zaútočila na plavidlo podle ní zapojené do obchodu s drogami a že útok přežili tři lidé. Informovala o tom agentura Reuters.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "b1382b6a5e50",
+      "title": "Stovky záznamů o pacientovi. Česká AI v nich má lékařům najít důležité souvislosti",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-stovky-zaznamu-o-pacientovi-ceska-ai-v-nich-ma-lekarum-najit-dulezite-souvislosti-40613141",
+      "source_id": "novinky",
+      "source_name": "Novinky.cz",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-20T00:35:00Z",
+      "first_seen": "2026-12-20T02:01:33.625449Z",
+      "summary_raw": "Ambice usnadnit lékařům orientaci ve zdravotní historii pacienta a najít v ní důležité souvislosti i případná zdravotní rizika ošetřovaného má nový systém MediPilot, na jehož vývoji spolupracují vědci z Ostravské univerzity. Využívá umělou inteligenci, která v rychlosti hledání člověka výrazně předčí a může tak urychlit lékařskou péči.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
       "date_is_first_seen": false
     }
   ]
