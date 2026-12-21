@@ -2,8 +2,8 @@
   "week": "2026-W51",
   "meta": {
     "first_collection": "2026-12-14T05:46:40.376950+00:00",
-    "last_collection": "2026-12-20T23:43:31.860388+00:00",
-    "collections": 25
+    "last_collection": "2026-12-21T05:37:02.154211+00:00",
+    "collections": 26
   },
   "items": [
     {
@@ -88179,6 +88179,24 @@
       "published_at": "2026-12-20T23:42:00Z",
       "first_seen": "2026-12-20T23:43:31.860388Z",
       "summary_raw": "Přímo do banky pozval falešný bankéř ženu z Prostějovska, aby si tam vyzvedla půjčku ve výši 200 tisíc korun, o kterou údajně požádala. Žena namítla, že žádnou nechtěla. Údajný bankéř s falešnou specialistkou ji ale tak zmanipulovali, že ze svých úspor poslala okamžitou platbou 200 tisíc korun na cizí účet. Peníze už nejspíš nikdy zpátky nedostane.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "5c5c7bfb41f3",
+      "title": "Francouzský ministr zahraničí vyzval Izrael ke stažení z Libanonu",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/francouzsky-ministr-zahranici-vyzval-izrael-ke-stazeni-z-libanonu-380638",
+      "source_id": "ct24",
+      "source_name": "ČT24 – všechny zprávy",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-20T23:47:08Z",
+      "first_seen": "2026-12-21T05:37:02.154211Z",
+      "summary_raw": "Francouzský ministr zahraničí Jean-Noël Barrot, který přijel do Izraele s cílem oživit bilaterální vztahy v rámci nově zvolené vlády, v neděli vyzval ke stažení izraelských sil z Libanonu a zároveň odsoudil rozšiřování izraelských osad na okupovaném Západním břehu. Informovala o tom agentura AFP.",
       "authors": [],
       "doi": null,
       "topic_filter": true,
