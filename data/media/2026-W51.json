@@ -2,8 +2,8 @@
   "week": "2026-W51",
   "meta": {
     "first_collection": "2026-12-14T05:46:40.376950+00:00",
-    "last_collection": "2026-12-21T05:57:29.544852+00:00",
-    "collections": 27
+    "last_collection": "2026-12-21T15:52:34.000656+00:00",
+    "collections": 28
   },
   "items": [
     {
@@ -87914,6 +87914,24 @@
       "published_at": "2026-12-20T23:00:00Z",
       "first_seen": "2026-12-20T23:43:31.860388Z",
       "summary_raw": "Díky speciální nabídce sedmi měsíců za 49 korun máte možnost poznat, co všechno iDNES Premium nabízí. Rádi bychom, abyste s námi zůstali i nadále, a proto jsme pro vás připravili mimořádnou nabídku. Roční předplatné nyní získáte za pouhých 490 korun místo běžných 989 korun. V přepočtu tedy za necelých 41 korun měsíčně.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "77f937cb04dc",
+      "title": "Jak drahé jsou zasedací místnosti v době hybridní práce?",
+      "url": "https://www.e15.cz/prezentace-klienta/jak-drahe-jsou-zasedaci-mistnosti-v-dobe-hybridni-prace-1438232",
+      "source_id": "e15",
+      "source_name": "E15",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-20T23:00:00Z",
+      "first_seen": "2026-12-21T15:52:34.000656Z",
+      "summary_raw": "Zasedací místnost pro šest osob, kterou využívá jediný zaměstnanec pro online schůzku, je dnes běžným obrazem mnoha kanceláří. S nástupem hybridní práce se způsob využívání zasedacích místností výrazně proměnil, jejich počet a velikost však často zůstávají stejné.",
       "authors": [],
       "doi": null,
       "topic_filter": true,
