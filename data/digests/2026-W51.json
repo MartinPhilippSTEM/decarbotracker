@@ -1,0 +1,48 @@
+{
+  "week": "2026-W51",
+  "generated_at": "2026-12-21T05:47:42.967414Z",
+  "model": "bez AI (zjištění z přehledu)",
+  "headline_cs": "Česko ruší aukce pro větrníky do roku 2029, přestože podle průzkumu Ipsos podporuje jádro 85 % Čechů; v EU se vyjednává o povolenkách a autech.",
+  "report_url": "https://martinphilippstem.github.io/decarbotracker/tydny/2026-w51/",
+  "findings": [
+    {
+      "item_id": "e107183ea475",
+      "geo": "CZ",
+      "title_cs": "Ministerstvo škrtá podporu větrných elektráren do roku 2029",
+      "text_cs": "Ministerstvo průmyslu a obchodu nevypíše aukce na větrné elektrárny ani v dalších letech až do roku 2029. Návrh nařízení vlády počítá s nulovým objemem podpory.",
+      "title": "Větrné elektrárny v Česku nechceme. Ministerstvo pro ně navrhuje zrušit provozní podporu",
+      "url": "https://oenergetice.cz/vetrne-elektrarny/vladni-ofenziva-proti-vetrnym-elektrarnam-pokracuje",
+      "source_name": "oEnergetice"
+    },
+    {
+      "item_id": "9f885074759c",
+      "geo": "CZ",
+      "title_cs": "Jádro má v Česku silnou podporu",
+      "text_cs": "Podle výzkumu Ipsos ve spolupráci s ČEZ podporuje jádro 85 % Čechů. Veřejnost zároveň zdůrazňuje energetickou soběstačnost.",
+      "title": "Jádro podporuje 85 % Čechů",
+      "url": "https://www.ipsos.com/cs-cz/jadro-podporuje-85-cechu",
+      "source_name": "Ipsos Česko"
+    },
+    {
+      "item_id": "4a52f47a2d36",
+      "geo": "EU",
+      "title_cs": "Ministři EU se neshodli na reformě povolenek",
+      "text_cs": "Ministři životního prostředí EU v pátek večer nedosáhli obecného postoje k revizi systému emisních povolenek (ETS). Podle stanoviska NGO Evropského environmentálního úřadu (EEB) nesmí zdržení vést ke slabšímu trhu s uhlíkem.",
+      "title": "Delays in ETS negotiations must not lead to a weaker EU carbon market",
+      "url": "https://eeb.org/en/delays-in-ets-negotiations-must-not-lead-to-a-weaker-eu-carbon-market/",
+      "source_name": "European Environmental Bureau"
+    }
+  ],
+  "x_thread": [],
+  "notes": [],
+  "usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0.0,
+    "by_model": {}
+  },
+  "sent_at": "2026-12-21T05:47:43.150493Z"
+}
