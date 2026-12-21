@@ -4,6 +4,7 @@ místo“ a záložní výstup."""
 from __future__ import annotations
 
 import logging
+import re
 from datetime import UTC, datetime
 
 from decarbotracker.config import Settings, prompt_path
@@ -298,7 +299,26 @@ def _fill_findings(draft: ReportDraft, selected: list[ScoredItem], logs: list[st
     return draft
 
 
+# spojky, které v titulku týdne spojují dvě různé zprávy do vymyšleného rozporu („…, přestože …“)
+_CONTRAST_RE = re.compile(r",\s+(přestože|ačkoliv?|i když|zatímco|navzdory tomu, že)\s+", re.I)
+_CAUSAL_RE = re.compile(r"\b(protože|kvůli|navzdory|v důsledku|proto|tudíž)\b", re.I)
+
+
+def fix_headline_links(draft: ReportDraft, logs: list[str]) -> ReportDraft:
+    """Titulek shrnuje víc zpráv; rozpor mezi nimi („, přestože …“) model často vymyslí.
+    Takovou spojku nahradí středníkem (obě části jsou celé věty); příčinné spojky jen zaznamená."""
+    h = draft.headline_cs
+    fixed = _CONTRAST_RE.sub("; ", h)
+    if fixed != h:
+        logs.append(f"titulek: odstraněna spojka vytvářející souvislost mezi zprávami („{h}“)")
+        draft = draft.model_copy(update={"headline_cs": fixed})
+    if _CAUSAL_RE.search(fixed):
+        logs.append(f"titulek: obsahuje příčinnou spojku – ověřte, že souvislost uvádí zdroj („{fixed}“)")
+    return draft
+
+
 def postprocess(draft: ReportDraft, selected: list[ScoredItem], logs: list[str]) -> ReportDraft:
+    draft = fix_headline_links(draft, logs)
     draft = move_events_out(draft, selected, logs)
     draft = drop_title_only_findings(draft, selected, logs)
     draft = enforce_single_place(draft, logs)

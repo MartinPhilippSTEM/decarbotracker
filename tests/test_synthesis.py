@@ -162,3 +162,16 @@ def test_cost_limit_shrinks_input(settings):
     rep = synthesize(WEEK, sel, 50, settings, client)
     assert rep.items_selected < 30
     assert any("limitu nákladů" in n for n in rep.notices_cs)
+
+
+def test_headline_contrast_between_unrelated_news_is_removed():
+    from decarbotracker.synthesis import fix_headline_links
+
+    d = mock_draft(_selected())
+    d = d.model_copy(update={"headline_cs": "Česko ruší aukce pro větrníky do roku 2029, přestože podle průzkumu "
+                                            "Ipsos podporuje jádro 85 % Čechů; v EU se vyjednává o povolenkách."})
+    logs: list[str] = []
+    out = fix_headline_links(d, logs)
+    assert "přestože" not in out.headline_cs
+    assert out.headline_cs.startswith("Česko ruší aukce pro větrníky do roku 2029; podle průzkumu")
+    assert logs
