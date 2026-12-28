@@ -11427,6 +11427,1013 @@
         0,
         0
       ]
+    },
+    "2026-W52": {
+      "agora": [
+        1,
+        1,
+        1
+      ],
+      "alies": [
+        0,
+        0,
+        0
+      ],
+      "bankwatch": [
+        0,
+        0,
+        0
+      ],
+      "bnef": [
+        1,
+        0,
+        1
+      ],
+      "canary-media": [
+        10,
+        0,
+        10
+      ],
+      "carbon-brief": [
+        0,
+        0,
+        0
+      ],
+      "carbon-brief-daily": [
+        0,
+        0,
+        0
+      ],
+      "carbon-tracker": [
+        0,
+        0,
+        0
+      ],
+      "cetp": [
+        0,
+        0,
+        0
+      ],
+      "cinea": [
+        0,
+        0,
+        0
+      ],
+      "cleantechnica": [
+        43,
+        0,
+        28
+      ],
+      "clew": [
+        0,
+        0,
+        0
+      ],
+      "climate-action-tracker": [
+        0,
+        0,
+        0
+      ],
+      "climate-outreach": [
+        0,
+        0,
+        0
+      ],
+      "climatexchange": [
+        0,
+        0,
+        0
+      ],
+      "ct24-veda": [
+        10,
+        0,
+        1
+      ],
+      "cvvm-ekologie": [
+        0,
+        0,
+        0
+      ],
+      "denik-n": [
+        34,
+        0,
+        1
+      ],
+      "denik-referendum": [
+        10,
+        1,
+        2
+      ],
+      "dg-clima": [
+        0,
+        0,
+        0
+      ],
+      "dg-ener": [
+        2,
+        2,
+        2
+      ],
+      "e15": [
+        45,
+        3,
+        5
+      ],
+      "e3g": [
+        1,
+        0,
+        1
+      ],
+      "ecf": [
+        0,
+        0,
+        0
+      ],
+      "ecologic": [
+        0,
+        0,
+        0
+      ],
+      "eea": [
+        0,
+        0,
+        0
+      ],
+      "eeb": [
+        1,
+        1,
+        1
+      ],
+      "energy-monitor": [
+        8,
+        0,
+        6
+      ],
+      "enviweb": [
+        0,
+        0,
+        0
+      ],
+      "epg": [
+        0,
+        0,
+        0
+      ],
+      "eru": [
+        0,
+        0,
+        0
+      ],
+      "eu-funding": [
+        0,
+        0,
+        0
+      ],
+      "eui": [
+        1,
+        0,
+        0
+      ],
+      "euki": [
+        1,
+        1,
+        1
+      ],
+      "europeum": [
+        1,
+        0,
+        0
+      ],
+      "eurostat": [
+        3,
+        2,
+        3
+      ],
+      "fakta-o-klimatu": [
+        0,
+        0,
+        0
+      ],
+      "forum-energii": [
+        0,
+        0,
+        0
+      ],
+      "gacr": [
+        2,
+        0,
+        0
+      ],
+      "gallup-environment": [
+        0,
+        0,
+        0
+      ],
+      "gem": [
+        0,
+        0,
+        0
+      ],
+      "glopolis": [
+        0,
+        0,
+        0
+      ],
+      "grantham-news": [
+        2,
+        2,
+        2
+      ],
+      "grantham-publications": [
+        0,
+        0,
+        0
+      ],
+      "greenpeace-cz": [
+        1,
+        0,
+        1
+      ],
+      "grist": [
+        13,
+        0,
+        10
+      ],
+      "heatmap": [
+        11,
+        0,
+        11
+      ],
+      "hn-byznys": [
+        33,
+        3,
+        7
+      ],
+      "hnuti-duha": [
+        1,
+        1,
+        1
+      ],
+      "ieefa": [
+        1,
+        1,
+        1
+      ],
+      "incien": [
+        0,
+        0,
+        0
+      ],
+      "iness": [
+        1,
+        0,
+        0
+      ],
+      "info-cz": [
+        46,
+        0,
+        3
+      ],
+      "inside-climate-news": [
+        10,
+        1,
+        10
+      ],
+      "institut2050": [
+        0,
+        0,
+        0
+      ],
+      "instrat": [
+        0,
+        0,
+        0
+      ],
+      "ipsos-cz": [
+        0,
+        0,
+        0
+      ],
+      "ipsos-global": [
+        2,
+        0,
+        0
+      ],
+      "irozhlas-veda": [
+        19,
+        0,
+        4
+      ],
+      "journal-advances-in-economics-management-and-political-sciences": [
+        1,
+        0,
+        1
+      ],
+      "journal-african-journal-of-climate-change-and-resource-sustainability": [
+        1,
+        0,
+        1
+      ],
+      "journal-african-studies-quarterly": [
+        2,
+        0,
+        2
+      ],
+      "journal-agrica": [
+        1,
+        0,
+        1
+      ],
+      "journal-annales-series-historia-naturalis": [
+        1,
+        0,
+        1
+      ],
+      "journal-applied-and-computational-engineering": [
+        1,
+        0,
+        1
+      ],
+      "journal-asian-journal-of-social-psychology": [
+        1,
+        0,
+        1
+      ],
+      "journal-bangladesh-journal-of-livestock-research": [
+        1,
+        0,
+        1
+      ],
+      "journal-biographical-memoirs-of-fellows-of-the-royal-society": [
+        1,
+        0,
+        1
+      ],
+      "journal-bulletin-of-yerevan-university-g-economics": [
+        1,
+        0,
+        1
+      ],
+      "journal-carbon-neutrality": [
+        1,
+        0,
+        1
+      ],
+      "journal-celebrity-studies": [
+        1,
+        0,
+        1
+      ],
+      "journal-central-asian-economic-review": [
+        1,
+        0,
+        1
+      ],
+      "journal-climatic-change": [
+        3,
+        0,
+        3
+      ],
+      "journal-cogent-food-agriculture": [
+        1,
+        0,
+        1
+      ],
+      "journal-current-research-in-environmental-sustainability": [
+        1,
+        0,
+        1
+      ],
+      "journal-development-in-practice": [
+        1,
+        0,
+        1
+      ],
+      "journal-discover-sustainability": [
+        1,
+        0,
+        1
+      ],
+      "journal-ds-reviews-of-research-in-life-sciences": [
+        1,
+        0,
+        1
+      ],
+      "journal-earth-systems-resources-and-sustainability": [
+        1,
+        0,
+        1
+      ],
+      "journal-ecological-economics": [
+        1,
+        0,
+        1
+      ],
+      "journal-egyptian-journal-of-soil-science": [
+        1,
+        0,
+        1
+      ],
+      "journal-energy": [
+        1,
+        0,
+        1
+      ],
+      "journal-energy-and-climate-management": [
+        1,
+        0,
+        1
+      ],
+      "journal-energy-conversion-and-management": [
+        1,
+        0,
+        1
+      ],
+      "journal-energy-policy": [
+        9,
+        1,
+        4
+      ],
+      "journal-energy-reports": [
+        3,
+        1,
+        3
+      ],
+      "journal-energy-research-social-science": [
+        9,
+        1,
+        9
+      ],
+      "journal-environment-and-security": [
+        1,
+        0,
+        1
+      ],
+      "journal-environmental-innovation-and-societal-transitions": [
+        1,
+        0,
+        1
+      ],
+      "journal-environmental-politics": [
+        1,
+        0,
+        0
+      ],
+      "journal-environmental-psychology-research": [
+        1,
+        0,
+        1
+      ],
+      "journal-environmental-research-climate": [
+        1,
+        0,
+        1
+      ],
+      "journal-environmental-research-energy": [
+        0,
+        0,
+        0
+      ],
+      "journal-european-economic-review": [
+        1,
+        0,
+        1
+      ],
+      "journal-falcons-journal-of-advanced-research": [
+        1,
+        0,
+        1
+      ],
+      "journal-figshare": [
+        1,
+        0,
+        1
+      ],
+      "journal-frontiers-in-climate": [
+        1,
+        0,
+        1
+      ],
+      "journal-frontiers-in-earth-science": [
+        1,
+        0,
+        1
+      ],
+      "journal-frontiers-in-forests-and-global-change": [
+        1,
+        0,
+        1
+      ],
+      "journal-frontiers-in-nuclear-engineering": [
+        1,
+        0,
+        1
+      ],
+      "journal-frontiers-in-science-and-engineering": [
+        1,
+        0,
+        1
+      ],
+      "journal-frontiers-in-sustainable-food-systems": [
+        1,
+        0,
+        1
+      ],
+      "journal-geography-environment-sustainability": [
+        0,
+        0,
+        0
+      ],
+      "journal-global-environmental-change": [
+        2,
+        0,
+        2
+      ],
+      "journal-global-justice-theory-practice-rhetoric": [
+        1,
+        0,
+        1
+      ],
+      "journal-global-sustainability": [
+        1,
+        0,
+        1
+      ],
+      "journal-iiard-international-journal-of-economics-and-business-management": [
+        1,
+        0,
+        1
+      ],
+      "journal-indonesian-journal-of-visual-culture-design-and-cinema": [
+        1,
+        0,
+        1
+      ],
+      "journal-intellectual-economics": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-communication-gazette": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-journal-of-climate-change-strategies-and-management": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-journal-of-hydrogen-energy": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-journal-of-management-economic-and-accounting": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-journal-of-research-and-innovation-in-social-science": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-journal-of-research-and-scientific-innovation": [
+        0,
+        0,
+        0
+      ],
+      "journal-international-journal-of-science-and-society-ijss": [
+        0,
+        0,
+        0
+      ],
+      "journal-international-journal-of-science-education": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-journal-of-sustainability-in-higher-education": [
+        1,
+        0,
+        1
+      ],
+      "journal-international-review-of-economics-finance": [
+        1,
+        0,
+        1
+      ],
+      "journal-iscience": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-for-the-study-of-religion-nature-and-culture": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-cleaner-production": [
+        2,
+        2,
+        2
+      ],
+      "journal-journal-of-communication-research-and-media-studies": [
+        2,
+        0,
+        2
+      ],
+      "journal-journal-of-ecology": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-economics-law-and-society": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-entrepreneurship-and-sustainability-issues": [
+        0,
+        0,
+        0
+      ],
+      "journal-journal-of-environmental-psychology": [
+        1,
+        1,
+        1
+      ],
+      "journal-journal-of-environmental-sustainability-and-renewable-systems": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-innovation-economics-management": [
+        0,
+        0,
+        0
+      ],
+      "journal-journal-of-nepalese-studies": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-public-policy": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-rural-studies": [
+        1,
+        0,
+        1
+      ],
+      "journal-journal-of-science-and-technology-thonburi-university": [
+        0,
+        0,
+        0
+      ],
+      "journal-journal-of-working-class-studies": [
+        1,
+        0,
+        1
+      ],
+      "journal-journalism-mass-communication-quarterly": [
+        1,
+        0,
+        1
+      ],
+      "journal-land-use-policy": [
+        1,
+        0,
+        0
+      ],
+      "journal-lingue-e-linguaggi": [
+        1,
+        0,
+        1
+      ],
+      "journal-medical-humanities": [
+        1,
+        0,
+        1
+      ],
+      "journal-moncoes-revista-de-relacoes-internacionais-da-ufgd": [
+        1,
+        0,
+        1
+      ],
+      "journal-mugda-medical-college-journal": [
+        1,
+        0,
+        1
+      ],
+      "journal-nature-climate-change": [
+        2,
+        1,
+        2
+      ],
+      "journal-nature-energy": [
+        2,
+        0,
+        2
+      ],
+      "journal-nepalese-journal-of-finance": [
+        1,
+        0,
+        1
+      ],
+      "journal-next-energy": [
+        1,
+        0,
+        1
+      ],
+      "journal-nprc-multilingual-journal": [
+        1,
+        0,
+        1
+      ],
+      "journal-open-collections": [
+        1,
+        0,
+        1
+      ],
+      "journal-openalex": [
+        0,
+        0,
+        0
+      ],
+      "journal-perspective-politice": [
+        1,
+        0,
+        1
+      ],
+      "journal-perspectives-in-social-sciences": [
+        1,
+        0,
+        1
+      ],
+      "journal-pnas": [
+        56,
+        0,
+        10
+      ],
+      "journal-przeglad-strategiczny": [
+        1,
+        0,
+        1
+      ],
+      "journal-psychological-studies": [
+        1,
+        0,
+        0
+      ],
+      "journal-renewable-agriculture-and-food-systems": [
+        1,
+        0,
+        1
+      ],
+      "journal-research-in-sport-management-and-marketing": [
+        0,
+        0,
+        0
+      ],
+      "journal-resources-policy": [
+        1,
+        0,
+        0
+      ],
+      "journal-review-of-european-and-comparative-law": [
+        1,
+        1,
+        1
+      ],
+      "journal-revista-internacional-de-pensamiento-politico": [
+        0,
+        0,
+        0
+      ],
+      "journal-safety-science": [
+        1,
+        0,
+        1
+      ],
+      "journal-simbiotica-revista-eletronica": [
+        2,
+        0,
+        1
+      ],
+      "journal-structural-equation-modelling-and-multivariate-research": [
+        1,
+        0,
+        1
+      ],
+      "journal-suleyman-demirel-universitesi-fen-bilimleri-enstitusu-dergisi": [
+        1,
+        0,
+        1
+      ],
+      "journal-sustainability": [
+        2,
+        0,
+        2
+      ],
+      "journal-teoria-e-cultura": [
+        1,
+        0,
+        1
+      ],
+      "journal-territorios-en-formacion": [
+        1,
+        0,
+        1
+      ],
+      "journal-the-egyptian-science-magazine": [
+        0,
+        0,
+        0
+      ],
+      "journal-the-journal-of-environment-development": [
+        1,
+        0,
+        1
+      ],
+      "journal-the-review-of-law-international-politics-and-economics": [
+        1,
+        0,
+        1
+      ],
+      "journal-vakki-publications": [
+        1,
+        0,
+        1
+      ],
+      "journal-vnuhcm-journal-of-social-sciences-and-humanities": [
+        1,
+        0,
+        1
+      ],
+      "journal-world-development-sustainability": [
+        1,
+        0,
+        1
+      ],
+      "journal-worldview-jurnal-ekonomi-bisnis-dan-sosial-sains": [
+        1,
+        0,
+        1
+      ],
+      "journal-wroclaw-review-of-law-administration-economics": [
+        1,
+        0,
+        1
+      ],
+      "journal-zenodo-cern-european-organization-for-nuclear-research": [
+        13,
+        0,
+        13
+      ],
+      "klimaticka-koalice": [
+        0,
+        0,
+        0
+      ],
+      "klimatickazmena": [
+        0,
+        0,
+        0
+      ],
+      "median": [
+        0,
+        0,
+        0
+      ],
+      "more-in-common-de": [
+        0,
+        0,
+        0
+      ],
+      "more-in-common-uk": [
+        0,
+        0,
+        0
+      ],
+      "mzp": [
+        3,
+        1,
+        1
+      ],
+      "nesehnuti": [
+        0,
+        0,
+        0
+      ],
+      "obnovitelne": [
+        11,
+        2,
+        3
+      ],
+      "oenergetice": [
+        8,
+        3,
+        6
+      ],
+      "opst": [
+        1,
+        1,
+        1
+      ],
+      "opz-plus": [
+        0,
+        0,
+        0
+      ],
+      "osf-cz": [
+        1,
+        0,
+        0
+      ],
+      "owid": [
+        0,
+        0,
+        0
+      ],
+      "paq-studie": [
+        0,
+        0,
+        0
+      ],
+      "pew": [
+        0,
+        0,
+        0
+      ],
+      "reflex": [
+        40,
+        0,
+        4
+      ],
+      "respekt": [
+        52,
+        0,
+        0
+      ],
+      "rhodium": [
+        0,
+        0,
+        0
+      ],
+      "rmi": [
+        4,
+        0,
+        4
+      ],
+      "seznam-zpravy": [
+        24,
+        1,
+        1
+      ],
+      "sme": [
+        0,
+        0,
+        0
+      ],
+      "solarni-asociace": [
+        0,
+        0,
+        0
+      ],
+      "stem": [
+        2,
+        0,
+        1
+      ],
+      "stem-klima": [
+        0,
+        0,
+        0
+      ],
+      "tacr": [
+        3,
+        0,
+        0
+      ],
+      "visegrad-insight": [
+        1,
+        0,
+        0
+      ],
+      "wiseeuropa": [
+        0,
+        0,
+        0
+      ],
+      "yale-ycc": [
+        0,
+        0,
+        0
+      ]
     }
   },
   "paused": {},
