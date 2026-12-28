@@ -1,0 +1,48 @@
+{
+  "week": "2026-W52",
+  "generated_at": "2026-12-28T06:35:32.623335Z",
+  "model": "bez AI (zjištění z přehledu)",
+  "headline_cs": "Sněmovna směřuje výnosy z CBAM do SFŽP, Brusel schválil financování Dukovan, ceny elektřiny rostou; 85 % Čechů podporuje jádro.",
+  "report_url": "https://martinphilippstem.github.io/decarbotracker/tydny/2026-w52/",
+  "findings": [
+    {
+      "item_id": "f4c262d0badb",
+      "geo": "CZ",
+      "title_cs": "Brusel schválil české financování Dukovan",
+      "text_cs": "Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát může firmě Elektrárna Dukovany II poskytnout zvýhodněnou půjčku na přípravu a výstavbu.",
+      "title": "Evropská komise schválila české financování výstavby jaderných bloků v Dukovanech",
+      "url": "https://archiv.hn.cz/c1-67976930-evropska-komise-schvalila-ceske-financovani-vystavby-jadernych-bloku-v-dukovanech",
+      "source_name": "Hospodářské noviny – Byznys"
+    },
+    {
+      "item_id": "b8519c6bb0ca",
+      "geo": "CZ",
+      "title_cs": "Výnosy z CBAM půjdou do SFŽP",
+      "text_cs": "Sněmovna 18. prosince 2026 schválila návrh, podle kterého bude český podíl z výnosů uhlíkového cla (CBAM) směřovat přímo do Státního fondu životního prostředí. Návrh podpořili i někteří opoziční poslanci.",
+      "title": "Výnosy z evropského uhlíkového cla zamíří do Státního fondu životního prostředí ČR. Podpoří český průmysl",
+      "url": "https://mzp.gov.cz/cz/pro-media-a-verejnost/aktuality/archiv-tiskovych-zprav/vynosy-z-evropskeho-uhlikoveho-cla-zamiri-do-statniho-fondu-zivotniho-prostredi-cr-podpori-cesky",
+      "source_name": "Ministerstvo životního prostředí"
+    },
+    {
+      "item_id": "7d905cf3b52a",
+      "geo": "EU",
+      "title_cs": "Evropa přestává přijímat ruské LNG",
+      "text_cs": "Od prvního ledna už Evropa nebude přijímat žádný ruský zkapalněný plyn (LNG), od října bude zakázán dovoz i plynovody. Z trhu tak podle zdroje zmizí miliardy kubíků plynu.",
+      "title": "Evropa zavírá dveře ruskému LNG, z trhu zmizí miliardy kubíků plynu. Co bude s cenami?",
+      "url": "https://www.e15.cz/byznys/prumysl-a-energetika/evropa-zavira-dvere-ruskemu-lng-z-trhu-zmizi-miliardy-kubiku-plynu-co-bude-s-cenami-1438151",
+      "source_name": "E15"
+    }
+  ],
+  "x_thread": [],
+  "notes": [],
+  "usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0.0,
+    "by_model": {}
+  },
+  "sent_at": "2026-12-28T06:35:32.752925Z"
+}
