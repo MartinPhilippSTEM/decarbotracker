@@ -2,8 +2,8 @@
   "week": "2026-W52",
   "meta": {
     "first_collection": "2026-12-21T05:37:02.154211+00:00",
-    "last_collection": "2026-12-28T20:56:25.456943+00:00",
-    "collections": 31
+    "last_collection": "2026-12-29T03:47:48.133852+00:00",
+    "collections": 32
   },
   "items": [
     {
@@ -48971,6 +48971,24 @@
       "published_at": "2026-12-25T05:20:00Z",
       "first_seen": "2026-12-25T10:52:20.948094Z",
       "summary_raw": "Dva kamarádi Pavel a Jakub vyrazili na jaře ke Světlíku na Děčínsku rybařit. Pohodový večer se ale ve vteřině změnil v boj o život. Třináctiletému Kubovi před očima o dva roky starší kamarád zkolaboval. Chlapec ale dokázal zachovat chladnou hlavu, zavolat záchranku a Pavla udržet naživu. Příběh připomíná web iROZHLAS.cz v seriálu Hrdinové roku 2026.",
+      "authors": [],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "359541738c2e",
+      "title": "Plzeň a Kozel odcházejí z významného trhu. Lidé je pili se skořicí i šlehačkou",
+      "url": "https://www.e15.cz/byznys/plzen-a-kozel-odchazeji-z-vyznamneho-trhu-lide-je-pili-se-skorici-i-slehackou-1438331",
+      "source_id": "e15",
+      "source_name": "E15",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-25T05:30:00Z",
+      "first_seen": "2026-12-29T03:47:48.133852Z",
+      "summary_raw": "Dvě české pivní značky s koncem roku opouštějí svůj největší asijský trh. Dříve tam slavily úspěchy, v posledních letech ale zájem zákazníků klesá. České pivo čelí v Asii stále silnější konkurenci, odrazuje i vysoká cena.",
       "authors": [],
       "doi": null,
       "topic_filter": true,
