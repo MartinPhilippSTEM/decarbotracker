@@ -2,8 +2,8 @@
   "week": "2026-W52",
   "meta": {
     "first_collection": "2026-12-21T05:37:02.154211+00:00",
-    "last_collection": "2026-12-31T06:57:17.435755+00:00",
-    "collections": 39
+    "last_collection": "2026-12-31T15:30:47.557550+00:00",
+    "collections": 40
   },
   "items": [
     {
@@ -59003,6 +59003,26 @@
       "summary_raw": "Slovenský hokejista Lukáš Tomka dostal za nebezpečný faul v přípravě na mistrovství světa hráčů do 20 let distanc na pět utkání.",
       "authors": [
         "Sport, ČTK"
+      ],
+      "doi": null,
+      "topic_filter": true,
+      "source_weight": 0.8,
+      "date_is_first_seen": false
+    },
+    {
+      "id": "cf6e3e280da2",
+      "title": "Šťastné a zděšené. Záplava vánočního AI slopu naznačuje, co nás čeká v roce 2027 – a reakce je nečekaná",
+      "url": "https://byznys.hn.cz/c1-67977980-stastne-a-zdesene-zaplava-vanocniho-ai-slopu-naznacuje-co-nas-ceka-v-roce-2027-a-reakce-je-necekana",
+      "source_id": "hn-byznys",
+      "source_name": "Hospodářské noviny – Byznys",
+      "region": "CZ",
+      "source_type": "media",
+      "language": "cs",
+      "published_at": "2026-12-26T08:06:00Z",
+      "first_seen": "2026-12-31T15:30:47.557550Z",
+      "summary_raw": "Tyhle Vánoce byly od začátku trochu jiné než dřív. Feedy na sociálních sítích zaplnila vánoční přání, ve kterých šlo celkem snadno rozpoznat rukopis toho, čemu dnes říkáme AI. Umělá inteligence? Přání od pražského politika došlé WhatsAppem vypadalo...",
+      "authors": [
+        "Jan T. Beránek"
       ],
       "doi": null,
       "topic_filter": true,
